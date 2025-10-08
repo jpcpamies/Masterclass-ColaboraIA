@@ -4,7 +4,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import ThemeToggle from "@/components/ThemeToggle";
-import { GraduationCap, Star } from "lucide-react";
+import { GraduationCap } from "lucide-react";
 
 export default function HomePage() {
   return (
@@ -34,19 +34,13 @@ export default function HomePage() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-          {sessions.map((session) => (
+          {sessions.map((session, index) => (
             <Card key={session.id} className="flex flex-col transition-shadow hover:shadow-lg w-full" data-testid={`card-session-${session.id}`}>
               <CardHeader className="pb-3 sm:pb-4">
-                <div className="flex items-start justify-between mb-2 sm:mb-3 gap-2">
-                  <Badge variant={session.status === "active" ? "default" : "secondary"} className="rounded-full shrink-0">
-                    {session.status === "active" ? "Profesional" : "Próximamente"}
+                <div className="mb-2 sm:mb-3">
+                  <Badge variant={session.status === "active" ? "default" : "secondary"} className="rounded-full">
+                    Sesión {index + 1}
                   </Badge>
-                  {session.status === "active" && (
-                    <div className="flex items-center gap-1 text-sm shrink-0">
-                      <Star className="w-4 h-4 fill-yellow-400 text-yellow-400 stroke-yellow-400" />
-                      <span className="font-semibold text-foreground">4.8</span>
-                    </div>
-                  )}
                 </div>
                 <CardTitle className="text-base sm:text-lg mb-2">{session.title}</CardTitle>
                 <CardDescription className="text-sm">
