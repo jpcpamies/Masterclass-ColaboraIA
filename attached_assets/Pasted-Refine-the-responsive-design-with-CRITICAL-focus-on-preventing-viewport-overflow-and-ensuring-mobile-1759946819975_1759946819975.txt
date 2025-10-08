@@ -1,0 +1,220 @@
+Refine the responsive design with CRITICAL focus on preventing viewport overflow and ensuring mobile-first doesn't compromise desktop experience:
+
+🚨 CRITICAL ANTI-OVERFLOW RULES:
+
+ZERO TOLERANCE FOR HORIZONTAL SCROLL:
+- NO element should ever extend beyond viewport width on ANY device
+- Set max-width: 100% on ALL images, cards, and containers
+- Use box-sizing: border-box globally
+- Set overflow-x: hidden ONLY as last resort (prefer proper sizing)
+- Test scrollbar appearance: content should never cause horizontal scroll
+
+MOBILE STACKING PRIORITY:
+- ANY element that risks overflow on mobile → switch to display: block and stack vertically
+- Flex/Grid layouts MUST wrap or switch to single column on mobile
+- Long text (URLs, code snippets) → word-break: break-word
+- Tables → convert to card-style stacked layout on mobile
+- Multi-column content → single column below 768px
+
+CONTAINER MANAGEMENT:
+- Root container: max-width: 100vw, overflow-x: hidden only if necessary
+- All sections: padding: 0 16px on mobile (never fixed widths that exceed viewport)
+- Cards: width: 100%, max-width: 100%, margin: 0 16px (ensure 16px breathing room on sides)
+- Never use fixed pixel widths for main content containers on mobile
+
+
+RESPONSIVE BREAKPOINTS:
+
+Mobile (320px - 767px):
+- EVERYTHING stacks vertically (display: block or flex-direction: column)
+- Single column layout for ALL cards
+- Header elements: if they don't fit horizontally → stack or hide non-essential items
+- Navigation: collapse to icon/hamburger if needed
+- Sidebar: HIDDEN by default, toggle button to open as overlay
+- Buttons: full-width within their containers (width: 100%)
+- Padding: 16px horizontal, 24px vertical for sections
+- Font sizes: scale down by 10-20% (but maintain readability)
+- Cards: margin: 0 16px, ensuring they never touch screen edges
+
+Tablet (768px - 1023px):
+- 2 column grid for session/block cards (grid-template-columns: repeat(2, 1fr))
+- Grid gap: 24px
+- Header: horizontal layout maintained
+- Sidebar: visible but narrower (200px instead of 250px)
+- Maintain comfortable touch targets (min 44x44px)
+- Container padding: 32px horizontal
+
+Desktop (1024px+):
+- 3 column grid for cards (grid-template-columns: repeat(3, 1fr))
+- Full sidebar width (250-280px)
+- Maximum content width: 1200px, centered with auto margins
+- Generous spacing: 48-64px section padding
+- Original desktop design fully preserved
+
+
+MOBILE-SPECIFIC CRITICAL IMPROVEMENTS:
+
+Header (Mobile):
+- If "AI Academia" + nav links + buttons don't fit → prioritize logo + Sign Up button
+- Optional: "Sign In" becomes icon-only or hides in hamburger menu
+- Fixed position: top: 0, width: 100%, z-index: 1000
+- NO elements overflow: use overflow: hidden on header if needed
+
+Block Page Sidebar (Mobile):
+- DEFAULT STATE: display: none (completely hidden)
+- Toggle button: fixed position at top-left of content area or floating action button
+- When open: 
+  * Position: fixed, top: 0, left: 0, height: 100vh, width: 80vw (max 300px)
+  * Z-index: 2000 (above everything)
+  * Backdrop overlay: rgba(0,0,0,0.5), covers screen, closes sidebar on tap
+  * Slide-in animation from left
+  * Close X button in top-right of sidebar
+  * Prevent body scroll when sidebar open (overflow: hidden on body)
+
+Cards (Mobile):
+- Width: calc(100% - 32px) to account for 16px margin on each side
+- Stack ALL internal content vertically
+- Badges, titles, descriptions, buttons → all display: block
+- Full-width buttons inside cards
+- No horizontal flex layouts inside cards on mobile
+
+Content Sections (Mobile):
+- Heading sizes: reduce by 15-20% (e.g., 32px → 26px for h1)
+- Line-height: maintain at 1.5-1.6 for readability
+- Paragraph max-width: 100% (not fixed pixel values)
+- Images: width: 100%, height: auto, object-fit: cover
+
+
+INTERACTION IMPROVEMENTS:
+
+Touch Targets (Mobile):
+- MINIMUM 44x44px for all tappable elements (buttons, links, icons)
+- Spacing between adjacent interactive elements: minimum 8px
+- Buttons: padding: 14px 20px (comfortable tap area)
+
+Hover vs Touch States:
+- Use @media (hover: hover) for hover states (only applies on devices with mouse)
+- Use :active states for touch feedback
+- Provide immediate visual feedback on tap (background change, scale)
+
+Scroll Behavior:
+- Smooth scrolling: scroll-behavior: smooth on html element
+- Sidebar navigation scroll offset: account for 64px fixed header
+- Prevent momentum scroll issues on iOS (webkit-overflow-scrolling: touch if needed)
+
+
+ACCESSIBILITY ENHANCEMENTS:
+
+Focus Management:
+- When sidebar opens on mobile: trap focus inside sidebar
+- When sidebar closes: return focus to toggle button
+- Escape key closes sidebar (if keyboard accessible)
+
+Color Contrast:
+- All text: minimum 4.5:1 contrast ratio (WCAG AA)
+- Buttons: 3:1 contrast between button and background
+- Check contrast on both light backgrounds and colored badges
+
+Keyboard Navigation:
+- Tab order: logical flow (header → breadcrumbs → sidebar/content → footer)
+- Focus outline: visible, custom style matching brand (2px solid brand color)
+- Skip to main content link: absolute positioning, clip for visibility only on focus
+
+
+CRITICAL TESTING REQUIREMENTS:
+
+🔴 MANDATORY VIEWPORT TESTS:
+Test at EXACT these widths and verify NO HORIZONTAL SCROLL:
+- 320px (iPhone SE) ← MOST CRITICAL
+- 375px (iPhone standard)
+- 414px (iPhone Plus)
+- 768px (iPad portrait)
+- 1024px (iPad landscape)
+- 1440px (standard laptop)
+- 1920px (full HD desktop)
+
+FOR EACH BREAKPOINT VERIFY:
+✓ No elements extend beyond screen edges
+✓ No horizontal scrollbar appears
+✓ All cards display correctly
+✓ Sidebar behavior correct for that size
+✓ Buttons are easily tappable (mobile/tablet)
+✓ Text is readable (not too small)
+✓ Images scale correctly (no distortion)
+✓ Layout doesn't break or overlap
+
+
+PERFORMANCE CONSIDERATIONS:
+
+CSS Optimization:
+- Use CSS Grid and Flexbox (avoid floats)
+- Minimize use of position: absolute (causes layout issues)
+- Use transform for animations (GPU accelerated)
+- Respect prefers-reduced-motion media query
+
+Layout Stability:
+- Reserve space for dynamic content (aspect-ratio for images)
+- Avoid layout shifts during loading (CLS optimization)
+- Skeleton screens for loading states (optional)
+
+
+🚨 CRITICAL SUCCESS CRITERIA:
+
+MOBILE (320px-767px):
+✓ ZERO horizontal scroll at any width
+✓ All content readable and accessible
+✓ Sidebar hidden by default, toggleable overlay
+✓ Cards stack vertically, full width with margins
+✓ Touch targets minimum 44x44px
+✓ Page loads and functions perfectly
+
+DESKTOP (1024px+):
+✓ Original 3-column layout intact
+✓ Full sidebar visible and functional
+✓ All desktop features working as designed
+✓ No compromises made for mobile that affect desktop
+✓ Generous spacing and professional appearance maintained
+
+BOTH:
+✓ Content never touches screen edges (minimum 16px margin)
+✓ Smooth transitions between breakpoints
+✓ No broken layouts at any intermediate width
+✓ Professional appearance maintained at all sizes
+
+
+IMPLEMENTATION NOTES:
+
+Use these CSS patterns to prevent overflow:
+
+/* Global box-sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Prevent overflow */
+html, body {
+  max-width: 100vw;
+  overflow-x: hidden; /* Only if absolutely necessary */
+}
+
+/* Mobile container */
+@media (max-width: 767px) {
+  .container {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 16px;
+  }
+  
+  .card {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 16px 0;
+  }
+  
+  /* Stack everything */
+  .flex-row {
+    flex-direction: column;
+  }
+}
+
+Apply these responsive refinements with OBSESSIVE attention to preventing any viewport overflow while maintaining desktop design integrity.
