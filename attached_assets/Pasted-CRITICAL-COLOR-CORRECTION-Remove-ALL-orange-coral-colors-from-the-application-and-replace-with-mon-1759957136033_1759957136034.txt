@@ -1,0 +1,72 @@
+CRITICAL COLOR CORRECTION:
+
+Remove ALL orange/coral colors from the application and replace with monochrome palette + purple accent:
+
+COLOR PALETTE UPDATE:
+
+PRIMARY COLORS:
+- Active/Interactive: Purple/Indigo (#6366f1) - for active buttons, links, badges
+- Background: Pure white (#ffffff)
+- Card background: White (#ffffff)
+
+TEXT COLORS:
+- Heading text: Very dark gray/black (#0f172a)
+- Body text: Medium-dark gray (#334155)
+- Secondary text: Medium gray (#64748b)
+- Muted text: Light gray (#94a3b8)
+
+BORDER & DIVIDER:
+- Light gray (#e2e8f0)
+- Subtle gray (#f1f5f9) for hover backgrounds
+
+BADGE COLORS:
+- "Profesional" badge: Light purple (#ede9fe) background with purple text (#6366f1)
+- "Próximamente" badge: Light gray (#f1f5f9) background with dark gray text (#64748b)
+- NO orange badges anywhere
+
+BUTTON COLORS:
+- Primary button (active programs): Purple (#6366f1) background, white text
+- Secondary button (coming soon): Light gray (#e2e8f0) background, medium gray text (#64748b)
+- Disabled button: Very light gray (#f8fafc) background, light gray text (#cbd5e1)
+- NO orange buttons anywhere
+
+RATING/STAR:
+- Star icon: Golden yellow (#fbbf24) - this is acceptable as it represents ratings
+- Rating number: Dark gray (#334155)
+
+HOVER STATES:
+- Purple buttons on hover: Darker purple (#4f46e5)
+- Gray buttons on hover: Slightly darker gray (#d1d5db)
+- Card hover: Subtle shadow increase, no color change
+
+SPECIFIC COMPONENT UPDATES:
+
+Session Cards:
+- "Profesional" badge: purple scheme (light purple bg, purple text)
+- "Próximamente" badge: gray scheme (light gray bg, gray text)
+- Active "Ver Programa" button: purple (#6366f1)
+- Disabled "Próximamente" button: gray (#e2e8f0)
+
+Header:
+- Keep existing design (white background, dark text)
+- Remove any orange elements if present
+
+Theme Toggle Icon (moon/sun):
+- Dark gray (#64748b)
+- Hover: Darker gray (#475569)
+
+ALL COMPONENTS:
+- Search and replace ANY instance of orange/coral (#f97316, #fb923c, salmon, coral, orange) with appropriate gray or purple
+- "Coming Soon" state = gray palette
+- "Available/Active" state = purple palette
+- Neutral elements = monochrome grays
+
+VERIFICATION CHECKLIST:
+✓ No orange color anywhere in the application
+✓ "Próximamente" badges and buttons use gray scheme
+✓ "Profesional" and active elements use purple scheme
+✓ All text uses appropriate gray shades
+✓ Borders and dividers use light gray
+✓ Rating stars can remain golden yellow (acceptable)
+
+Apply these color corrections immediately across all components and pages.
