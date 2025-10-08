@@ -2,7 +2,7 @@ import { Link, useParams } from "wouter";
 import { sessions } from "../data/content";
 import { Card } from "@/components/ui/card";
 import ThemeToggle from "@/components/ThemeToggle";
-import { GraduationCap, ChevronRight, Home } from "lucide-react";
+import { GraduationCap, ArrowLeft } from "lucide-react";
 import { useEffect, useState } from "react";
 
 export default function BlockPage() {
@@ -41,13 +41,13 @@ export default function BlockPage() {
   };
 
   if (!session || !block) {
-    return <div>Block not found</div>;
+    return <div>Bloque no encontrado</div>;
   }
 
   return (
     <div className="min-h-screen bg-background">
-      <header className="border-b sticky top-0 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 z-10">
-        <div className="container mx-auto px-4 py-4 flex items-center justify-between">
+      <header className="border-b sticky top-0 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/95 z-10">
+        <div className="container mx-auto px-6 py-4 flex items-center justify-between max-w-7xl">
           <div className="flex items-center gap-3">
             <Link href="/">
               <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center cursor-pointer hover-elevate active-elevate-2">
@@ -55,69 +55,78 @@ export default function BlockPage() {
               </div>
             </Link>
             <div>
-              <h1 className="text-xl font-bold">Masterclass: Collaborate with Artificial Intelligence</h1>
+              <h1 className="text-lg font-bold">AI Academia</h1>
             </div>
           </div>
           <ThemeToggle />
         </div>
       </header>
 
-      <main className="container mx-auto px-4 py-8">
-        <nav className="flex items-center gap-2 text-sm text-muted-foreground mb-6" data-testid="breadcrumbs">
-          <Link href="/" className="hover-elevate active-elevate-2 p-1 rounded-md flex items-center gap-1">
-            <Home className="w-4 h-4" />
-            <span>Masterclass</span>
+      <main className="container mx-auto px-6 py-12 max-w-7xl">
+        <div className="mb-8">
+          <Link href={`/session/${sessionId}`} className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground mb-4">
+            <ArrowLeft className="w-4 h-4" />
+            Volver al Programa
           </Link>
-          <ChevronRight className="w-4 h-4" />
-          <Link href={`/session/${sessionId}`} className="hover-elevate active-elevate-2 p-1 rounded-md hover:text-foreground">
-            {session.title}
-          </Link>
-          <ChevronRight className="w-4 h-4" />
-          <span className="text-foreground font-medium">{block.title}</span>
-        </nav>
+          <nav className="flex items-center gap-2 text-sm text-muted-foreground" data-testid="breadcrumbs">
+            <Link href="/" className="hover:text-foreground">
+              Programas
+            </Link>
+            <span>›</span>
+            <Link href={`/session/${sessionId}`} className="hover:text-foreground">
+              {session.title}
+            </Link>
+            <span>›</span>
+            <span className="text-foreground font-medium">{block.title}</span>
+          </nav>
+        </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
           <aside className="lg:col-span-1">
-            <Card className="p-4 sticky top-24">
+            <div className="sticky top-24">
               <h3 className="font-semibold mb-4 text-sm text-muted-foreground uppercase tracking-wide">
-                Sections
+                Contenido
               </h3>
-              <nav className="space-y-1">
+              <nav className="space-y-2">
                 {block.sections.map((section, index) => (
                   <button
                     key={section.id}
                     onClick={() => scrollToSection(section.id)}
-                    className={`w-full text-left p-2 rounded-md text-sm hover-elevate active-elevate-2 cursor-pointer flex items-center gap-2 ${
-                      activeSection === section.id ? 'bg-primary/10 text-primary font-medium' : 'text-muted-foreground'
+                    className={`w-full text-left p-3 rounded-lg text-sm transition-all cursor-pointer flex items-center gap-3 ${
+                      activeSection === section.id 
+                        ? 'bg-accent/50 text-accent-foreground font-medium border-l-4 border-primary' 
+                        : 'text-muted-foreground hover:bg-muted'
                     }`}
                     data-testid={`link-section-${section.id}`}
                   >
-                    <span className="w-6 h-6 rounded flex items-center justify-center bg-background text-xs font-semibold flex-shrink-0">
+                    <span className={`w-7 h-7 rounded-full flex items-center justify-center text-xs font-semibold flex-shrink-0 ${
+                      activeSection === section.id ? 'bg-primary text-primary-foreground' : 'bg-muted text-muted-foreground'
+                    }`}>
                       {index + 1}
                     </span>
-                    <span className="line-clamp-1">{section.title}</span>
+                    <span className="line-clamp-2">{section.title}</span>
                   </button>
                 ))}
               </nav>
-            </Card>
+            </div>
           </aside>
 
           <div className="lg:col-span-3">
-            <Card className="p-8">
-              <h2 className="text-3xl font-bold mb-8" data-testid="text-block-title">{block.title}</h2>
+            <Card className="p-8 lg:p-12">
+              <h2 className="text-3xl lg:text-4xl font-bold mb-8 text-foreground" data-testid="text-block-title">{block.title}</h2>
               
-              <div className="space-y-12">
+              <div className="space-y-16">
                 {block.sections.map((section) => (
                   <section 
                     key={section.id} 
                     id={`section-${section.id}`}
                     className="scroll-mt-24"
                   >
-                    <h3 className="text-xl font-semibold mb-4 text-primary" data-testid={`heading-${section.id}`}>
-                      --- Section: {section.title} ---
+                    <h3 className="text-2xl font-semibold mb-4 text-primary" data-testid={`heading-${section.id}`}>
+                      {section.title}
                     </h3>
-                    <div className="prose prose-slate dark:prose-invert max-w-none">
-                      <p>{section.content}</p>
+                    <div className="prose prose-slate dark:prose-invert max-w-none text-base leading-relaxed">
+                      <p className="text-muted-foreground">{section.content}</p>
                     </div>
                   </section>
                 ))}

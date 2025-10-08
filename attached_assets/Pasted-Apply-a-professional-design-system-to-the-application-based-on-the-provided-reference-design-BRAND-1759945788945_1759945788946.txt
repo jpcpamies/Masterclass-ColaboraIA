@@ -1,0 +1,108 @@
+Apply a professional design system to the application based on the provided reference design:
+
+BRAND IDENTITY:
+
+Color Palette (Based on AI Academia reference):
+- Primary brand color: Indigo/Purple (#6366f1) for primary buttons and interactive elements
+- Secondary brand color: Orange/Coral (#f97316) for secondary CTAs and accents
+- Background: Pure white (#ffffff) for main areas
+- Card background: White (#ffffff) with subtle shadows
+- Text primary: Very dark gray/black (#0f172a) for headings
+- Text secondary: Medium gray (#64748b) for descriptions and metadata
+- Border/Divider: Very light gray (#e2e8f0)
+- Badge background: Light blue (#dbeafe) with blue text (#2563eb)
+- Success/Available: Green accent (#10b981)
+
+Typography System:
+- Font family: System fonts (Inter, -apple-system, BlinkMacSystemFont, "Segoe UI")
+- Page title: 32px, bold, dark (#0f172a)
+- Section headings: 24px, semi-bold
+- Card titles: 18px, semi-bold
+- Body text: 16px, regular weight
+- Metadata/small text: 14px, regular
+- Line height: 1.6 for body, 1.2 for headings
+
+Spacing System:
+- Container max-width: 1200px centered
+- Section padding: 64px vertical
+- Card spacing: 24px gap between cards
+- Internal card padding: 24px
+- Button padding: 12px 24px
+
+COMPONENT STYLING:
+
+Header (Navigation):
+- White background with subtle bottom border
+- Logo/icon on left with "AI Academia" text
+- Navigation links in center: "Home", "Programas"
+- Right side: "Sign In" (text button) + "Sign Up" (orange/coral filled button)
+- Height: 64px
+- Sticky/fixed at top
+
+Page Title Section:
+- Large heading: "Programas de IA" style (32px, bold)
+- Subtitle below: gray text describing the section
+- Generous top/bottom padding
+
+Session Cards (Home Page):
+- White cards with subtle shadow on hover
+- Rounded corners: 12px
+- Badge at top left: "Profesional" style (light blue background, blue text, small, rounded)
+- Rating display: Star icon + "4.8" number
+- Card title: bold, 18px
+- Description: gray text, 14px
+- Metadata row: clock icon + duration, book icon + "Programa"
+- Primary button at bottom: Full width, indigo/purple (#6366f1), rounded, "Ver Programa"
+- Card layout: 3 columns on desktop, stack on mobile
+
+Block Cards (Session Page - "Contenido del Programa"):
+- Similar card style to session cards
+- Numbered badge on left (circular, filled with brand color, white number)
+- Title + subtitle structure
+- Duration display on right
+- "Iniciar Módulo" button with play icon
+- Expand/collapse functionality for details
+
+Breadcrumbs:
+- Small text (14px), gray color
+- Back arrow + "Volver a Programas" link style
+- Breadcrumb separator: ">"
+
+Block Page Sidebar:
+- Clean white background
+- Section numbers in circles (matching brand color)
+- Active section: highlighted background (#f8fafc) + left border accent (brand color)
+- Section titles: medium weight
+- Smooth scroll behavior
+
+Buttons:
+- Primary: Indigo/purple background (#6366f1), white text, rounded (8px)
+- Secondary: Orange/coral background (#f97316), white text, rounded (8px)
+- Hover: slightly darker shade + subtle lift
+- Text buttons: no background, colored text
+
+Cards:
+- Shadow: subtle (0 1px 3px rgba(0,0,0,0.1))
+- Hover shadow: elevated (0 4px 12px rgba(0,0,0,0.15))
+- Smooth transition on hover
+
+Badges:
+- Small, rounded (full rounded corners)
+- Light background with matching darker text
+- Examples: "Profesional", "Available", "Coming Soon"
+
+RESPONSIVE BEHAVIOR:
+- Mobile-first grid system
+- Cards: 3 columns → 2 columns → 1 column
+- Header: collapse to hamburger menu on mobile (mention for future)
+- Maintain readability and touch targets on all devices
+
+CRITICAL RULES:
+- Professional, clean aesthetic matching the reference
+- Generous white space
+- Subtle shadows, not heavy
+- Consistent border radius (8-12px)
+- Smooth transitions (200-300ms)
+- High contrast for accessibility
+
+Apply this design system consistently across all pages, matching the professional look of the reference images.
