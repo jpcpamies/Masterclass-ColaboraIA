@@ -1,0 +1,68 @@
+CRITICAL CORRECTIONS TO NAVIGATION STRUCTURE:
+
+Update the application with the correct session names and block sidebar structure:
+
+HOME PAGE - UPDATE SESSION NAMES:
+Replace the current 4 session cards with these exact names:
+- Session 1: "El Setup del Explorador Digital"
+- Session 2: "El Colaborador Experto"  
+- Session 3: "El Creador Visual"
+- Session 4: "El Integrador - Tu Primer Proyecto"
+
+Keep status indicators: Session 1 = "Available", Sessions 2-4 = "Coming Soon"
+
+SESSION PAGE - UPDATE BLOCK NAMES FOR SESSION 1:
+Replace the current 4 block cards with these exact names:
+- Block 1: "El Escriba Personal"
+- Block 2: "El Cazador de Pantallas"
+- Block 3: "La Biblioteca de Comandos"
+- Block 4: "El Transcriptor Multicanal"
+
+BLOCK PAGE - CRITICAL SIDEBAR STRUCTURE CHANGE:
+
+Current behavior (INCORRECT): Sidebar shows block names (El Escriba, El Observador, etc.)
+
+New behavior (CORRECT): Sidebar must show INTERNAL SECTIONS of the current block:
+
+Fixed sidebar with these 5 sections (same for ALL blocks):
+1. EL PROBLEMA
+2. LA SOLUCIÓN
+3. CÓMO IMPLEMENTARLO
+4. AHORA TÚ
+5. PLAN B
+
+SIDEBAR FUNCTIONALITY:
+- Fixed position on the left while scrolling
+- Clicking each section should scroll to that section in the main content area
+- Active section should be visually highlighted
+- No scroll needed in sidebar (only 5 items, always visible)
+
+MAIN CONTENT AREA STRUCTURE:
+For now, use placeholder content for each section following this pattern:
+
+--- Section: EL PROBLEMA ---
+[Placeholder: Problem description will appear here]
+
+--- Section: LA SOLUCIÓN ---
+[Placeholder: Solution explanation will appear here]
+
+--- Section: CÓMO IMPLEMENTARLO ---
+[Placeholder: Implementation steps will appear here]
+
+--- Section: AHORA TÚ ---
+[Placeholder: Hands-on exercise will appear here]
+
+--- Section: PLAN B ---
+[Placeholder: Troubleshooting guide will appear here]
+
+BREADCRUMB UPDATE:
+Update breadcrumbs to show: "Masterclass > [Session Name] > [Block Name]"
+
+CRITICAL RULES:
+- Sidebar sections are the SAME for all blocks (content changes, structure doesn't)
+- Sidebar must remain fixed during scroll
+- Clicking sidebar items must scroll smoothly to corresponding content section
+- NO styling yet - focus on structure and navigation behavior
+- All content is placeholder for now
+
+Test that sidebar navigation works: click each section and verify smooth scroll to content.

@@ -3,14 +3,42 @@ import { sessions } from "../data/content";
 import { Card } from "@/components/ui/card";
 import ThemeToggle from "@/components/ThemeToggle";
 import { GraduationCap, ChevronRight, Home } from "lucide-react";
+import { useEffect, useState } from "react";
 
 export default function BlockPage() {
   const params = useParams();
   const sessionId = params.sessionId;
   const blockId = params.blockId;
+  const [activeSection, setActiveSection] = useState<string>("problema");
 
   const session = sessions.find((s) => s.id === sessionId);
   const block = session?.blocks.find((b) => b.id === blockId);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const sections = block?.sections || [];
+      for (const section of sections) {
+        const element = document.getElementById(`section-${section.id}`);
+        if (element) {
+          const rect = element.getBoundingClientRect();
+          if (rect.top >= 0 && rect.top < window.innerHeight / 2) {
+            setActiveSection(section.id);
+            break;
+          }
+        }
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, [block]);
+
+  const scrollToSection = (sectionId: string) => {
+    const element = document.getElementById(`section-${sectionId}`);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
 
   if (!session || !block) {
     return <div>Block not found</div>;
@@ -52,23 +80,23 @@ export default function BlockPage() {
           <aside className="lg:col-span-1">
             <Card className="p-4 sticky top-24">
               <h3 className="font-semibold mb-4 text-sm text-muted-foreground uppercase tracking-wide">
-                Sidebar
+                Sections
               </h3>
               <nav className="space-y-1">
-                {session.blocks.map((b, index) => (
-                  <Link key={b.id} href={`/session/${sessionId}/block/${b.id}`}>
-                    <div
-                      className={`p-2 rounded-md text-sm hover-elevate active-elevate-2 cursor-pointer flex items-center gap-2 ${
-                        b.id === blockId ? 'bg-primary/10 text-primary font-medium' : 'text-muted-foreground'
-                      }`}
-                      data-testid={`link-block-${b.id}`}
-                    >
-                      <span className="w-6 h-6 rounded flex items-center justify-center bg-background text-xs font-semibold flex-shrink-0">
-                        {index + 1}
-                      </span>
-                      <span className="line-clamp-1">{b.title}</span>
-                    </div>
-                  </Link>
+                {block.sections.map((section, index) => (
+                  <button
+                    key={section.id}
+                    onClick={() => scrollToSection(section.id)}
+                    className={`w-full text-left p-2 rounded-md text-sm hover-elevate active-elevate-2 cursor-pointer flex items-center gap-2 ${
+                      activeSection === section.id ? 'bg-primary/10 text-primary font-medium' : 'text-muted-foreground'
+                    }`}
+                    data-testid={`link-section-${section.id}`}
+                  >
+                    <span className="w-6 h-6 rounded flex items-center justify-center bg-background text-xs font-semibold flex-shrink-0">
+                      {index + 1}
+                    </span>
+                    <span className="line-clamp-1">{section.title}</span>
+                  </button>
                 ))}
               </nav>
             </Card>
@@ -76,9 +104,23 @@ export default function BlockPage() {
 
           <div className="lg:col-span-3">
             <Card className="p-8">
-              <h2 className="text-3xl font-bold mb-6" data-testid="text-block-title">{block.title}</h2>
-              <div className="prose prose-slate dark:prose-invert max-w-none">
-                <p>{block.content}</p>
+              <h2 className="text-3xl font-bold mb-8" data-testid="text-block-title">{block.title}</h2>
+              
+              <div className="space-y-12">
+                {block.sections.map((section) => (
+                  <section 
+                    key={section.id} 
+                    id={`section-${section.id}`}
+                    className="scroll-mt-24"
+                  >
+                    <h3 className="text-xl font-semibold mb-4 text-primary" data-testid={`heading-${section.id}`}>
+                      --- Section: {section.title} ---
+                    </h3>
+                    <div className="prose prose-slate dark:prose-invert max-w-none">
+                      <p>{section.content}</p>
+                    </div>
+                  </section>
+                ))}
               </div>
             </Card>
           </div>
