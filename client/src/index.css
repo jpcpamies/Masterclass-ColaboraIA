@@ -36,6 +36,12 @@ body {
 
   --border: 214 32% 91%;
 
+  --text-body: 215 25% 27%;
+
+  --text-secondary: 215 16% 47%;
+
+  --text-muted: 214 20% 69%;
+
   --card: 0 0% 100%;
 
   --card-foreground: 222 47% 11%;
@@ -68,17 +74,17 @@ body {
 
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 21 90% 52%;
+  --secondary: 214 32% 91%;
 
-  --secondary-foreground: 0 0% 100%;
+  --secondary-foreground: 215 16% 47%;
 
   --muted: 210 40% 96%;
 
   --muted-foreground: 215 16% 47%;
 
-  --accent: 213 97% 87%;
+  --accent: 250 100% 97%;
 
-  --accent-foreground: 217 91% 60%;
+  --accent-foreground: 244 63% 60%;
 
   --destructive: 0 72% 51%;
 

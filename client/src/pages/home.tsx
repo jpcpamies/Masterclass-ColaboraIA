@@ -43,8 +43,8 @@ export default function HomePage() {
                   </Badge>
                   {session.status === "active" && (
                     <div className="flex items-center gap-1 text-sm shrink-0">
-                      <Star className="w-4 h-4 fill-yellow-400 text-yellow-400" />
-                      <span className="font-semibold">4.8</span>
+                      <Star className="w-4 h-4 fill-yellow-400 text-yellow-400 stroke-yellow-400" />
+                      <span className="font-semibold text-foreground">4.8</span>
                     </div>
                   )}
                 </div>

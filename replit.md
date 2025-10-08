@@ -53,10 +53,13 @@ Preferred communication style: Simple, everyday language.
 
 ### Design System
 
-**Color Palette Strategy**: Dual-theme system with carefully crafted light and dark modes:
-- Primary colors use deep blue tones for trust and professionalism (245° hue)
-- Accent colors use teal (165° hue) for CTAs and progress indicators
-- Semantic color tokens for background, surface, border, and text variants
+**Color Palette Strategy**: Monochrome + Purple accent system with light and dark mode support:
+- Primary: Purple/Indigo (#6366f1) for active states, buttons, and "Profesional" badges
+- Secondary: Gray palette (#e2e8f0, #64748b) for disabled states and "Próximamente" badges
+- Text: Hierarchical grays from very dark (#0f172a) for headings to light gray (#94a3b8) for muted text
+- Accent: Light purple (#ede9fe) for badge backgrounds
+- Special: Golden yellow (#fbbf24) for star ratings only
+- NO orange/coral colors anywhere in the application
 - CSS custom properties enable dynamic theming
 
 **Layout System**: Consistent spacing using Tailwind's spacing scale (2, 4, 6, 8, 12, 16 units). Responsive design with mobile-first approach using Tailwind breakpoints.
