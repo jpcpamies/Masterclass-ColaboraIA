@@ -1,10 +1,9 @@
 import { Link, useParams } from "wouter";
 import { sessions } from "../data/content";
-import BlockCard from "@/components/BlockCard";
-import Breadcrumbs from "@/components/Breadcrumbs";
-import ThemeToggle from "@/components/ThemeToggle";
+import { Card, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, GraduationCap } from "lucide-react";
+import ThemeToggle from "@/components/ThemeToggle";
+import { GraduationCap, ChevronRight, Home } from "lucide-react";
 
 export default function SessionPage() {
   const params = useParams();
@@ -13,19 +12,7 @@ export default function SessionPage() {
   const session = sessions.find((s) => s.id === sessionId);
 
   if (!session) {
-    return (
-      <div className="min-h-screen bg-background flex items-center justify-center">
-        <div className="text-center">
-          <h1 className="text-2xl font-bold mb-2">Session not found</h1>
-          <Link href="/">
-            <Button variant="outline" className="gap-2 mt-4">
-              <ArrowLeft className="w-4 h-4" />
-              Back to Home
-            </Button>
-          </Link>
-        </div>
-      </div>
-    );
+    return <div>Session not found</div>;
   }
 
   return (
@@ -39,8 +26,7 @@ export default function SessionPage() {
               </div>
             </Link>
             <div>
-              <h1 className="text-xl font-bold">Support Academy</h1>
-              <p className="text-sm text-muted-foreground">AI Masterclass</p>
+              <h1 className="text-xl font-bold">Masterclass: Collaborate with Artificial Intelligence</h1>
             </div>
           </div>
           <ThemeToggle />
@@ -48,37 +34,42 @@ export default function SessionPage() {
       </header>
 
       <main className="container mx-auto px-4 py-8">
-        <div className="mb-6">
-          <Breadcrumbs items={[{ label: session.title }]} />
-        </div>
+        <nav className="flex items-center gap-2 text-sm text-muted-foreground mb-6" data-testid="breadcrumbs">
+          <Link href="/" className="hover-elevate active-elevate-2 p-1 rounded-md flex items-center gap-1">
+            <Home className="w-4 h-4" />
+            <span>Masterclass</span>
+          </Link>
+          <ChevronRight className="w-4 h-4" />
+          <span className="text-foreground font-medium">{session.title}</span>
+        </nav>
 
-        <div className="mb-8">
-          <div className="flex items-start justify-between gap-4 mb-4">
-            <div className="flex-1">
-              <h2 className="text-3xl font-bold mb-2" data-testid="text-session-title">{session.title}</h2>
-              <p className="text-muted-foreground">{session.description}</p>
-            </div>
-            <Link href="/">
-              <Button variant="outline" className="gap-2" data-testid="button-back-home">
-                <ArrowLeft className="w-4 h-4" />
-                Back
-              </Button>
-            </Link>
+        <h2 className="text-3xl font-bold mb-6" data-testid="text-session-title">{session.title}</h2>
+
+        {session.status === "coming-soon" ? (
+          <div className="text-center py-12">
+            <p className="text-xl text-muted-foreground">Coming Soon</p>
           </div>
-        </div>
-
-        <div className="space-y-3">
-          <h3 className="text-xl font-semibold mb-4">Course Blocks</h3>
-          {session.blocks.map((block, index) => (
-            <BlockCard
-              key={block.id}
-              sessionId={sessionId!}
-              blockId={block.id}
-              title={block.title}
-              index={index + 1}
-            />
-          ))}
-        </div>
+        ) : (
+          <div className="space-y-3">
+            {session.blocks.map((block, index) => (
+              <Link key={block.id} href={`/session/${sessionId}/block/${block.id}`}>
+                <Card className="hover-elevate active-elevate-2 cursor-pointer" data-testid={`card-block-${block.id}`}>
+                  <CardHeader>
+                    <div className="flex items-center justify-between gap-4">
+                      <div className="flex items-center gap-3">
+                        <div className="w-8 h-8 rounded-md bg-primary/10 flex items-center justify-center flex-shrink-0">
+                          <span className="text-sm font-semibold text-primary">{index + 1}</span>
+                        </div>
+                        <CardTitle className="text-base">{block.title}</CardTitle>
+                      </div>
+                      <ChevronRight className="w-5 h-5 text-muted-foreground flex-shrink-0" />
+                    </div>
+                  </CardHeader>
+                </Card>
+              </Link>
+            ))}
+          </div>
+        )}
       </main>
     </div>
   );

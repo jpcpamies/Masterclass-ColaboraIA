@@ -1,5 +1,7 @@
+import { Link } from "wouter";
 import { sessions } from "../data/content";
-import SessionCard from "@/components/SessionCard";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 import ThemeToggle from "@/components/ThemeToggle";
 import { GraduationCap } from "lucide-react";
 
@@ -13,8 +15,7 @@ export default function HomePage() {
               <GraduationCap className="w-6 h-6 text-primary-foreground" />
             </div>
             <div>
-              <h1 className="text-xl font-bold" data-testid="text-app-title">Support Academy</h1>
-              <p className="text-sm text-muted-foreground">AI Masterclass</p>
+              <h1 className="text-xl font-bold" data-testid="text-app-title">Masterclass: Collaborate with Artificial Intelligence</h1>
             </div>
           </div>
           <ThemeToggle />
@@ -22,22 +23,31 @@ export default function HomePage() {
       </header>
 
       <main className="container mx-auto px-4 py-8">
-        <div className="mb-8">
-          <h2 className="text-3xl font-bold mb-2">Welcome to the AI Masterclass</h2>
-          <p className="text-muted-foreground">
-            Explore our comprehensive sessions and master artificial intelligence concepts
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {sessions.map((session) => (
-            <SessionCard
-              key={session.id}
-              id={session.id}
-              title={session.title}
-              description={session.description}
-              blockCount={session.blocks.length}
-            />
+            <div key={session.id}>
+              {session.status === "active" ? (
+                <Link href={`/session/${session.id}`}>
+                  <Card className="hover-elevate active-elevate-2 cursor-pointer h-full" data-testid={`card-session-${session.id}`}>
+                    <CardHeader>
+                      <CardTitle>{session.title}</CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                      <Badge variant="default">Available</Badge>
+                    </CardContent>
+                  </Card>
+                </Link>
+              ) : (
+                <Card className="opacity-60 h-full" data-testid={`card-session-${session.id}`}>
+                  <CardHeader>
+                    <CardTitle>{session.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <Badge variant="secondary">Coming Soon</Badge>
+                  </CardContent>
+                </Card>
+              )}
+            </div>
           ))}
         </div>
       </main>

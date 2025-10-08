@@ -7,70 +7,54 @@ export interface Block {
 export interface Session {
   id: string;
   title: string;
-  description: string;
+  status: "active" | "coming-soon";
   blocks: Block[];
 }
 
 export const sessions: Session[] = [
   {
     id: "session-1",
-    title: "Introduction to AI",
-    description: "Learn the fundamentals of artificial intelligence",
+    title: "Foundational Tools",
+    status: "active",
     blocks: [
       {
-        id: "block-1-1",
-        title: "What is AI?",
-        content: "Content for What is AI block"
+        id: "block-1",
+        title: "El Escriba",
+        content: "Content for El Escriba will appear here"
       },
       {
-        id: "block-1-2",
-        title: "History of AI",
-        content: "Content for History of AI block"
+        id: "block-2",
+        title: "El Observador",
+        content: "Content for El Observador will appear here"
       },
       {
-        id: "block-1-3",
-        title: "AI Applications",
-        content: "Content for AI Applications block"
+        id: "block-3",
+        title: "La Memoria Extendida",
+        content: "Content for La Memoria Extendida will appear here"
+      },
+      {
+        id: "block-4",
+        title: "El Intérprete",
+        content: "Content for El Intérprete will appear here"
       }
     ]
   },
   {
     id: "session-2",
-    title: "Machine Learning Basics",
-    description: "Understanding machine learning concepts and techniques",
-    blocks: [
-      {
-        id: "block-2-1",
-        title: "Types of ML",
-        content: "Content for Types of ML block"
-      },
-      {
-        id: "block-2-2",
-        title: "Training Models",
-        content: "Content for Training Models block"
-      }
-    ]
+    title: "Advanced Integration",
+    status: "coming-soon",
+    blocks: []
   },
   {
     id: "session-3",
-    title: "Neural Networks",
-    description: "Deep dive into neural network architectures",
-    blocks: [
-      {
-        id: "block-3-1",
-        title: "Perceptrons",
-        content: "Content for Perceptrons block"
-      },
-      {
-        id: "block-3-2",
-        title: "Deep Learning",
-        content: "Content for Deep Learning block"
-      },
-      {
-        id: "block-3-3",
-        title: "CNNs and RNNs",
-        content: "Content for CNNs and RNNs block"
-      }
-    ]
+    title: "Practical Applications",
+    status: "coming-soon",
+    blocks: []
+  },
+  {
+    id: "session-4",
+    title: "Expert Workflows",
+    status: "coming-soon",
+    blocks: []
   }
 ];

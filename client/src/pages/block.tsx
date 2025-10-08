@@ -1,11 +1,8 @@
 import { Link, useParams } from "wouter";
 import { sessions } from "../data/content";
-import Breadcrumbs from "@/components/Breadcrumbs";
-import BlockNavigation from "@/components/BlockNavigation";
-import ThemeToggle from "@/components/ThemeToggle";
-import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import { GraduationCap, ArrowLeft } from "lucide-react";
+import ThemeToggle from "@/components/ThemeToggle";
+import { GraduationCap, ChevronRight, Home } from "lucide-react";
 
 export default function BlockPage() {
   const params = useParams();
@@ -16,24 +13,8 @@ export default function BlockPage() {
   const block = session?.blocks.find((b) => b.id === blockId);
 
   if (!session || !block) {
-    return (
-      <div className="min-h-screen bg-background flex items-center justify-center">
-        <div className="text-center">
-          <h1 className="text-2xl font-bold mb-2">Block not found</h1>
-          <Link href="/">
-            <Button variant="outline" className="gap-2 mt-4">
-              <ArrowLeft className="w-4 h-4" />
-              Back to Home
-            </Button>
-          </Link>
-        </div>
-      </div>
-    );
+    return <div>Block not found</div>;
   }
-
-  const currentBlockIndex = session.blocks.findIndex((b) => b.id === blockId);
-  const previousBlock = currentBlockIndex > 0 ? session.blocks[currentBlockIndex - 1] : undefined;
-  const nextBlock = currentBlockIndex < session.blocks.length - 1 ? session.blocks[currentBlockIndex + 1] : undefined;
 
   return (
     <div className="min-h-screen bg-background">
@@ -46,8 +27,7 @@ export default function BlockPage() {
               </div>
             </Link>
             <div>
-              <h1 className="text-xl font-bold">Support Academy</h1>
-              <p className="text-sm text-muted-foreground">AI Masterclass</p>
+              <h1 className="text-xl font-bold">Masterclass: Collaborate with Artificial Intelligence</h1>
             </div>
           </div>
           <ThemeToggle />
@@ -55,26 +35,24 @@ export default function BlockPage() {
       </header>
 
       <main className="container mx-auto px-4 py-8">
-        <div className="mb-6 flex items-center justify-between gap-4">
-          <Breadcrumbs
-            items={[
-              { label: session.title, href: `/session/${sessionId}` },
-              { label: block.title }
-            ]}
-          />
-          <Link href={`/session/${sessionId}`}>
-            <Button variant="outline" size="sm" className="gap-2" data-testid="button-back-session">
-              <ArrowLeft className="w-4 h-4" />
-              Back to Session
-            </Button>
+        <nav className="flex items-center gap-2 text-sm text-muted-foreground mb-6" data-testid="breadcrumbs">
+          <Link href="/" className="hover-elevate active-elevate-2 p-1 rounded-md flex items-center gap-1">
+            <Home className="w-4 h-4" />
+            <span>Masterclass</span>
           </Link>
-        </div>
+          <ChevronRight className="w-4 h-4" />
+          <Link href={`/session/${sessionId}`} className="hover-elevate active-elevate-2 p-1 rounded-md hover:text-foreground">
+            {session.title}
+          </Link>
+          <ChevronRight className="w-4 h-4" />
+          <span className="text-foreground font-medium">{block.title}</span>
+        </nav>
 
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
           <aside className="lg:col-span-1">
             <Card className="p-4 sticky top-24">
               <h3 className="font-semibold mb-4 text-sm text-muted-foreground uppercase tracking-wide">
-                {session.title}
+                Sidebar
               </h3>
               <nav className="space-y-1">
                 {session.blocks.map((b, index) => (
@@ -98,24 +76,10 @@ export default function BlockPage() {
 
           <div className="lg:col-span-3">
             <Card className="p-8">
-              <div className="mb-6">
-                <div className="flex items-center gap-2 mb-3">
-                  <span className="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center text-sm font-semibold text-primary">
-                    {currentBlockIndex + 1}
-                  </span>
-                  <h2 className="text-3xl font-bold" data-testid="text-block-title">{block.title}</h2>
-                </div>
-              </div>
-
+              <h2 className="text-3xl font-bold mb-6" data-testid="text-block-title">{block.title}</h2>
               <div className="prose prose-slate dark:prose-invert max-w-none">
                 <p>{block.content}</p>
               </div>
-
-              <BlockNavigation
-                sessionId={sessionId!}
-                previousBlock={previousBlock}
-                nextBlock={nextBlock}
-              />
             </Card>
           </div>
         </div>
