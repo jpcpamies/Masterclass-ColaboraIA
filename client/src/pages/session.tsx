@@ -93,7 +93,7 @@ export default function SessionPage() {
                   <YouTubeEmbed videoId="xIaRbCWwvaQ" title="Grabación completa - Parte 3" />
                   <p className="text-sm text-muted-foreground mt-2 flex items-center gap-1">
                     <Clock className="w-4 h-4" />
-                    30 min
+                    33:30 min
                   </p>
                 </div>
               </div>
