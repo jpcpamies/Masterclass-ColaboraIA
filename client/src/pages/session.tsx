@@ -141,20 +141,20 @@ export default function SessionPage() {
                 {tutorialVideos.map((blockGroup, idx) => (
                   <div key={idx}>
                     <h4 className="text-base sm:text-lg font-semibold mb-4 text-foreground">{blockGroup.block}</h4>
-                    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+                    <div className="flex flex-wrap gap-4 items-start">
                       {blockGroup.videos.map((video, videoIdx) => (
                         <button
                           key={videoIdx}
                           onClick={() => setSelectedVideo({ title: video.title, videoId: video.videoId })}
-                          className="group cursor-pointer text-left"
+                          className="group cursor-pointer text-left w-[calc(50%-0.5rem)] sm:w-[170px]"
                           data-testid={`button-tutorial-${idx}-${videoIdx}`}
                         >
-                          <div className="aspect-square rounded-lg bg-gradient-to-br from-purple-600 to-indigo-500 flex items-center justify-center mb-3 transition-all duration-300 group-hover:scale-105 shadow-lg group-hover:shadow-xl">
+                          <div className="w-full sm:w-[170px] h-[170px] rounded-lg bg-gradient-to-br from-purple-600 to-indigo-500 flex items-center justify-center mb-3 transition-all duration-300 group-hover:scale-105 shadow-lg group-hover:shadow-xl">
                             <div className="w-14 h-14 rounded-full bg-black/20 backdrop-blur-sm flex items-center justify-center transition-all duration-300 group-hover:bg-black/30">
                               <Play className="w-7 h-7 text-white fill-white" />
                             </div>
                           </div>
-                          <h5 className="font-semibold text-sm mb-1 text-foreground line-clamp-2">{video.title}</h5>
+                          <h5 className="font-semibold text-sm mb-1 text-foreground line-clamp-2 max-w-[170px]">{video.title}</h5>
                           <p className="text-xs text-muted-foreground">{video.duration}</p>
                         </button>
                       ))}
