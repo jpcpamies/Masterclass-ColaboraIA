@@ -121,7 +121,7 @@ export default function SessionPage() {
             <div className="mb-10 sm:mb-12 lg:mb-16">
               <h3 className="text-xl sm:text-2xl font-semibold mb-6 sm:mb-8">Grabación completa de la sesión</h3>
               <div className="flex flex-wrap gap-4 items-start">
-                {sessionMainVideos[sessionId]?.map((video, idx) => (
+                {sessionId && sessionMainVideos[sessionId]?.map((video, idx) => (
                   <button
                     key={idx}
                     onClick={() => setSelectedVideo({ title: video.title, videoId: video.videoId })}
