@@ -155,7 +155,9 @@ export default function SessionPage() {
                     data-testid="link-session-resources"
                   >
                     <div className="w-full sm:w-[170px] h-[170px] rounded-lg border bg-card flex items-center justify-center mb-3 transition-all duration-300 hover-elevate active-elevate-2">
-                      <ExternalLink className="w-12 h-12 text-primary" />
+                      <div className="w-14 h-14 rounded-full bg-primary flex items-center justify-center">
+                        <ExternalLink className="w-7 h-7 text-primary-foreground" />
+                      </div>
                     </div>
                     <h5 className="font-semibold text-sm mb-2 text-foreground max-w-[170px]">Guía rápida</h5>
                     <p className="text-xs text-muted-foreground">Recursos externos</p>
