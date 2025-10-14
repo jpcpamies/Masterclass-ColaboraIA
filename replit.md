@@ -48,8 +48,11 @@ Preferred communication style: Simple, everyday language.
 
 **Data Flow**: Content is currently hard-coded in `client/src/data/content.ts` with a hierarchical structure:
 - Sessions contain multiple Blocks
-- Each Block has an ID, title, and content
+- Each Block contains 4 sections: EL PROBLEMA, LA SOLUCIÓN, CÓMO IMPLEMENTARLO, AHORA TÚ
+- Block 1 ("El Escriba Personal") has complete Spanish content from PDF source
+- Other blocks use placeholder content
 - Data is typed with TypeScript interfaces
+- Note: PLAN B section has been removed from the structure
 
 ### Design System
 
