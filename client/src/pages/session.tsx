@@ -201,13 +201,7 @@ export default function SessionPage() {
                         <span className="text-base sm:text-lg font-bold text-primary-foreground">{index + 1}</span>
                       </div>
                       <div className="flex-1 min-w-0 w-full sm:w-auto">
-                        <CardTitle className="text-base sm:text-lg mb-1">{block.title}</CardTitle>
-                        <CardDescription className="flex items-center gap-4 text-sm">
-                          <span className="flex items-center gap-1">
-                            <Clock className="w-4 h-4" />
-                            30 min
-                          </span>
-                        </CardDescription>
+                        <CardTitle className="text-base sm:text-lg">{block.title}</CardTitle>
                       </div>
                       <Link href={`/session/${sessionId}/block/${block.id}`} className="w-full sm:w-auto">
                         <Button className="gap-2 w-full sm:w-auto min-h-11" data-testid={`button-block-${block.id}`}>
