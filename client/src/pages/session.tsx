@@ -146,23 +146,27 @@ export default function SessionPage() {
             {sessionId === "session-2" && (
               <div className="mb-10 sm:mb-12 lg:mb-16">
                 <h3 className="text-xl sm:text-2xl font-semibold mb-6 sm:mb-8">Recursos de la sesión</h3>
-                <div className="flex flex-wrap gap-4 items-start">
-                  <a
-                    href="https://claude.ai/public/artifacts/e70e6ec2-d80b-4542-894d-1858139ce82f?fullscreen=true"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group cursor-pointer text-left w-[calc(50%-0.5rem)] sm:w-[170px]"
-                    data-testid="link-session-resources"
-                  >
-                    <div className="w-full sm:w-[170px] h-[170px] rounded-lg border bg-card flex items-center justify-center mb-3 transition-all duration-300 hover-elevate active-elevate-2">
-                      <div className="w-14 h-14 rounded-full bg-primary flex items-center justify-center">
-                        <ExternalLink className="w-7 h-7 text-primary-foreground" />
+                <a
+                  href="https://claude.ai/public/artifacts/e70e6ec2-d80b-4542-894d-1858139ce82f?fullscreen=true"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block w-full sm:w-1/2"
+                  data-testid="link-session-resources"
+                >
+                  <Card className="transition-all hover:shadow-md hover-elevate active-elevate-2 cursor-pointer">
+                    <CardHeader className="p-4 sm:p-6">
+                      <div className="flex items-center gap-3 sm:gap-4">
+                        <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                          <ExternalLink className="w-5 h-5 sm:w-6 sm:h-6 text-primary-foreground" />
+                        </div>
+                        <div className="flex-1 min-w-0">
+                          <CardTitle className="text-base sm:text-lg mb-1">Guía rápida</CardTitle>
+                          <p className="text-xs sm:text-sm text-muted-foreground">Recursos externos</p>
+                        </div>
                       </div>
-                    </div>
-                    <h5 className="font-semibold text-sm mb-2 text-foreground max-w-[170px]">Guía rápida</h5>
-                    <p className="text-xs text-muted-foreground">Recursos externos</p>
-                  </a>
-                </div>
+                    </CardHeader>
+                  </Card>
+                </a>
               </div>
             )}
 
