@@ -1004,22 +1004,90 @@ Este es el primer pilar de cómo trabajar con IA de forma profesional. Has apren
   }
 ];
 
-// Session 2 - Block 2: El Autodidacta (3 sections - placeholder)
+// Session 2 - Block 2: El Autodidacta (3 sections)
 const session2Block2Sections: Section[] = [
   {
     id: "problema",
-    title: "EL PROBLEMA",
-    content: `[Contenido del Bloque 2 - El Autodidacta por completar]`
+    title: "EL PROBLEMA: CUANDO EL CONOCIMIENTO ESTÁ DISPERSO",
+    content: `¿Te ha pasado esto? Tienes información valiosa desperdigada por todas partes. Ese PDF que descargaste hace dos semanas con información importante. Tres vídeos de YouTube que guardaste en favoritos porque explicaban exactamente lo que necesitabas. Artículos web que dejaste abiertos en pestañas del navegador. Documentos en Drive con notas de aquella reunión. Audio de un webinar que grabaste.
+
+El contenido está ahí, disperso, esperando. Pero cuando realmente necesitas estudiarlo o aplicarlo, te enfrentas a un problema: **leer todo manualmente lleva horas**. Y no solo eso, mientras lees y saltas entre fuentes diferentes, tu cerebro tiene que hacer el trabajo pesado de conectar las ideas, encontrar las contradicciones, identificar los patrones. Es agotador y lento.
+
+### El problema de validar tu trabajo
+
+Luego está el otro problema: necesitas validar tu trabajo pero no tienes a quién preguntar. Has creado un documento, preparado una presentación, escrito un análisis. ¿Está bien? ¿Tiene puntos ciegos que no estás viendo? ¿Hay forma de mejorarlo antes de enviarlo? Necesitarías un **crítico profesional** que analice tu trabajo desde diferentes ángulos, pero no tienes acceso a esa perspectiva externa.
+
+Y cuando decides aprender algo completamente nuevo, el desafío se multiplica. No sabes por dónde empezar. Las fuentes que encuentras asumen conocimiento previo que no tienes. Te pierdes entre conceptos que no terminan de conectar. Necesitarías un **tutor personal** que conociera todo ese material y pudiera guiarte paso a paso, respondiendo tus preguntas específicas en el contexto exacto de lo que estás estudiando.
+
+Imagina poder juntar todo ese contenido disperso en un solo lugar y tener simultáneamente un tutor que responde tus preguntas, un centro de autoformación que te explica los conceptos de forma conversacional, y un crítico profesional que analiza tu trabajo e identifica cómo mejorarlo. Esa capacidad de **convertir cualquier fuente de contenido en conocimiento procesable** es exactamente lo que vas a conseguir con El Autodidacta.`
   },
   {
     id: "solucion",
-    title: "LA SOLUCIÓN",
-    content: `[Contenido del Bloque 2 - El Autodidacta por completar]`
+    title: "LA SOLUCIÓN: EL AUTODIDACTA",
+    content: `**El Autodidacta es NotebookLM**, tu centro de aprendizaje que convierte cualquier fuente de contenido en conocimiento procesable. La fortaleza fundamental de esta herramienta es que puede **mezclar cualquier tipo de fuente que necesites en un solo espacio de trabajo**.
+
+Puedes combinar PDFs que descargaste, vídeos de YouTube que te gustaron, artículos y sitios web completos, documentos de Google en cualquier formato como Docs, Sheets o Slides, transcripciones de audio que hayas grabado, y además NotebookLM puede descubrir automáticamente fuentes adicionales relacionadas con tu tema. Todo en un mismo lugar, procesado y listo para trabajar con ello. Y aquí está el detalle crítico que marca la diferencia con otras herramientas: **ofrece citas que vinculan directamente de vuelta a las fuentes originales**, así que siempre sabes de dónde viene cada información.
+
+### Los tres superpoderes de NotebookLM
+
+NotebookLM te proporciona **tres superpoderes distintos** para trabajar con ese conocimiento.
+
+**Superpoder 1: Tu tutor personal**
+
+Funciona como un chat donde haces preguntas y el sistema responde basándose exclusivamente en tu contenido, no en información genérica de internet. Es como tener un experto que se ha leído absolutamente todo tu material y puede responder cualquier pregunta específica sobre él. Ese tutor está **powered by Gemini 2.5 Pro**, así que las respuestas son precisas y contextualmente relevantes.
+
+**Superpoder 2: Tu centro de autoformación**
+
+NotebookLM puede generar audios y vídeos de exploración donde dos locutores mantienen una conversación natural sobre tu contenido. No es una lectura robótica del texto, es una **discusión interesante** donde explican conceptos, hacen preguntas entre ellos, y presentan el conocimiento de forma conversacional. Esto es perfecto cuando necesitas aprender algo nuevo desde cero, porque puedes escucharlo mientras haces otras cosas o simplemente cuando prefieres el formato audio para procesar información.
+
+**Superpoder 3: Tu crítico profesional**
+
+Aquí es donde NotebookLM analiza tu contenido desde diferentes ángulos para identificar puntos fuertes, señalar puntos flacos, y proponer mejoras concretas. Genera un **audio crítico** que te invita a aplicar las mejoras sugeridas y volver a enviar el contenido mejorado, creando así un **ciclo de mejora continua**. Esto transforma la forma en que desarrollas contenido, porque ya no trabajas en el vacío esperando a que alguien te dé feedback, tienes un crítico disponible siempre que lo necesites.
+
+La combinación de estos tres superpoderes crea algo único: un **sistema completo de aprendizaje y mejora** que se adapta a cualquier necesidad. Necesitas entender algo nuevo, usas el tutor y los audios de exploración. Necesitas validar tu trabajo, usas el crítico profesional. Necesitas profundizar en un aspecto específico de tu contenido, usas el chat para hacer las preguntas exactas que necesitas responder.`
   },
   {
     id: "implementar",
-    title: "PASO A PASO JUNTOS",
-    content: `[Contenido del Bloque 2 - El Autodidacta por completar]`
+    title: "PASO A PASO JUNTOS: CREANDO TU BASE DE CONOCIMIENTO",
+    content: `Vamos a crear juntos una base de conocimiento completa sobre **Ingeniería Hidráulica Romana**. Este ejemplo te mostrará cómo cargar contenido, descubrir fuentes adicionales, y usar los tres superpoderes en acción. Incluso si la ingeniería romana no es tu campo, los mismos principios aplican exactamente igual a cualquier tema que necesites estudiar o desarrollar.
+
+### Paso 1: Crear la nota y cargar el documento inicial
+
+Abre NotebookLM en **notebooklm.google.com** y crea una nueva nota. Dale un nombre descriptivo como "Ingeniería Hidráulica Romana". Ahora carga el PDF que se proporciona en los recursos del curso sobre este tema. Este será tu documento base, tu primera fuente de conocimiento.
+
+### Paso 2: Descubrir fuentes adicionales
+
+NotebookLM tiene una funcionalidad potente aquí: puede buscar y sugerirte fuentes relacionadas automáticamente. Ve a la opción **"Descubrir fuentes"** y escribe "Ingeniería hidráulica romana". El sistema buscará contenido relevante y te sugerirá artículos, papers, y otras fuentes relacionadas. Añade las dos o tres fuentes más relevantes que encuentre. No necesitas añadir muchas para este ejercicio, queremos mantenerlo ágil para que los siguientes pasos sean más rápidos de procesar. Ahora tienes una base completa: tu documento original más las fuentes descubiertas automáticamente.
+
+### Paso 3: Familiarízate con la interfaz
+
+La interfaz está organizada en **tres columnas**:
+
+**Columna izquierda:** Muestra tus fuentes, separando las que proporcionaste tú directamente de las que fueron descubiertas automáticamente.
+
+**Columna central:** Es donde vive el primer superpoder: el chat con tus fuentes. NotebookLM auto-genera un título y un resumen de tu contenido cuando cargas las fuentes. También verás opciones preconfiguradas como crear un mapa mental o diferentes tipos de resúmenes, puedes explorar esas opciones por tu cuenta más adelante. Lo importante ahora es el chat que está en la parte inferior de esta columna central.
+
+Aquí es donde pruebas tu **tutor personal**. Haz una pregunta específica sobre el contenido que cargaste. Por ejemplo, pregunta *"¿Cuáles fueron las obras más importantes en Tarragona?"* Observa cómo responde. No está inventando información genérica sobre acueductos romanos, está respondiendo específicamente basándose en el contenido que cargaste, y te proporciona **citas que te llevan directamente a la fuente** donde encontró esa información. Puedes hacer cualquier pregunta sobre tu contenido y obtendrás respuestas precisas y citadas.
+
+**Columna derecha:** Es donde viven los superpoderes dos y tres: las herramientas de audio y vídeo.
+
+### Paso 4: Genera tu audio de exploración
+
+Para el cuarto paso, genera tu **audio de exploración**, que es el segundo superpoder en acción. Haz clic en "Generar audio" y selecciona la opción "Exploración". NotebookLM procesará todo tu contenido y creará una conversación entre dos locutores que discuten el tema de forma natural. Cuando esté listo, escucha los primeros dos minutos.
+
+Notarás inmediatamente la diferencia con una simple lectura del texto: hay preguntas, hay explicaciones conversacionales, hay un ritmo que hace el contenido más digerible. Este audio puedes descargarlo y escucharlo cuando quieras, perfecto para aprender mientras haces otras cosas. Si prefieres formato visual, también puedes generar el vídeo con la misma conversación.
+
+### Paso 5: El crítico profesional
+
+El quinto paso es donde entra el tercer superpoder: el **crítico profesional**. Aquí hay un detalle importante. Selecciona específicamente solo tu PDF original antes de generar el audio crítico, porque queremos que NotebookLM analice esa fuente en particular en lugar de todo el contenido mezclado. Ahora genera el **"Audio crítico"**. Escucha cómo identifica puntos fuertes del contenido, señala puntos flacos o áreas que podrían desarrollarse mejor, y propone mejoras concretas que podrías aplicar.
+
+Este audio crítico es donde sucede la magia de la **mejora continua**. El proceso es un ciclo: escuchas el análisis, identificas las mejoras sugeridas, aplicas esas mejoras a tu contenido, vuelves a cargar la versión mejorada en NotebookLM, generas un nuevo audio crítico, y repites hasta que el contenido esté optimizado. Este mismo proceso es el que se aplica para pulir los contenidos de esta clase que estás siguiendo ahora mismo. Cada bloque pasa por múltiples versiones, cada una mejorada basándose en el feedback del audio crítico anterior.
+
+---
+
+Has desbloqueado los **tres superpoderes de NotebookLM**: el tutor que responde tus preguntas específicas sobre cualquier contenido, el centro de autoformación que convierte ese contenido en audios y vídeos para aprender de forma conversacional, y el crítico profesional que analiza tu trabajo e identifica cómo mejorarlo a través de un ciclo de mejora continua.
+
+Ahora que tienes una herramienta capaz de comentar y mejorar tu propio contenido, imagina poder aplicar esa misma capacidad de análisis a tus reuniones de trabajo. Escuchar a un experto que analiza tu última reunión, destaca lo importante, identifica decisiones clave, y propone mejoras en vuestra planificación. Aquí es exactamente donde entra **El Secretario**.`
   }
 ];
 
