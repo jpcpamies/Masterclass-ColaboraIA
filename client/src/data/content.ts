@@ -641,6 +641,242 @@ Este ejercicio con dos prompts era solo para que experimentes el concepto. Pero 
   }
 ];
 
+// Block 4 content
+const block4Sections: Section[] = [
+  {
+    id: "problema",
+    title: "EL PROBLEMA",
+    content: `Déjame preguntarte algo: ¿cuántas veces esta semana has tenido información valiosa atrapada en un formato que no podías procesar fácilmente?
+
+Piensa en la última reunión importante que tuviste. Alguien grabó el audio, cuarenta y cinco minutos de conversación con decisiones clave, compromisos asumidos, ideas brillantes que surgieron en medio del debate. Ese archivo está ahí, guardado en alguna carpeta de tu ordenador o en la nube, pero **acceder a su contenido significa volver a escuchar los cuarenta y cinco minutos completos**. Si necesitas recordar qué se decidió sobre un tema específico que se discutió en el minuto veinte, no tienes más opción que hacer scroll en la línea de tiempo del audio esperando reconocer las voces o el contexto.
+
+O quizás alguien de tu equipo te envió una **nota de voz de ocho minutos** explicando un problema técnico complejo o una propuesta estratégica. La información está ahí, pero escuchar ocho minutos cuando tienes quince tareas pendientes se siente como un lujo que no te puedes permitir. Pospones escucharla, y cuando finalmente lo haces, te das cuenta de que había tres puntos clave que necesitabas haber procesado hace dos días.
+
+O imagina que **grabaste tus propias ideas** mientras conducías o caminabas, ese momento de claridad mental donde las soluciones aparecen porque tu mente está relajada y no frente a una pantalla. Tienes quince minutos de audio con insights valiosos, pero ahora necesitas convertir eso en un documento estructurado, en tareas concretas, en un plan de acción. Escuchar el audio de nuevo para tomar notas manualmente te llevará otros quince minutos, más el tiempo de escribir y organizar. **La fricción es tan alta** que muchas veces esas ideas simplemente se quedan ahí, sin procesar, sin implementar.
+
+Aquí está el problema fundamental: **el audio es un formato extraordinario para capturar información en el momento, pero es un formato terrible para procesarla después**. No puedes hacer búsquedas en un audio. No puedes extraer las frases clave sin escucharlo todo. No puedes reorganizar la información, resumirla, traducirla o transformarla en otros formatos. El audio es **información bloqueada, atrapada en una línea temporal** que solo puedes consumir de forma lineal, a velocidad casi real.
+
+Esta limitación no es solo una incomodidad, es una **barrera real que te está costando tiempo y oportunidades**. Cada reunión grabada que no analizas es conocimiento desperdiciado. Cada nota de voz que no procesas es una idea que se diluye. Cada conversación importante que no documentas es contexto que se pierde con el tiempo.
+
+Piensa en todas las ocasiones en las que has deseado poder simplemente pedirle a alguien que lea un audio por ti y te diga qué hay en él. Que te extraiga solo las decisiones importantes. Que te liste las tareas que se mencionaron. Que convierta esa conversación informal en un documento estructurado y profesional. Que traduzca todo a otro idioma manteniendo el contexto completo.
+
+La realidad es que el audio contiene **información extraordinariamente rica**, mucho más matizada que el texto escrito porque captura no solo las palabras sino también el tono, el énfasis, las pausas, la forma natural en que las personas explican ideas complejas. Pero toda esa riqueza está encerrada en un formato que no puedes manipular, analizar o transformar fácilmente.
+
+Entonces, ¿qué pasaría si pudieras **convertir cualquier audio o vídeo en texto procesable en cuestión de minutos**? ¿Qué pasaría si pudieras tomar una reunión de una hora y obtener un resumen ejecutivo estructurado, o convertir una nota de voz informal en un email profesional, o analizar el contenido de una entrevista completa buscando patrones y temas recurrentes?
+
+Esto es exactamente lo que vas a desbloquear ahora: la capacidad de **transformar audio en información líquida** que puedes editar, resumir, reorganizar, traducir o convertir en cualquier formato que necesites.`
+  },
+  {
+    id: "solucion",
+    title: "LA SOLUCIÓN",
+    content: `**El Intérprete** es tu capacidad de convertir cualquier audio o vídeo en texto estructurado que puedes procesar con inteligencia artificial. No estamos hablando de transcripciones ocasionales para casos excepcionales, estamos hablando de **integrar la conversión de audio a texto como parte fundamental** de tu flujo de trabajo diario.
+
+La clave aquí no es solo transcribir, sino **transcribir de forma eficiente y luego usar esa transcripción de forma productiva** con herramientas de inteligencia artificial que pueden extraer insights, generar resúmenes, crear documentos estructurados o responder preguntas específicas sobre el contenido. Déjame mostrarte tres casos de uso concretos donde El Intérprete va a transformar tu forma de trabajar con información en audio.
+
+### Caso 1: Actas y resúmenes automáticos de reuniones
+
+Imagina que acabas de terminar una reunión de cuarenta y cinco minutos con tu equipo o con un cliente. Hay decisiones importantes que se tomaron, tareas que se asignaron, próximos pasos que se definieron. Normalmente, alguien tendría que dedicar **otros treinta minutos después de la reunión** para escribir un acta detallada, recordar quién se comprometió a qué, estructurar la información de forma clara.
+
+Con El Intérprete, tomas el audio de esa reunión y lo transcribes. Dependiendo de la herramienta que uses, esto te lleva **entre dos y cinco minutos** de tiempo real. Una vez que tienes el texto completo de la conversación, lo subes a tu herramienta de inteligencia artificial favorita y le das una instrucción específica: **"Extrae de esta transcripción todas las decisiones tomadas, las tareas asignadas con los responsables, y los próximos pasos acordados. Organízalo en formato de acta profesional."**
+
+En menos de un minuto, la inteligencia artificial te devuelve un **documento perfectamente estructurado** con toda la información clave organizada y lista para compartir con el equipo. Lo que antes te llevaba treinta minutos de trabajo manual, ahora te lleva tres minutos de proceso automatizado. Has recuperado casi media hora, y el resultado es **más preciso** porque no depende de tu memoria o de las notas parciales que tomaste durante la reunión.
+
+El ahorro aquí no es solo de tiempo, es de **precisión y de completitud**. La transcripción captura absolutamente todo lo que se dijo, incluyendo detalles que quizás no anotaste en el momento pero que resultan importantes después. La inteligencia artificial puede identificar patrones, extraer compromisos implícitos, y estructurar la información de una forma que sería difícil de hacer manualmente mientras intentas seguir una conversación en tiempo real.
+
+### Caso 2: Notas de voz convertidas en contenido procesable
+
+Aquí hay un caso que probablemente resuena con tu experiencia. Tienes una idea mientras estás fuera de la oficina, caminando, conduciendo, o simplemente en un momento donde no tienes el ordenador a mano. Sacas el teléfono y **grabas una nota de voz de cinco u ocho minutos** explicando la idea completa, con todos los matices, las conexiones que ves, los próximos pasos que imaginas.
+
+Esa nota de voz es valiosa, pero está en un formato que no puedes trabajar fácilmente después. Cuando vuelves a tu escritorio y escuchas la nota, tienes que transcribir manualmente los puntos clave, o regrabar la información de forma más estructurada, o simplemente intentar recordar lo que dijiste y escribirlo desde cero.
+
+Con El Intérprete, transcribes esa nota de voz en minutos. Luego tomas la transcripción y le pides a la inteligencia artificial que la convierta en el formato que necesites: **un email profesional para tu equipo, un documento de propuesta estructurado, un post para compartir en LinkedIn, una serie de tareas concretas** para tu gestor de proyectos. La IA toma tu explicación natural, informal y hablada, y la transforma en el formato específico que requiere cada contexto.
+
+Lo extraordinario de este caso es que la nota de voz original capturó **tu pensamiento en su forma más fluida y natural**. Cuando hablas, aportas muchos más detalles, muchas más conexiones y matices que cuando escribes. El Intérprete te permite mantener esa riqueza del pensamiento hablado pero obtener el beneficio de tenerlo en formato escrito estructurado.
+
+Un ejemplo concreto: grabas una nota de voz explicando tres ideas para mejorar el proceso de onboarding de nuevos clientes. La transcribes, la subes a ChatGPT o Claude, y le pides: **"Convierte estas ideas en una propuesta formal de tres páginas con introducción, desarrollo de cada idea, beneficios esperados y próximos pasos."** En cinco minutos tienes un documento que te habría llevado una hora crear desde cero, y que mantiene toda la riqueza de tu pensamiento original.
+
+### Caso 3: Análisis profundo de conversaciones largas
+
+Aquí es donde El Intérprete se vuelve realmente poderoso. Imagina que tienes una **entrevista grabada de una hora**, o una presentación larga, o un podcast educativo donde se discuten múltiples temas complejos. Necesitas extraer información específica, identificar patrones, o simplemente entender los puntos clave sin tener que escuchar todo el contenido de nuevo.
+
+Transcribes el audio completo. Una vez que tienes el texto, puedes hacer con él cosas que serían imposibles con el audio original. Puedes pedirle a la inteligencia artificial: **"Identifica todos los momentos donde se menciona el presupuesto del proyecto y dame un resumen de cada referencia."** La IA lee toda la transcripción, encuentra esas menciones específicas distribuidas a lo largo de una hora de conversación, y te da un resumen consolidado en segundos.
+
+O puedes pedirle: **"Analiza esta conversación e identifica patrones, preocupaciones recurrentes, puntos sin resolver, y temas donde hubo desacuerdo."** La IA puede ver el contenido completo simultáneamente, algo que tu memoria no puede hacer cuando estás escuchando linealmente. Puede identificar que un tema que se mencionó al principio volvió a aparecer en el minuto treinta y cinco con un matiz diferente, y puede señalarte esas conexiones que serían difíciles de captar en tiempo real.
+
+El valor aquí es que la inteligencia artificial puede **procesar una hora de conversación transcrita en minutos** y darte análisis que te llevarían horas de trabajo manual. Puede extraer datos específicos, puede resumir secciones concretas, puede responder preguntas del tipo "¿qué se dijo sobre la estrategia de marketing?" sin que tengas que buscar manualmente en el audio ese momento específico.
+
+Un detalle adicional extraordinariamente útil: si el audio original es **bilingüe**, con personas alternando entre dos idiomas en la misma conversación, puedes usar El Intérprete no solo para transcribir sino también para **unificar todo el contenido en un solo idioma**. Imagina una reunión donde parte del equipo habla en español y parte en inglés, o donde se mezclan idiomas dentro de la misma frase. La transcripción unificada en un idioma hace que todo el contenido sea procesable de forma consistente.
+
+### El denominador común
+
+Lo que tienen en común estos tres casos es esto: **conviertes información bloqueada en audio en información líquida en texto** que puedes manipular, analizar, transformar y usar de formas que serían imposibles con el formato original. No estás simplemente guardando la información, estás **desbloqueando su potencial completo**.`
+  },
+  {
+    id: "implementar",
+    title: "CÓMO IMPLEMENTARLO",
+    content: `Ahora vamos a activar El Intérprete en tu flujo de trabajo. Tienes **tres opciones diferentes** para transcribir audio, cada una con sus ventajas específicas dependiendo del tipo de contenido que necesites procesar y de la frecuencia con la que lo hagas. Vamos a ver las tres para que entiendas cuándo usar cada método.
+
+### Opción 1: Transcripción rápida con Whisper desde la web
+
+Esta primera opción es perfecta cuando necesitas transcribir audios ocasionales y no quieres instalar nada en tu ordenador. Es un **servicio web que funciona directamente desde tu navegador**, utilizando un modelo de inteligencia artificial llamado Whisper que está especialmente entrenado para transcribir voz con alta precisión.
+
+La herramienta está disponible en **Hugging Face**, una plataforma que aloja modelos de inteligencia artificial de forma gratuita. Cuando entres a esa página, verás una interfaz muy simple con un botón para subir archivos y opciones básicas de configuración.
+
+Así es como funciona el proceso completo. Primero necesitas tener tu archivo de audio listo. Puede ser un audio que grabaste en una reunión, una nota de voz que alguien te envió, o cualquier archivo en formatos comunes como **MP3, WAV o M4A**. Un requisito importante de este método: el audio debe estar en un **solo idioma de principio a fin**. Si el audio alterna entre dos idiomas, este método va a tener dificultades porque no puede cambiar el modelo de idioma a mitad de transcripción. Para audios multiidioma, vas a usar la segunda opción que veremos después.
+
+Haces clic en el botón que dice **"Elegir archivo"** o "Choose file" dependiendo del idioma de la interfaz. Seleccionas tu archivo de audio desde tu ordenador y lo subes. Verás una barra de progreso mientras se carga el archivo. Una vez cargado, necesitas definir el **idioma del audio** en la pestaña desplegable que aparece en la interfaz. Si tu audio está en español, seleccionas "Spanish" o "Castellano" de la lista. Es importante hacer esto antes de empezar la transcripción porque le indica al modelo qué idioma debe esperar.
+
+Ahora simplemente haces clic en el botón de transcribir y dejas que la herramienta trabaje. Aquí viene un detalle interesante: verás cómo **la transcripción ocurre en tiempo real**, como si la herramienta estuviera escuchando el audio segundo a segundo y escribiendo lo que oye. Si tu audio dura seis minutos, el proceso de transcripción también durará aproximadamente seis minutos. Puedes imaginarlo como un loro robot que está escuchando tu audio y escribiéndolo palabra por palabra.
+
+Es un proceso un poco hipnótico de observar. Ves cómo va apareciendo el texto progresivamente, avanzando al mismo ritmo que el audio. Esto te da una **confirmación visual** de que está funcionando correctamente. Si notas que el texto que va apareciendo está en el idioma equivocado o claramente no tiene sentido, puedes detener el proceso y volver a configurar el idioma antes de intentarlo de nuevo.
+
+Cuando la transcripción termina, verás dos botones de descarga: uno dice **TXT** y otro JSON. El archivo JSON no te interesa para este caso de uso, es un formato técnico para desarrolladores. Lo que necesitas es el archivo TXT. Haces clic en ese botón y el archivo se descarga automáticamente a tu carpeta de descargas con un nombre que incluye la fecha y la hora.
+
+Abres ese archivo de texto con cualquier editor simple como el **Bloc de notas en Windows** o **TextEdit en Mac**, y ahí está: todo el contenido de tu audio convertido en texto, listo para que lo copies, lo edites, o lo subas a una herramienta de inteligencia artificial para procesarlo.
+
+Este método es **extraordinariamente útil para audios ocasionales** donde necesitas una transcripción rápida sin complicaciones. La precisión es muy buena para audios claros con poco ruido de fondo. Es completamente gratuito y no necesitas crear una cuenta ni instalar nada. Simplemente vas a la página, subes el audio, esperas, y descargas el resultado.
+
+[VIDEO:PLACEHOLDER_ID:Tutorial de transcripción con Whisper web]
+
+### Opción 2: Multiidioma potente con Gemini 2.5 Pro
+
+Esta segunda opción es la que vas a practicar hoy en el ejercicio, y es **extraordinariamente potente para casos específicos** donde el audio contiene múltiples idiomas mezclados o donde necesitas no solo transcribir sino también analizar el contenido directamente sin tener que copiar y pegar en otra herramienta.
+
+La herramienta es **Gemini 2.5 Pro**, el modelo de inteligencia artificial de Google, y lo vas a usar desde **AI Studio**, que es la plataforma web donde Google te da acceso directo a sus modelos. La dirección es **aistudio.google.com**. Necesitarás tener una cuenta de Google para acceder, pero el servicio es gratuito dentro de límites muy generosos que son más que suficientes para uso profesional normal.
+
+Cuando entras a AI Studio, verás una interfaz similar a ChatGPT o Claude, con una caja de texto para escribir mensajes y un área de conversación. Aquí viene el detalle importante: antes de subir tu audio, necesitas asegurarte de que estás usando el **modelo correcto**. En la parte superior de la interfaz verás un selector de modelos. Haces clic ahí y se desplegará una lista de todos los modelos disponibles.
+
+Si no ves inmediatamente el modelo que necesitas, asegúrate de que en las pestañas superiores del selector estás en la opción **"All"** que muestra todos los modelos. Busca específicamente **"Gemini 2.5 Pro"** en esa lista y selecciónalo. Este modelo específico es el que tiene la capacidad de procesar archivos de audio directamente y de trabajar con múltiples idiomas simultáneamente.
+
+Una vez que tienes el modelo correcto seleccionado, estás listo para trabajar con tu audio. Haces clic en el **icono de clip o de subir archivo** que normalmente está junto a la caja de texto, seleccionas tu archivo de audio desde tu ordenador, y lo subes. Gemini acepta archivos de audio bastante largos, **hasta dos horas de duración**, lo cual lo hace perfecto para reuniones completas o entrevistas extensas.
+
+Aquí es donde este método se diferencia completamente del anterior. Si tu audio está en un solo idioma y simplemente quieres transcribirlo, puedes subir el archivo y escribir una instrucción simple como **"Transcribe este audio."** Gemini procesará el audio y te dará la transcripción completa.
+
+Pero donde Gemini realmente brilla es con **audios multiidioma**. Imagina que tienes una reunión donde algunas personas hablan en español y otras en inglés, o donde incluso la misma persona alterna entre idiomas dentro de la misma frase. Este tipo de audio es muy difícil de transcribir con herramientas tradicionales porque necesitas cambiar el modelo de idioma constantemente.
+
+Con Gemini, subes ese audio multiidioma y le das un **prompt específico** que le indica qué quieres que haga. El prompt que funciona extraordinariamente bien es este, y te recomiendo que lo guardes para usarlo cuando lo necesites:
+
+**"El siguiente audio contiene lenguaje hablado en castellano mezclado con inglés. Por favor, tu rol es transcribir todo el contenido del audio en un único idioma, el español."**
+
+Lo que hace este prompt es definir claramente el comportamiento que esperas: que transcriba todo el audio, identifique ambos idiomas, y unifique todo en español. Puedes adaptar este prompt cambiando los idiomas según tu caso. Si tu audio mezcla catalán y castellano, cambias "inglés" por "catalán". Si quieres la transcripción final en inglés en lugar de español, cambias la última parte del prompt.
+
+Envías ese mensaje junto con el archivo de audio y Gemini empieza a procesar. Verás que el proceso no muestra la transcripción en tiempo real como Whisper, simplemente **procesa todo el audio internamente** y luego te devuelve el resultado completo de una vez.
+
+Cuando termina, tendrás la **transcripción completa en un solo idioma unificado**, lista para usar. Aquí viene una ventaja adicional extraordinaria: como ya estás dentro de una conversación con Gemini, puedes **inmediatamente hacerle preguntas sobre el contenido**, pedirle que extraiga información específica, o que genere resúmenes sin tener que copiar y pegar la transcripción a otra herramienta. Puedes escribir: "Ahora dame un resumen ejecutivo de 200 palabras de esta conversación" o "Extrae todas las decisiones que se mencionaron en el audio" y Gemini procesará la transcripción que acaba de hacer para darte exactamente lo que pides.
+
+Para exportar la transcripción como archivo de texto que puedas guardar, haces clic en los **tres puntos** que aparecen en la caja de respuesta de Gemini y seleccionas **"Copiar"**. Luego abres tu editor de texto simple. En Mac, abres TextEdit buscándolo con Spotlight, creas un nuevo documento, y pegas la transcripción. En Windows, presionas **Win + R**, escribes "notepad" y das Enter, o simplemente buscas "Bloc de notas" en el menú de inicio, creas un nuevo documento y pegas.
+
+Guardas ese archivo con un nombre descriptivo como **"Reunión proyecto X transcripción"** y ya lo tienes disponible para cualquier uso futuro. La ventaja de tenerlo como archivo de texto es que puedes subirlo después a otras herramientas, compartirlo con tu equipo, o incluirlo en documentación sin depender de mantener abierta la conversación en Gemini.
+
+Este método es el recomendado cuando trabajas con **audios que mezclan idiomas**, cuando el audio es largo y complejo, o cuando quieres no solo transcribir sino también **analizar o transformar el contenido inmediatamente** después. Es extraordinariamente potente y sigue siendo completamente gratuito dentro de los límites de uso normal.
+
+[VIDEO:PLACEHOLDER_ID:Tutorial de transcripción multiidioma con Gemini]
+
+### Opción 3: Volumen alto con Whisper en local
+
+Esta tercera opción es **significativamente más avanzada** desde el punto de vista técnico, pero es extraordinariamente poderosa cuando necesitas procesar muchos audios regularmente o cuando trabajas con vídeos de los que necesitas extraer el audio y transcribirlo.
+
+La idea es **instalar Whisper directamente en tu ordenador** para poder ejecutarlo localmente sin depender de servicios web. Esto significa que puedes procesar **carpetas enteras de archivos** de audio o vídeo automáticamente, todo de una vez, sin tener que subirlos uno por uno a una página web.
+
+No vamos a practicar esta opción en el ejercicio de hoy porque requiere un proceso de instalación que puede llevar entre quince y veinte minutos la primera vez, e implica trabajar con la terminal de comandos de tu ordenador, algo que puede ser intimidante si no estás familiarizado con ese entorno. Sin embargo, es importante que conozcas que esta opción existe porque llegará un momento en tu uso de El Intérprete donde querrás **escalar el proceso**.
+
+El método funciona así: instalas Python en tu ordenador si no lo tienes ya, luego instalas Whisper como una librería de Python, y finalmente usas comandos de terminal para procesar los audios. Hay dos pasos en el proceso completo: primero conviertes los archivos de audio o vídeo a un **formato optimizado llamado WAV**, y luego ejecutas Whisper sobre esos archivos WAV para generar las transcripciones.
+
+La razón por la que esto es potente es que puedes, por ejemplo, poner todos los vídeos de un **curso completo en una carpeta**, ejecutar dos comandos, y obtener las transcripciones de todos los vídeos automáticamente, cada uno en su propio archivo de texto. Imagina que tienes un curso con veinte vídeos de una hora cada uno. Procesar eso manualmente subiendo cada vídeo a una web te llevaría horas de trabajo activo. Con Whisper en local, configuras los comandos, los ejecutas, y **dejas que tu ordenador trabaje solo durante la noche** procesando todo.
+
+Un caso de uso concreto: estás creando una **base de conocimiento** a partir de todo el contenido de vídeo de tu empresa. Tienes decenas o cientos de vídeos de formaciones internas, presentaciones, reuniones grabadas. Quieres extraer todo ese conocimiento en formato texto para poder buscarlo, analizarlo o usarlo para entrenar sistemas internos. Whisper en local te permite procesar todo ese volumen de forma automatizada.
+
+Lo importante de esta opción no es que la domines ahora mismo, sino que **sepas que existe**. Cuando llegues al punto donde estés procesando muchos audios regularmente y sientas que la fricción de subirlos uno a uno a servicios web es demasiado alta, entonces será el momento de invertir tiempo en configurar Whisper en local. Es una inversión de tiempo inicial que se paga sola rápidamente cuando tienes volumen.
+
+Por ahora, enfócate en dominar las **dos primeras opciones**: Whisper web para audios en un solo idioma y Gemini para audios multiidioma o cuando necesites análisis inmediato. Esas dos opciones cubren el **noventa por ciento de los casos de uso** que vas a encontrar en tu trabajo diario.`
+  },
+  {
+    id: "ahora-tu",
+    title: "AHORA TÚ",
+    content: `La teoría está clara, pero como siempre, **nada tiene valor real hasta que lo experimentas tú mismo** con tus propias manos. Vamos a hacer un ejercicio práctico dividido en dos partes: primero vas a transcribir dos audios diferentes usando dos métodos distintos para que entiendas las diferencias, y luego vas a procesar esas transcripciones con inteligencia artificial para extraer valor de ellas.
+
+Este ejercicio está diseñado para que compruebes el **flujo completo**: audio, texto, y luego procesamiento inteligente del texto para obtener resúmenes, puntos clave, o cualquier formato que necesites.
+
+### Parte 1: Transcribir dos audios con herramientas diferentes
+
+Vas a trabajar con dos audios específicos que tienen características diferentes para que experimentes cuándo usar cada método.
+
+**Audio 1: Podcast en español**
+
+Este primer audio es un podcast completo en español de aproximadamente seis minutos. Todo el contenido está en un solo idioma, lo cual lo hace **perfecto para usar Whisper desde la web**.
+
+Descarga ese audio a tu ordenador, guárdalo en una ubicación donde lo encuentres fácilmente como el escritorio o la carpeta de descargas. Ahora ve a la interfaz de Hugging Face con Whisper en la dirección que mencionamos antes. Arrastra el archivo de audio a la interfaz, o haz clic en el botón de elegir archivo y selecciónalo.
+
+Verifica que el idioma esté configurado en **español** en el menú desplegable. Una vez configurado, haz clic en transcribir y espera. Recuerda que el proceso ocurre en tiempo real, así que si el audio dura seis minutos, la transcripción también tardará aproximadamente seis minutos. No necesitas quedarte mirando la pantalla todo ese tiempo, puedes hacer otra cosa mientras se procesa, pero es útil que observes cómo funciona al menos los primeros minutos para entender el proceso.
+
+Cuando termine, descarga el **archivo TXT** generado. Ábrelo en tu editor de texto y revisa brevemente el contenido para confirmar que la transcripción tiene sentido. Vas a usar este texto en la segunda parte del ejercicio, así que déjalo abierto o guárdalo en una ubicación accesible.
+
+**Audio 2: Podcast bilingüe español e inglés**
+
+Este segundo audio es diferente: es un podcast donde el contenido alterna entre español e inglés, simulando una conversación real donde las personas cambian de idioma naturalmente. Este tipo de audio es muy común en **entornos profesionales internacionales** o en equipos multiculturales.
+
+Descarga este segundo audio a tu ordenador. Para este caso, no vas a usar Whisper web porque tendría dificultades con el cambio de idiomas. En lugar de eso, vas a usar **Gemini 2.5 Pro desde AI Studio**.
+
+Ve a **aistudio.google.com** y crea una nueva conversación o un nuevo prompt. Si es la primera vez que usas AI Studio, simplemente haz clic en "Create new" o "Nuevo chat" y estarás listo. Asegúrate de que en el selector de modelos en la parte superior tienes seleccionado **"Gemini 2.5 Pro"**. Si no lo ves, verifica que estás en la pestaña "All" que muestra todos los modelos disponibles.
+
+Ahora sube el archivo de audio haciendo clic en el icono de clip o de subir archivo. Una vez subido, vas a usar el **prompt de unificación de idioma** que vimos antes. Escríbelo exactamente así en la caja de texto:
+
+**"El siguiente audio contiene lenguaje hablado en castellano mezclado con inglés. Por favor, tu rol es transcribir todo el contenido del audio en un único idioma, el español."**
+
+Envía ese mensaje y espera a que Gemini procese el audio completo. El tiempo de procesamiento varía dependiendo de la longitud del audio, pero generalmente es más rápido que el procesamiento en tiempo real que hace Whisper. Para un audio de pocos minutos, probablemente tarde menos de un minuto.
+
+Cuando Gemini termine, verás la **transcripción completa en español**, con todo el contenido unificado en un solo idioma incluso las partes que originalmente estaban en inglés. Esto es extraordinariamente útil porque ahora tienes un texto consistente y procesable sin cambios de idioma a mitad de párrafo.
+
+Para guardar esta transcripción como archivo, haz clic en los **tres puntos** en la respuesta de Gemini y selecciona "Copiar". Ahora abre tu editor de texto. Si estás en Mac, usa Spotlight presionando **Cmd + Espacio**, escribe "TextEdit" y abre la aplicación. Crea un nuevo documento con **Cmd + N**, pega la transcripción que copiaste, y guárdala con un nombre descriptivo como "Podcast bilingüe transcrito español".
+
+Si estás en Windows, presiona **Win + R**, escribe "notepad" y da Enter para abrir el Bloc de notas. También puedes buscarlo directamente en el menú de inicio escribiendo "Bloc de notas". Crea un nuevo documento con **Ctrl + N** si es necesario, pega la transcripción, y guárdala con **Ctrl + S** usando un nombre descriptivo.
+
+Perfecto. Ahora tienes dos archivos de texto, cada uno con la transcripción completa de un audio diferente, y has experimentado los **dos métodos principales de transcripción**. El primer método, Whisper web, es directo y funciona perfectamente para audios en un solo idioma. El segundo método, Gemini, es más potente para casos complejos como audios multiidioma o cuando necesitas procesar el contenido inmediatamente después.
+
+### Parte 2: Procesar las transcripciones con inteligencia artificial
+
+Ahora viene la parte donde realmente desbloqueas el poder de El Intérprete. Tener las transcripciones es útil, pero el **verdadero valor aparece cuando las procesas con inteligencia artificial** para extraer insights, generar resúmenes, o convertirlas en formatos específicos.
+
+Abre tu herramienta de inteligencia artificial favorita. Puede ser ChatGPT, Claude, o incluso puedes quedarte en Gemini si acabas de usarlo. Lo que importa es que tengas una **conversación nueva y limpia** para trabajar con claridad.
+
+Vamos a procesar cada transcripción por separado para que veas cómo la IA puede extraer valor de contenido hablado que ahora está en formato texto.
+
+**Procesando la primera transcripción**
+
+Abre el archivo de texto de la primera transcripción, el podcast en español que transcribiste con Whisper. Selecciona todo el contenido con **Ctrl + A en Windows** o **Cmd + A en Mac**, cópialo con **Ctrl + C** o **Cmd + C**, y pégalo en la caja de texto de tu herramienta de IA.
+
+Ahora, debajo de la transcripción pegada, escribe o dicta esta instrucción específica:
+
+**"Quiero que me hagas:**
+**1. Un resumen de 100 palabras**
+**2. Los puntos clave en bullet points"**
+
+Envía el mensaje y observa lo que sucede. La inteligencia artificial va a leer toda la transcripción, va a identificar las ideas principales, va a extraer los conceptos más importantes, y te va a devolver un **resumen conciso más una lista estructurada de puntos clave**. Todo esto en cuestión de segundos.
+
+Detente un momento y reflexiona sobre lo que acabas de lograr. Tomaste un audio de seis minutos que originalmente solo podías consumir escuchándolo de principio a fin, lo convertiste en texto, y luego obtuviste un **resumen ejecutivo que te permite entender el contenido completo en veinte segundos de lectura**. Has comprimido seis minutos de consumo lineal en veinte segundos de información densa y estructurada.
+
+**Procesando la segunda transcripción**
+
+Ahora repite el proceso con la segunda transcripción, el podcast bilingüe que transcribiste con Gemini. Abre ese archivo de texto, copia todo el contenido, y pégalo en una nueva conversación con tu herramienta de IA. Usa exactamente la misma instrucción que antes:
+
+**"Quiero que me hagas:**
+**1. Un resumen de 100 palabras**
+**2. Los puntos clave en bullet points"**
+
+La IA procesará esta transcripción exactamente igual que la anterior, dándote un resumen y puntos clave estructurados. Lo interesante aquí es que este contenido **originalmente estaba en dos idiomas mezclados**, pero gracias a que Gemini lo unificó todo en español antes, la IA puede procesar el contenido completo de forma consistente sin confusión por los cambios de idioma.
+
+### El momento revelador
+
+Ahora detente y mira todo lo que has logrado en este ejercicio. Empezaste con dos audios en formatos diferentes, uno en un solo idioma y otro bilingüe. Convertiste ambos en texto usando las herramientas apropiadas para cada caso. Y luego procesaste esas transcripciones para obtener **resúmenes ejecutivos y puntos clave estructurados**.
+
+Este flujo completo, **audio → texto → resumen procesado**, es exactamente lo que vas a usar en tu trabajo diario. Piensa en todas las ocasiones donde esto te será útil: reuniones grabadas que necesitas convertir en actas estructuradas, notas de voz que quieres transformar en emails profesionales, entrevistas largas de las que necesitas extraer información específica, vídeos de formación que quieres convertir en documentación escrita.
+
+Has desbloqueado la capacidad de **convertir información atrapada en audio en información líquida** que puedes manipular, resumir, reorganizar o transformar en cualquier formato que necesites. Y lo extraordinario es que este proceso que acabas de completar manualmente lo puedes repetir tantas veces como necesites, refinando las instrucciones que le das a la IA para obtener exactamente el tipo de salida que requiere cada situación.
+
+La barrera entre el audio y el texto procesable **acaba de desaparecer**. Ahora sabes usar El Intérprete, y esto va a cambiar la forma en que trabajas con información en audio para siempre.`
+  }
+];
+
 export const sessions: Session[] = [
   {
     id: "session-1",
@@ -664,8 +900,8 @@ export const sessions: Session[] = [
       },
       {
         id: "block-4",
-        title: "El Transcriptor Multicanal",
-        sections: createSections("El Transcriptor Multicanal")
+        title: "El Intérprete",
+        sections: block4Sections
       }
     ]
   },
