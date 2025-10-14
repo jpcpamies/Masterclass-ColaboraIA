@@ -877,6 +877,171 @@ La barrera entre el audio y el texto procesable **acaba de desaparecer**. Ahora 
   }
 ];
 
+// Session 2 - Block 1: El Especialista (3 sections)
+const session2Block1Sections: Section[] = [
+  {
+    id: "problema",
+    title: "EL PROBLEMA: CUANDO LA IA NO TE CONOCE",
+    content: `¿Te ha pasado esto? Abres ChatGPT o Claude con una necesidad específica, escribes tu petición con detalle, y la respuesta que recibes es genérica o superficial. Técnicamente correcta, pero no exactamente lo que necesitabas.
+
+Entonces lo intentas de nuevo, reformulas, añades más contexto. Esta vez funciona mejor. Guardas mentalmente esa forma de preguntar pensando que la próxima vez ya sabes cómo hacerlo. Pero días después, cuando vuelves a intentar repetir exactamente lo que funcionó, el resultado es diferente. No igual de preciso, no igual de relevante.
+
+### El verdadero problema es más profundo
+
+Cada nueva conversación con la IA empieza desde cero. No recuerda tu industria, tu contexto, tu metodología de trabajo. **Eres un desconocido otra vez**. Tienes que explicarlo todo desde el principio: tu sector, tus herramientas, tus restricciones, tus objetivos.
+
+Describir tu trabajo cada vez es agotador. Y no es solo una cuestión de comodidad, es **eficiencia real**. Piensa cuántas veces a la semana recurres a la IA: para redactar emails complejos, analizar datos, generar ideas, revisar documentos. Cada vez que tienes que empezar explicando el contexto desde cero, estás **perdiendo tiempo valioso** y obteniendo respuestas que no están calibradas para tu situación específica.
+
+Además, cuando tienes que describir tu trabajo constantemente, empiezas a simplificar. Omites detalles que parecen secundarios pero que son importantes. No explicas todos los matices porque te da pereza escribir tanto. La IA trabaja con una **versión reducida de lo que realmente necesitas**, y eso se refleja directamente en la calidad de las respuestas.
+
+### Imagina tener un colega experto en tu equipo
+
+Alguien con veinte años de experiencia que conoce perfectamente tu metodología, entiende tus herramientas y está familiarizado con tu industria. Cuando le pides ayuda, no necesitas explicar el contexto cada vez. Simplemente le dices qué necesitas y esa persona entiende inmediatamente qué significa en tu contexto específico, qué pasos seguir, qué herramientas aplicar.
+
+Esa experiencia que estás perdiendo cuando trabajas con IA genérica es exactamente lo que vas a recuperar con **El Especialista**.`
+  },
+  {
+    id: "solucion",
+    title: "LA SOLUCIÓN: EL ESPECIALISTA",
+    content: `**El Especialista** es tu sistema para convertir las herramientas de IA que ya usas en colaboradores especializados que conocen tu método, tus herramientas y tu forma de trabajar. No es software nuevo que instalar ni algo técnico que aprender. Es un **proceso estructurado en dos fases**.
+
+### Fase 1: El concepto del Master Prompt
+
+El Master Prompt es un traductor entre tu lenguaje natural y las instrucciones detalladas que la IA necesita para darte respuestas especializadas. Tú escribes dos o tres líneas explicando qué tipo de ayuda necesitas, y el Master Prompt transforma esa idea simple en instrucciones profesionales con **diez veces más detalle**.
+
+La clave está en el **formato CRAFT**, que garantiza que las instrucciones sean completas:
+
+**Contexto:** La situación y el conocimiento de base que la IA necesita tener. No es lo mismo crear contenido para una startup B2B que para una marca de consumo. El contexto define ese marco.
+
+**Rol:** El tipo exacto de experto que necesitas. No "un experto en marketing", sino "un especialista senior con veinte años en marketing digital para SaaS que conoce growth hacking y ha trabajado con equipos pequeños de alto rendimiento". Esa especificidad marca la diferencia.
+
+**Acción:** Los pasos específicos que seguirá la IA cuando le pidas ayuda. Esto convierte respuestas genéricas en un proceso estructurado y repetible.
+
+**Formato:** Cómo debe presentar la información. Si necesitas código listo para ejecutar, una lista de acciones priorizadas, un análisis narrativo o una tabla comparativa, especificarlo desde el principio ahorra múltiples idas y vueltas.
+
+**Target:** Para quién es este especialista y en qué herramienta lo vas a ejecutar. Diferentes modelos tienen diferentes fortalezas, y el Master Prompt optimiza para la plataforma que elijas.
+
+Lo extraordinario es que funciona para cualquier especialista que necesites: desarrollador web, analista de datos, revisor de contenido, planificador de proyectos, lo que sea relevante para tu trabajo.
+
+### Fase 2: Crear un especialista
+
+Una vez que tienes las instrucciones CRAFT generadas, el siguiente paso es convertirlas en un colaborador permanente. Aquí es donde le das a ese especialista tu conocimiento específico.
+
+Hay **tres tipos de conocimiento** que incorporas: 
+
+- Tu **metodología probada**, esa forma de abordar proyectos que has refinado con el tiempo y que sabes que funciona
+- Las **herramientas específicas** que usas, con URLs de documentación oficial cuando sea relevante
+- Tu **forma de trabajar**, las preferencias y consideraciones que son importantes para ti
+
+El resultado es un experto senior que conoce tu método, usa tus herramientas y te guía siguiendo tu proceso, no un proceso genérico. Es alguien que **habla tu idioma profesional desde el primer mensaje**, que entiende tus restricciones, que comparte tu contexto.
+
+La diferencia entre usar IA genérica y usar tu especialista es como la diferencia entre consultar un manual general y trabajar con alguien que conoce profundamente tu situación. Uno te da información correcta pero abstracta, el otro te da **orientación concreta que encaja directamente en tu forma de trabajar**.`
+  },
+  {
+    id: "implementar",
+    title: "PASO A PASO JUNTOS: CREANDO TU ESPECIALISTA",
+    content: `Vamos a crear juntos un especialista en desarrollo web con IA. Este ejemplo usa un framework de doce fases, consulta documentación oficial de Replit, y te guía paso a paso cuando le das una idea de web. Incluso si el desarrollo web no es tu campo, los mismos principios aplican a cualquier especialista que quieras crear.
+
+### Paso 1: Accede al Master Prompt
+
+Copia el Master Prompt de los recursos del curso y pégalo en **Gemini 2.5 Pro**. Usamos Gemini para esta fase porque es particularmente bueno expandiendo ideas simples en instrucciones detalladas. Más adelante usaremos Claude para crear el proyecto, porque Claude ofrece funcionalidades específicas de proyectos con instrucciones personalizadas y base de conocimiento.
+
+**Detalle importante de productividad:** guarda el Master Prompt en un gestor de snippets. Si usas Mac, la herramienta es **Paste**. Si usas Windows, **Pasteit**. Vas a usar el Master Prompt muchas veces para crear diferentes especialistas, así que tenerlo a un atajo de teclado te ahorrará tiempo.
+
+Una vez que pegas el Master Prompt en Gemini, el modelo responde preguntándote sobre qué especialista quieres crear. No te da la respuesta inmediatamente, primero quiere entender tu necesidad específica.
+
+### Paso 2: Describe tu necesidad
+
+Describe el especialista que quieres crear de forma natural, como se lo explicarías a un colega. Para el ejemplo: 
+
+*"Quiero un especialista en desarrollo web con IA que me guíe paso a paso. Debe consultar la documentación oficial de Replit en https://docs.replit.com cuando sea necesario. Debe usar mi framework personal de doce fases que voy a adjuntar en PDF. Cada vez que le proporcione una idea de página web, debe guiarme paso a paso y proporcionarme los prompts específicos para Replit."*
+
+Fíjate en los elementos clave: defines el tipo de especialista, especificas qué documentación externa debe consultar con la URL exacta, mencionas que adjuntarás documentación propia, y describes el comportamiento específico que esperas.
+
+Si tu especialista es diferente, otros ejemplos serían: un revisor de emails que verifica claridad y tono conociendo tu guía de estilo, un analista de datos del sector inmobiliario que conoce los KPIs estándar, o un planificador de contenido para LinkedIn que conoce tu voz de marca y audiencia.
+
+La clave es ser específico sobre tres cosas: **el tipo de experto que necesitas, qué conocimiento adicional debe tener, y cómo exactamente debe ayudarte**.
+
+### Paso 3: Obtén las instrucciones CRAFT
+
+Gemini genera un conjunto completo de instrucciones en formato CRAFT. El resultado será significativamente más largo que tu descripción original. Donde escribiste tres líneas, el Master Prompt genera **veinte o treinta líneas de instrucciones detalladas**. Esto es exactamente lo que queremos.
+
+El Master Prompt no solo repite lo que dijiste, expande el concepto incluyendo conocimiento implícito sobre ese tipo de especialista. Si pediste un desarrollador, incluye consideraciones sobre mejores prácticas. Si pediste un analista, incluye consideraciones sobre validación de información y presentación de insights.
+
+Fíjate también en cómo integró las URLs directamente en las instrucciones, especificando cuándo y cómo debe consultarlas. Una vez que las instrucciones estén como las quieres, **cópialas completamente**. Necesitarás esto para el siguiente paso.
+
+### Paso 4: Crea tu Proyecto en Claude
+
+Abre Claude en **claude.ai** y crea un nuevo proyecto. Dale un nombre descriptivo como "Especialista Web Dev". Verás dos áreas importantes: **Instrucciones Personalizadas** y **Base de Conocimiento**.
+
+En **Instrucciones Personalizadas**, pega el bloque completo de instrucciones CRAFT. Estas se aplicarán automáticamente a todas las conversaciones dentro de este proyecto sin que tengas que repetirlas nunca.
+
+En **Base de Conocimiento**, sube la documentación específica si la tienes. En este ejemplo, subirías el PDF con tu framework de doce fases. Si estás creando otro tipo de especialista, podrías subir tu guía de estilo, metodología de análisis, procesos internos o cualquier documento relevante.
+
+La documentación no es obligatoria. Las instrucciones CRAFT por sí solas ya crean un especialista funcional. Los documentos adicionales simplemente hacen que sea aún más específico a tu forma de trabajar.
+
+Una vez configurado, ya tienes un **especialista permanente** que conoce tu método, tus herramientas y tu forma de trabajar.
+
+### Paso 5: Prueba tu especialista
+
+Abre una conversación nueva dentro del proyecto. No tienes que explicar nada de contexto. Las instrucciones ya están activas automáticamente. Simplemente dale la información que necesitas que procese.
+
+Para el ejemplo de desarrollo web: *"Quiero construir una web para una heladería. La idea es controlar el stock de helado a partir de los helados vendidos, para saber cuándo tengo que reponer más género en el almacén."*
+
+Observa cómo responde. Debería comportarse exactamente según las instrucciones: guiándote por la primera fase de tu framework, mencionando que consultará la documentación de Replit cuando sea necesario, proporcionándote orientación específica según tu método.
+
+Si el comportamiento es el esperado, has creado un **colaborador permanente** que no olvidará cómo debe trabajar contigo. Cada conversación en este proyecto tendrá ese conocimiento activo. No más explicaciones repetitivas, no más contexto desde cero, no más respuestas genéricas.
+
+Prueba varias preguntas diferentes para validar la consistencia. Dale diferentes ideas de proyectos, pídele ayuda en distintas fases, verifica que consulta documentación cuando debe y que aplica tu metodología correctamente.
+
+Esta fase de prueba no es solo para verificar que funciona, es para que **te acostumbres a trabajar con un especialista en lugar de con IA genérica**. Notarás la diferencia inmediatamente en la calidad y relevancia de las respuestas.
+
+---
+
+Has desbloqueado algo fundamental: la capacidad de **capturar tu conocimiento experto y hacer que persista** en tus colaboradores de IA. Ya no empiezas de cero cada vez, ya no recibes respuestas genéricas, ya no pierdes tiempo explicando lo mismo repetidamente.
+
+Este es el primer pilar de cómo trabajar con IA de forma profesional. Has aprendido a enseñar a la IA lo que tú ya sabes. El siguiente paso natural es aprender a usar la IA para adquirir conocimiento nuevo que aún no tienes, para explorar territorios donde no eres experto. Ahí es exactamente donde entra **El Autodidacta**.`
+  }
+];
+
+// Session 2 - Block 2: El Autodidacta (3 sections - placeholder)
+const session2Block2Sections: Section[] = [
+  {
+    id: "problema",
+    title: "EL PROBLEMA",
+    content: `[Contenido del Bloque 2 - El Autodidacta por completar]`
+  },
+  {
+    id: "solucion",
+    title: "LA SOLUCIÓN",
+    content: `[Contenido del Bloque 2 - El Autodidacta por completar]`
+  },
+  {
+    id: "implementar",
+    title: "PASO A PASO JUNTOS",
+    content: `[Contenido del Bloque 2 - El Autodidacta por completar]`
+  }
+];
+
+// Session 2 - Block 3: El Co-Creador (3 sections - placeholder)
+const session2Block3Sections: Section[] = [
+  {
+    id: "problema",
+    title: "EL PROBLEMA",
+    content: `[Contenido del Bloque 3 - El Co-Creador por completar]`
+  },
+  {
+    id: "solucion",
+    title: "LA SOLUCIÓN",
+    content: `[Contenido del Bloque 3 - El Co-Creador por completar]`
+  },
+  {
+    id: "implementar",
+    title: "PASO A PASO JUNTOS",
+    content: `[Contenido del Bloque 3 - El Co-Creador por completar]`
+  }
+];
+
 export const sessions: Session[] = [
   {
     id: "session-1",
@@ -908,8 +1073,24 @@ export const sessions: Session[] = [
   {
     id: "session-2",
     title: "El Colaborador Experto",
-    status: "coming-soon",
-    blocks: []
+    status: "active",
+    blocks: [
+      {
+        id: "block-1",
+        title: "El Especialista",
+        sections: session2Block1Sections
+      },
+      {
+        id: "block-2",
+        title: "El Autodidacta",
+        sections: session2Block2Sections
+      },
+      {
+        id: "block-3",
+        title: "El Co-Creador",
+        sections: session2Block3Sections
+      }
+    ]
   },
   {
     id: "session-3",
