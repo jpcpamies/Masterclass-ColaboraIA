@@ -433,6 +433,214 @@ La barrera entre lo que ves y lo que comunicas **acaba de desaparecer**. Ahora s
   }
 ];
 
+// Block 3 content from PDF
+const block3Sections: Section[] = [
+  {
+    id: "problema",
+    title: "EL PROBLEMA",
+    content: `Déjame preguntarte algo: ¿cuántas veces esta semana has necesitado usar ese prompt de inteligencia artificial que tardaste veinte minutos en refinar? ¿O ese comando de terminal que usas cada semana pero nunca logras recordar completo? ¿O esa respuesta tipo que envías constantemente a clientes pero que vive enterrada en alguna carpeta de Notion?
+
+Aquí está el problema real que probablemente experimentas diez veces al día, aunque quizás nunca lo hayas verbalizado de esta forma: **tu contenido reutilizable vive lejos de donde realmente lo necesitas**.
+
+Imagina este escenario que seguramente reconoces. Estás trabajando con ChatGPT o Claude, necesitas usar ese prompt especializado para analizar reuniones que perfeccionaste hace dos semanas. ¿Qué haces? Abres Notion o Evernote, buscas en tus carpetas de prompts, encuentras el que necesitas después de revisar varios títulos similares, seleccionas todo el texto, copias, vuelves a tu herramienta de inteligencia artificial, pegas. El proceso completo te llevó entre **treinta y cuarenta y cinco segundos**. Pero el tiempo no es lo único que perdiste, también **perdiste tu flujo de trabajo**. Saliste mentalmente de donde estabas concentrado, navegaste por otra aplicación, y ahora tienes que volver a enfocarte.
+
+O piensa en este otro escenario igual de común. Estás en la terminal de tu ordenador, listo para convertir un archivo de audio al formato que necesitas. Sabes que existe un comando específico de ffmpeg que hace exactamente lo que necesitas, incluso lo has usado antes, pero no recuerdas la sintaxis exacta. Sales de la terminal, abres tu gestor de notas, buscas, filtras, haces scroll hasta encontrar tu lista de comandos técnicos, localizas el correcto, copias, vuelves a la terminal, pegas. **Otros cuarenta y cinco segundos perdidos, más el coste mental de cambiar de contexto dos veces.**
+
+El problema no es que se borre tu portapapeles después de copiar otra cosa. Ese es un síntoma menor. El problema real es arquitectural: tu biblioteca entera de contenido reutilizable, esos prompts, comandos, respuestas tipo, fragmentos de código que usas constantemente, **está atrapada en aplicaciones diseñadas para almacenar información, no para acceder a ella de forma instantánea**.
+
+Piensa en cómo funciona tu flujo actual de trabajo. Tu cerebro identifica la necesidad: "necesito ese prompt de análisis de datos". Entonces empiezas una **cadena de siete pasos**: salir de donde estás trabajando, abrir tu aplicación de notas, navegar a la carpeta correcta, buscar el contenido específico, seleccionarlo, copiarlo, volver a donde estabas, y finalmente pegarlo. **Siete pasos, cuarenta y cinco segundos, y dos cambios de contexto** que rompen tu concentración.
+
+Lo que realmente necesitas es esto: tu cerebro identifica la necesidad, presionas un atajo de teclado, ves una lista categorizada de tu contenido, haces clic, y el contenido se pega exactamente donde lo necesitas. **Tres pasos, cinco segundos, sin salir nunca de donde estás trabajando**. La diferencia no es solo de velocidad, es de **fricción mental**. Es la diferencia entre interrumpir tu flujo de trabajo y mantener tu concentración intacta.
+
+Ahora multiplica esto por las diez, quince, veinte veces al día que necesitas acceder a contenido reutilizable. Estamos hablando de recuperar **entre cinco y diez minutos diarios**, pero más importante aún, estamos hablando de **eliminar decenas de interrupciones mentales** que fragmentan tu capacidad de concentración.
+
+Hay algo más que duele en esta situación. No es solo que pierdes tiempo accediendo a tu contenido reutilizable, es que probablemente **tienes menos contenido reutilizable del que deberías tener** precisamente porque acceder a él es incómodo. ¿Cuántas veces has refinado un prompt excelente, has pensado "debería guardarlo", pero te dio pereza abrir Notion, crear una nueva nota, categorizarla, darle un título descriptivo? Entonces el prompt se perdió cuando cerraste la sesión, y la próxima vez que necesitaste algo similar, tuviste que empezar desde cero otra vez.
+
+La incomodidad de guardar y acceder a contenido reutilizable está limitando activamente tu productividad de dos formas simultáneas: **te hace más lento cuando intentas acceder a contenido que ya guardaste**, y **te desanima de guardar contenido nuevo** que deberías estar reutilizando.
+
+Esto es exactamente lo que vas a resolver ahora. Vas a desbloquear la capacidad de tener todo tu contenido reutilizable **accesible en tres segundos, desde cualquier aplicación, sin salir nunca de donde estás trabajando**.`
+  },
+  {
+    id: "solucion",
+    title: "LA SOLUCIÓN",
+    content: `**La Memoria Extendida** es tu capacidad de tener una biblioteca completa de contenido reutilizable organizada, categorizada y accesible instantáneamente mediante un simple atajo de teclado, sin importar dónde estés trabajando en tu ordenador.
+
+No estamos hablando de un portapapeles que guarda las últimas cinco cosas que copiaste. Estamos hablando de un **sistema permanente** donde puedes almacenar prompts refinados, comandos técnicos, respuestas tipo, fragmentos de código, cualquier texto que uses repetidamente, organizarlo en categorías visuales, buscarlo por palabras clave, y pegarlo en cualquier aplicación en **literalmente tres segundos**.
+
+La magia aquí no está en la capacidad de guardar texto, eso ya lo puedes hacer en mil aplicaciones diferentes. La magia está en **la velocidad de acceso y en la eliminación total de fricción**. Déjame mostrarte tres casos de uso concretos donde La Memoria Extendida va a transformar radicalmente tu forma de trabajar.
+
+### Caso de uso uno: Tu biblioteca de prompts de inteligencia artificial siempre a mano
+
+Este es probablemente el caso de uso más potente para cualquier profesional que trabaje con herramientas de inteligencia artificial. Has invertido tiempo en crear prompts efectivos, has refinado las instrucciones, has ajustado el tono, has especificado exactamente el formato de salida que necesitas. Ese trabajo de refinamiento tiene un **valor enorme**, pero solo si puedes reutilizar esos prompts de forma eficiente.
+
+Imagina que tienes un prompt especializado para analizar transcripciones de reuniones y extraer elementos de acción específicos con responsables asignados y fechas de entrega. Ese prompt tiene trescientas palabras, instrucciones detalladas, ejemplos de formato, todo perfectamente estructurado. Tardaste **veinte minutos en refinarlo** hasta que funcionó exactamente como querías.
+
+Sin La Memoria Extendida, ese prompt vive en Notion. Cada vez que terminas una reunión y tienes la transcripción lista, tienes que ir a Notion, encontrar el prompt, copiarlo, volver a Claude o ChatGPT, pegarlo, y luego pegar también la transcripción. Es incómodo, es lento, y honestamente, muchas veces te da pereza y terminas escribiendo una instrucción más simple y genérica que da **resultados menos útiles**.
+
+Con La Memoria Extendida configurada, el flujo es completamente diferente. Terminas la reunión, abres tu herramienta de inteligencia artificial, presionas tu atajo de teclado, aparece tu biblioteca de prompts categorizada, ves la categoría "Análisis de Reuniones", haces clic en tu prompt refinado, **se pega instantáneamente**. Tres segundos desde que pensaste "necesito analizar esta reunión" hasta que el prompt está listo para usar. No saliste de la aplicación, no perdiste concentración, no hubo fricción.
+
+Este mismo principio se aplica a cualquier prompt que uses regularmente. Ese prompt para generar resúmenes ejecutivos de documentos largos, ese prompt para crear estructuras de proyectos con metodología ágil, ese prompt para revisar y mejorar textos técnicos, **todos viven en tu Memoria Extendida**, organizados por categoría, accesibles en tres segundos.
+
+### Caso de uso dos: Comandos técnicos que nunca volverás a buscar
+
+Si trabajas con herramientas técnicas, terminal, línea de comandos, scripts, sabes perfectamente que hay comandos que usas regularmente pero que son **imposibles de memorizar** porque tienen sintaxis específica, parámetros opcionales, rutas de archivo particulares.
+
+Piensa en ese comando de ffmpeg para convertir audio al formato correcto para transcripción con Whisper. El comando completo es algo como: **ffmpeg -i audio.mp3 -ar 16000 -ac 1 -c:a pcm_s16le output.wav**. No es algo que puedas recordar de memoria, especialmente los parámetros específicos como la tasa de muestreo de 16000 o el códec pcm_s16le. Cada vez que necesitas convertir audio, tienes que buscar ese comando en tus notas, o peor aún, buscarlo en Google otra vez y revisar que los parámetros sean los correctos.
+
+Con La Memoria Extendida, ese comando vive en tu categoría "Terminal", con un nombre descriptivo como **"Convertir audio para Whisper"**. Estás en la terminal, necesitas el comando, presionas tu atajo, seleccionas "Terminal", ves "Convertir audio para Whisper", haces clic, **el comando completo se pega en tu terminal**. Solo tienes que cambiar el nombre del archivo de entrada y ejecutar. **Cinco segundos en total.**
+
+Esto se extiende a cualquier comando técnico que uses regularmente. Comandos git complejos para rebase o cherry-pick, comandos de Docker para gestionar contenedores, scripts de instalación de dependencias, consultas SQL que usas frecuentemente, **todos viven accesibles instantáneamente** sin tener que recordar sintaxis o buscar en documentación.
+
+### Caso de uso tres: Respuestas tipo que te ahorran escribir lo mismo cincuenta veces
+
+Todos tenemos ese tipo de comunicación que repetimos constantemente con pequeñas variaciones. Respuestas a preguntas frecuentes de clientes, estructuras de emails profesionales según el contexto, mensajes de seguimiento después de reuniones, explicaciones técnicas que das una y otra vez a diferentes personas.
+
+Imagina que recibes frecuentemente consultas sobre los plazos de entrega de tu servicio. Tienes una respuesta estructurada que explica los tiempos típicos, las variables que pueden afectar el plazo, y cómo se comunican las actualizaciones. Esa respuesta tiene **cuatro párrafos bien redactados**, con el tono correcto, con toda la información necesaria pero sin exceso de detalle.
+
+Sin La Memoria Extendida, cada vez que recibes esa consulta, probablemente escribes algo similar pero no idéntico. Quizás olvidas mencionar algún detalle importante, o usas un tono ligeramente diferente, o simplemente **pierdes cinco minutos** escribiendo algo que ya habías perfeccionado antes.
+
+Con La Memoria Extendida, tienes esa respuesta guardada en tu categoría "Respuestas Tipo", con variaciones para contextos formales e informales. Recibes la consulta, presionas tu atajo, seleccionas la versión apropiada, se pega instantáneamente. Luego solo personalizas los detalles específicos del cliente. **Transformaste cinco minutos de escritura en treinta segundos de personalización ligera.**
+
+Lo mismo aplica para estructuras de emails de presentación, mensajes de agradecimiento después de reuniones, actualizaciones de estado para proyectos, cualquier comunicación que tenga una estructura repetible. No estás siendo robótico o impersonal, estás siendo **eficiente reutilizando estructura y redacción** que ya funcionan bien, y dedicando tu tiempo a la personalización que realmente importa.
+
+### El denominador común
+
+Lo que conecta estos tres casos de uso es la **eliminación completa de fricción** entre identificar que necesitas algo y tenerlo disponible para usar. No hay navegación, no hay búsqueda prolongada, no hay cambio de contexto. Piensas, presionas, seleccionas, pegas, continúas. Tu flujo de trabajo permanece intacto, tu concentración no se interrumpe, y recuperas tiempo que antes se perdía en micro-gestiones de contenido.
+
+La Memoria Extendida no cambia radicalmente cómo trabajas, **simplemente elimina una fricción invisible** que estaba ralentizándote docenas de veces cada día.`
+  },
+  {
+    id: "implementar",
+    title: "CÓMO IMPLEMENTARLO",
+    content: `Vamos a activar La Memoria Extendida en tu sistema ahora mismo. Dependiendo de si usas **Mac o Windows**, usarás aplicaciones diferentes pero la funcionalidad es prácticamente idéntica. Mac usará una aplicación llamada **Paste**, y Windows usará **PasteIt**. Ambas son aplicaciones de pago pero con períodos de prueba generosos que te permitirán validar su valor antes de comprarlas.
+
+La inversión es mínima comparada con el tiempo que vas a recuperar, estamos hablando de aplicaciones que **cuestan menos que una comida en un restaurante** pero que usarás docenas de veces cada día durante años.
+
+### Configuración en Mac con Paste
+
+Paste es la aplicación más elegante y pulida disponible para gestión de portapapeles en Mac. Se integra perfectamente con el sistema operativo, tiene una interfaz visual excelente, y ofrece **sincronización entre todos tus dispositivos Apple** mediante iCloud si trabajas con varios Mac.
+
+Empecemos con la instalación. Abre tu navegador y ve a la dirección **pasteapp.io**, que es el sitio oficial de la aplicación. Ahí verás información sobre las características y, lo más importante, encontrarás el enlace directo a la **App Store de Apple**. También puedes ir directamente a la App Store en tu Mac y buscar "Paste" en el buscador. La aplicación tiene un icono distintivo con forma de portapapeles, es muy fácil de identificar.
+
+La aplicación ofrece una **prueba gratuita** para que puedas experimentar todas las funcionalidades antes de decidir si quieres comprarla. Una vez que la descargues e instales desde la App Store, la aplicación se ejecutará en segundo plano de forma permanente, exactamente como lo hace cualquier otra utilidad del sistema.
+
+Ahora viene la parte importante: configurar el **atajo de teclado** que te dará acceso instantáneo a tu Memoria Extendida. Cuando abres Paste por primera vez, o cuando entras en sus ajustes, encontrarás una sección dedicada a atajos de teclado. El atajo predeterminado que sugiere la aplicación es **Command + Shift + V**, pero este atajo puede estar en conflicto con otras aplicaciones que uses habitualmente.
+
+Mi recomendación es configurar un atajo que sea fácil de alcanzar con una sola mano y que no entre en conflicto con nada más. Una opción excelente es **Command + Shift + B**. La letra B de "biblioteca" te ayuda a recordarlo, y es una combinación que raramente está ocupada por otras aplicaciones. Puedes cambiar este atajo en cualquier momento desde las preferencias de Paste, así que si después descubres que prefieres otra combinación, la modificación es instantánea.
+
+Una vez configurado el atajo, es momento de entender cómo funciona Paste en tu flujo de trabajo diario. La aplicación empieza a **capturar automáticamente todo lo que copies** en cualquier aplicación de tu Mac. Cada vez que presionas Command + C para copiar algo, Paste guarda ese contenido en su historial. No tienes que hacer nada especial, simplemente funciona de forma transparente en segundo plano.
+
+Cuando presionas tu atajo de teclado configurado, aparece una **ventana flotante limpia y organizada** que muestra tu historial de portapapeles. Verás todos los elementos que has copiado recientemente, con una vista previa visual del contenido. Si copiaste texto, verás las primeras líneas. Si copiaste una imagen, verás una miniatura. El historial se mantiene de forma permanente, no se borra cuando apagas tu ordenador o cuando copias algo nuevo.
+
+La verdadera potencia de Paste aparece cuando empiezas a usar **categorías**. En la barra lateral de la aplicación, verás un botón de "+" que te permite crear categorías nuevas. Las categorías son como carpetas visuales donde puedes organizar tu contenido reutilizable de forma permanente.
+
+Crea estas **tres categorías esenciales** para empezar: **"Prompts IA", "Terminal" y "Respuestas Tipo"**. Puedes nombrarlas como prefieras, pero estos nombres son suficientemente descriptivos para que siempre sepas qué encontrarás dentro. Más adelante puedes crear tantas categorías adicionales como necesites, pero empieza con estas tres porque cubren los casos de uso más comunes.
+
+Ahora viene la parte donde conviertes contenido temporal en contenido permanente de tu biblioteca. Cuando copies algo que quieras guardar de forma permanente, presiona tu atajo para abrir Paste, localiza el elemento que acabas de copiar en el historial, y simplemente **arrástralo con el ratón** hacia la categoría apropiada en la barra lateral. También puedes hacer clic derecho sobre el elemento y seleccionar "Mover a categoría", lo que te dará una lista de todas tus categorías disponibles.
+
+Una vez que mueves un elemento a una categoría, ese elemento **vive ahí permanentemente** hasta que decidas eliminarlo. No se borra con el tiempo, no desaparece cuando reinicias tu ordenador, está siempre disponible. Esto es lo que lo diferencia del historial temporal: el historial captura todo automáticamente pero eventualmente los elementos más antiguos se van eliminando para no consumir memoria infinita, mientras que las categorías son permanentes.
+
+Paste también incluye un **buscador integrado extraordinariamente potente**. Cuando abres la aplicación con tu atajo, simplemente empieza a escribir cualquier palabra clave y Paste filtrará instantáneamente todos los elementos que contienen esa palabra, tanto en su contenido como en sus títulos. Esto es especialmente útil cuando tienes muchos elementos guardados y quieres encontrar algo específico sin navegar por categorías.
+
+[VIDEO:PLACEHOLDER_ID:Tutorial de configuración de la Memoria Extendida en Mac]
+
+### Configuración en Windows con PasteIt
+
+PasteIt es el equivalente funcional de Paste para Windows, con una interfaz igualmente pulida y características prácticamente idénticas. Si vienes de Mac y conoces Paste, te sentirás inmediatamente cómodo con PasteIt. Si Windows es tu sistema principal, PasteIt es la mejor opción disponible para gestión avanzada de portapapeles.
+
+Para instalar PasteIt, abre tu navegador y ve a **pasteitapp.com**, el sitio web oficial de la aplicación. En la página principal encontrarás un botón destacado que dice **"Microsoft Store"**, que te llevará directamente a la tienda oficial de aplicaciones de Windows. También puedes abrir la Microsoft Store directamente desde el menú de inicio de Windows y buscar "PasteIt" en el buscador de la tienda.
+
+PasteIt ofrece un **período de prueba gratuito de treinta días** con todas las funcionalidades desbloqueadas, lo cual es más que suficiente para que experimentes su valor real en tu flujo de trabajo. Si después del período de prueba decides que la aplicación te está ahorrando tiempo de forma consistente, la compra es un **único pago de aproximadamente diez euros**, no es una suscripción mensual. Pagas una vez y la aplicación es tuya permanentemente.
+
+Una vez instalada la aplicación desde la Microsoft Store, PasteIt se ejecuta automáticamente en segundo plano cada vez que inicias tu ordenador. Verás su icono en la **bandeja del sistema**, en la esquina inferior derecha de tu pantalla, junto al reloj. Ese pequeño icono es tu confirmación de que la aplicación está activa y capturando todo lo que copies.
+
+El atajo de teclado predeterminado para invocar PasteIt en Windows es **Windows + C**. Esto es intencionalmente similar al atajo estándar de copiar, Control + C, para que sea fácil de recordar: copias con Control + C, accedes a tu biblioteca con Windows + C. Sin embargo, si prefieres usar otro atajo, puedes cambiarlo desde las opciones de la aplicación haciendo clic derecho en el icono de PasteIt en la bandeja del sistema.
+
+Cuando presionas tu atajo de teclado, aparece la ventana de PasteIt mostrando tu **historial completo de portapapeles**. Todo lo que has copiado desde que instalaste la aplicación está ahí, organizado cronológicamente con los elementos más recientes arriba. Verás una vista previa del contenido de cada elemento, suficiente para identificar rápidamente qué es cada cosa sin tener que abrirlo.
+
+PasteIt, igual que Paste en Mac, captura **absolutamente todo lo que copies de forma automática**. Texto, imágenes, capturas de pantalla, todo queda registrado en tu historial. No tienes que hacer nada especial, simplemente copia como siempre lo has hecho con Control + C, y PasteIt se encarga del resto de forma transparente.
+
+La funcionalidad de categorías en PasteIt funciona de forma prácticamente idéntica a Paste. En la interfaz de la aplicación verás una sección de categorías donde puedes crear nuevas categorías mediante un botón de "+". Crea las mismas **tres categorías esenciales** que recomendé para Mac: **"Prompts IA", "Terminal" y "Respuestas Tipo"**.
+
+Para mover elementos desde tu historial temporal a tus categorías permanentes, el proceso es muy intuitivo. Localiza el elemento que quieres guardar permanentemente, haz clic derecho sobre él, y verás una opción que dice **"Agregar a categoría"**. Te aparecerá una lista de todas tus categorías disponibles, seleccionas la apropiada, y el elemento se guarda ahí de forma permanente.
+
+Una característica excelente de PasteIt es su **sistema de colores para categorías**. Puedes asignar un color específico a cada categoría, lo cual hace que la navegación visual sea increíblemente rápida. Por ejemplo, puedes hacer que "Prompts IA" sea azul, "Terminal" sea verde, y "Respuestas Tipo" sea naranja. Cuando abres tu biblioteca, identificas instantáneamente las categorías por color sin necesidad de leer los nombres.
+
+El buscador de PasteIt es igualmente potente que el de Paste. Cuando tienes la aplicación abierta, simplemente empieza a escribir cualquier palabra clave y la aplicación filtra instantáneamente todo tu contenido, tanto del historial temporal como de las categorías permanentes. Busca dentro del contenido de los elementos y dentro de los títulos que les hayas asignado, así que **cuanto más descriptivos sean tus títulos, más fácil será encontrar** lo que necesitas.
+
+Una recomendación práctica para Windows: después de instalar PasteIt, prueba el atajo varias veces desde diferentes aplicaciones para asegurarte de que funciona consistentemente. Pruébalo desde tu navegador, desde tu aplicación de email, desde tu herramienta de inteligencia artificial favorita, desde un editor de texto. La aplicación debería funcionar perfectamente en todas partes, pero es bueno validarlo desde el principio para detectar cualquier conflicto potencial con otras aplicaciones.
+
+[VIDEO:PLACEHOLDER_ID:Tutorial de configuración de la Memoria Extendida en Windows]
+
+### Uso diario: convirtiendo la teoría en hábito
+
+Una vez que tienes la aplicación instalada y configurada, el siguiente paso es integrarla en tu flujo de trabajo real. Esto requiere un cambio de mentalidad sutil pero importante: **empezar a pensar en términos de contenido reutilizable**.
+
+Cuando estés trabajando con inteligencia artificial y crees un prompt que funciona especialmente bien, no lo dejes morir cuando cierres la sesión. Cópialo, invoca tu Memoria Extendida con tu atajo, y guárdalo en la categoría "Prompts IA" con un nombre descriptivo. La próxima vez que necesites algo similar, estará ahí esperándote.
+
+Cuando busques en Google o en documentación técnica ese comando que siempre necesitas pero nunca recuerdas, después de copiarlo y usarlo, guárdalo permanentemente en tu categoría "Terminal". **No tendrás que buscarlo nunca más.**
+
+Cuando escribas un email o una respuesta que sabes que vas a necesitar enviar versiones similares en el futuro, guarda la estructura en "Respuestas Tipo". La próxima vez solo tendrás que personalizar los detalles específicos en lugar de escribir desde cero.
+
+El hábito se forma en aproximadamente **una semana de uso consciente**. Al principio tendrás que recordarte activamente "esto debería guardarlo", pero después de usar tu Memoria Extendida treinta o cuarenta veces, el proceso se vuelve automático. Tu cerebro empieza a identificar naturalmente qué contenido vale la pena reutilizar.`
+  },
+  {
+    id: "ahora-tu",
+    title: "AHORA TÚ",
+    content: `La teoría está clara, la configuración está hecha, pero **nada de esto tiene valor real hasta que experimentas personalmente** cómo La Memoria Extendida cambia tu flujo de trabajo. Vamos a hacer un ejercicio práctico inmediato que te va a mostrar el poder de esta herramienta y te va a dejar ese momento de revelación donde piensas: **"Ah, ahora entiendo por qué esto cambia todo"**.
+
+El ejercicio tiene dos partes diseñadas específicamente para que experimentes los dos aspectos fundamentales de La Memoria Extendida: **capturar contenido valioso y acceder a él instantáneamente** cuando lo necesitas.
+
+### Parte uno: captura y organiza un prompt valioso
+
+Vamos a empezar capturando un prompt real de inteligencia artificial que puedas usar inmediatamente en tu trabajo. No vamos a usar ejemplos abstractos o ejercicios artificiales, vamos a trabajar con **contenido que tiene valor práctico inmediato**.
+
+Abre tu navegador y ve a cualquier biblioteca pública de prompts que conozcas, o simplemente busca en Google **"mejores prompts para ChatGPT"** o **"prompts útiles para Claude"**. Vas a encontrar decenas de recursos con prompts ya refinados y probados por otras personas. También puedes usar prompts que ya tengas guardados en Notion, Evernote, o donde sea que los hayas almacenado hasta ahora.
+
+Elige **dos prompts que sean genuinamente útiles** para tu trabajo diario. No elijas prompts al azar solo por completar el ejercicio, elige prompts que realmente vayas a usar esta semana o este mes. Quizás un prompt para resumir documentos largos, o para estructurar ideas en formato de proyecto, o para revisar y mejorar textos profesionales, o para generar respuestas a emails complejos. **Elige prompts que resuelvan problemas reales que tienes.**
+
+Copia el primer prompt completo usando **Control + C en Windows** o **Command + C en Mac**. El prompt se captura automáticamente en tu Memoria Extendida sin que tengas que hacer nada especial. Repite el proceso con el segundo prompt.
+
+Ahora viene la parte donde organizas estos prompts de forma permanente. Presiona tu **atajo de teclado configurado**. Si estás en Mac con Paste, probablemente sea Command + Shift + V o Command + Shift + B. Si estás en Windows con PasteIt, probablemente sea Windows + C. Aparecerá la ventana de tu aplicación mostrando tu historial de portapapeles.
+
+Verás los dos prompts que acabas de copiar en las primeras posiciones del historial. Si estás en Mac con Paste, **arrastra el primer prompt** desde el historial hacia la categoría "Prompts IA" en la barra lateral. Suéltalo ahí. Si estás en Windows con PasteIt, haz clic derecho sobre el primer prompt y selecciona **"Agregar a categoría"**, luego elige "Prompts IA" de la lista.
+
+Antes de confirmar, asegúrate de darle un **nombre descriptivo** al prompt. Los nombres genéricos como "Prompt 1" o "Texto copiado" son inútiles, necesitas nombres que te permitan identificar instantáneamente qué hace cada prompt sin tener que leerlo completo. Usa nombres como **"Resumir documentos largos", "Estructurar proyecto ágil", "Revisar texto profesional"**, lo que sea que describa con precisión qué hace ese prompt.
+
+Repite exactamente el mismo proceso con el segundo prompt. Arrástralo o agrégalo a la categoría "Prompts IA" y asígnale un nombre descriptivo.
+
+Lo que acabas de hacer es convertir **contenido temporal que estaba en tu historial de portapapeles en contenido permanente** que vive en tu biblioteca personal. Esos prompts ahora están disponibles para siempre, accesibles en tres segundos, sin importar cuántas otras cosas copies después.
+
+### Parte dos: usa tu contenido guardado en una situación real
+
+Ahora vamos a experimentar el otro lado de La Memoria Extendida: **acceder instantáneamente a tu contenido** cuando lo necesitas, sin salir de tu flujo de trabajo.
+
+Abre tu herramienta de inteligencia artificial favorita. Puede ser ChatGPT, Claude, Gemini, la que uses habitualmente para tu trabajo. Coloca el cursor en la caja de texto donde normalmente escribirías tu pregunta o instrucción, pero **no escribas nada todavía**.
+
+Aquí viene el momento clave del ejercicio. En lugar de escribir, presiona tu **atajo de teclado** para invocar tu Memoria Extendida. Aparece la ventana de tu aplicación con tu historial y tus categorías. Haz clic en la categoría **"Prompts IA"** que creaste hace un momento. Verás los dos prompts que guardaste, cada uno con su nombre descriptivo.
+
+Selecciona cualquiera de los dos prompts haciendo clic sobre él. **Instantáneamente, el prompt completo se pega** en la caja de texto de tu herramienta de inteligencia artificial, listo para ser usado. No tuviste que abrir Notion, no tuviste que buscar en carpetas, no tuviste que navegar por tu sistema de archivos. Simplemente: **atajo, categoría, clic, pegado**.
+
+Ahora tómate un momento para procesar lo que acaba de pasar. Desde que pensaste "quiero usar ese prompt" hasta que el prompt estaba pegado y listo para usar, pasaron **menos de cinco segundos**. No saliste de tu herramienta de inteligencia artificial en ningún momento, tu concentración no se interrumpió, no hubo fricción.
+
+Si quieres experimentar el contraste completo, prueba esto: cierra la herramienta de inteligencia artificial, abre Notion o Evernote o donde sea que guardaras tus prompts anteriormente, busca un prompt cualquiera, cópialo, vuelve a tu herramienta de inteligencia artificial, y pégalo. **Cuenta mentalmente cuántos segundos te llevó** todo el proceso y cuántas aplicaciones tuviste que tocar. Probablemente entre **treinta y cuarenta y cinco segundos**, y cambiaste de aplicación al menos tres veces.
+
+Ahora ya sabes la diferencia. **Tres segundos versus cuarenta y cinco segundos**. Sin cambio de contexto versus tres cambios de aplicación. Flujo de trabajo intacto versus flujo de trabajo interrumpido. Esa es la diferencia que experimentarás docenas de veces cada día a partir de ahora.
+
+### El momento revelador
+
+Detente un segundo y reflexiona sobre lo que acabas de experimentar. No solo guardaste contenido de forma organizada, eso ya lo podías hacer antes. Lo que cambia todo es **la velocidad de acceso**. La diferencia entre "necesito ese prompt" y "ya lo tengo pegado" es ahora de tres segundos.
+
+Piensa en cuántas veces esta semana vas a necesitar acceder a un prompt, un comando, una respuesta tipo. Cada una de esas veces, en lugar de perder cuarenta y cinco segundos navegando por aplicaciones, invertirás tres segundos usando tu Memoria Extendida. Multiplica eso por diez veces al día, son más de **siete minutos recuperados diariamente**. Treinta y cinco minutos a la semana. **Más de dos horas al mes**.
+
+Pero el tiempo es solo una métrica. Lo que realmente importa es **la eliminación de fricción mental**. Cada vez que tenías que salir de donde estabas trabajando para buscar contenido reutilizable, pagabas un coste de cambio de contexto. Tu cerebro tenía que desconectarse de la tarea principal, navegar por otra aplicación, recordar dónde guardaste ese contenido, encontrarlo, y luego volver a conectarse con la tarea original. Ese cambio de contexto es **exhaustivo mentalmente**, incluso si solo dura cuarenta y cinco segundos.
+
+Ahora ese cambio de contexto **desaparece por completo**. Tu concentración permanece intacta, tu flujo de trabajo no se interrumpe, simplemente invocas tu biblioteca, seleccionas lo que necesitas, y continúas trabajando. Es la diferencia entre un flujo de trabajo fragmentado y uno continuo.
+
+Este ejercicio con dos prompts era solo para que experimentes el concepto. Pero ahora entiendes cómo aplicarlo a todo lo demás. Cada vez que crees algo que valga la pena reutilizar, **tres segundos para guardarlo** en tu categoría apropiada. Cada vez que necesites ese contenido otra vez, **tres segundos para acceder a él**. Simple, directo, sin fricción.`
+  }
+];
+
 export const sessions: Session[] = [
   {
     id: "session-1",
@@ -451,8 +659,8 @@ export const sessions: Session[] = [
       },
       {
         id: "block-3",
-        title: "La Biblioteca de Comandos",
-        sections: createSections("La Biblioteca de Comandos")
+        title: "La Memoria Extendida",
+        sections: block3Sections
       },
       {
         id: "block-4",
