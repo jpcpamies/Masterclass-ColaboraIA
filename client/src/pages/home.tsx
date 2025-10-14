@@ -45,7 +45,11 @@ export default function HomePage() {
                 <CardTitle className="text-base sm:text-lg mb-2">{session.title}</CardTitle>
                 <CardDescription className="text-sm">
                   {session.status === "active" 
-                    ? `Domina las herramientas de IA para potenciar tu trabajo diario`
+                    ? session.id === "session-1"
+                      ? "Domina las herramientas esenciales de IA para potenciar tu trabajo diario"
+                      : session.id === "session-2"
+                      ? "Crea colaboradores IA especializados en tu forma de trabajar"
+                      : "Domina las herramientas de IA para potenciar tu trabajo diario"
                     : "Este programa estará disponible próximamente"}
                 </CardDescription>
               </CardHeader>
