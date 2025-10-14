@@ -15,7 +15,7 @@ export default function MarkdownContent({ content }: MarkdownContentProps) {
       if (currentParagraph.length > 0) {
         const paragraphText = currentParagraph.join(' ');
         elements.push(
-          <p key={`p-${key++}`} className="text-muted-foreground mb-6 leading-relaxed text-[1.0625rem]">
+          <p key={`p-${key++}`} className="text-muted-foreground mb-8 leading-[1.75] text-[1.0625rem]">
             {renderInlineMarkdown(paragraphText)}
           </p>
         );
