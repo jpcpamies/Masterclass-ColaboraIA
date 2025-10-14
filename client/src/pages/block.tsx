@@ -3,6 +3,7 @@ import { sessions } from "../data/content";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import ThemeToggle from "@/components/ThemeToggle";
+import MarkdownContent from "@/components/MarkdownContent";
 import { GraduationCap, ArrowLeft, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
@@ -200,7 +201,7 @@ export default function BlockPage() {
                       {section.title}
                     </h3>
                     <div className="prose prose-slate dark:prose-invert max-w-none text-base leading-relaxed">
-                      <p className="text-muted-foreground break-words">{section.content}</p>
+                      <MarkdownContent content={section.content} />
                     </div>
                   </section>
                 ))}
