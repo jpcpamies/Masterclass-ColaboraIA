@@ -3,7 +3,7 @@ import { sessions } from "../data/content";
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import ThemeToggle from "@/components/ThemeToggle";
-import { GraduationCap, ArrowLeft, Play, Clock, ChevronRight } from "lucide-react";
+import { GraduationCap, ArrowLeft, Play, Clock, ChevronRight, ExternalLink } from "lucide-react";
 import YouTubeEmbed from "@/components/YouTubeEmbed";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { useState } from "react";
@@ -142,6 +142,29 @@ export default function SessionPage() {
                 ))}
               </div>
             </div>
+
+            {sessionId === "session-2" && (
+              <div className="mb-10 sm:mb-12 lg:mb-16">
+                <h3 className="text-xl sm:text-2xl font-semibold mb-6 sm:mb-8">Recursos de la sesión</h3>
+                <div className="flex flex-wrap gap-4 items-start">
+                  <a
+                    href="https://claude.ai/public/artifacts/e70e6ec2-d80b-4542-894d-1858139ce82f?fullscreen=true"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group cursor-pointer text-left w-[calc(50%-0.5rem)] sm:w-[170px]"
+                    data-testid="link-session-resources"
+                  >
+                    <div className="w-full sm:w-[170px] h-[170px] rounded-lg bg-gradient-to-br from-purple-600 to-indigo-500 flex items-center justify-center mb-3 transition-all duration-300 group-hover:scale-105 shadow-lg group-hover:shadow-xl">
+                      <div className="w-14 h-14 rounded-full bg-black/20 backdrop-blur-sm flex items-center justify-center transition-all duration-300 group-hover:bg-black/30">
+                        <ExternalLink className="w-7 h-7 text-white" />
+                      </div>
+                    </div>
+                    <h5 className="font-semibold text-sm mb-2 text-foreground max-w-[170px]">Guía rápida</h5>
+                    <p className="text-xs text-muted-foreground">Recursos externos</p>
+                  </a>
+                </div>
+              </div>
+            )}
 
             {sessionId === "session-1" && (
               <div className="mb-10 sm:mb-12 lg:mb-16">
