@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import ThemeToggle from "@/components/ThemeToggle";
 import { GraduationCap, ArrowLeft, Play, Clock } from "lucide-react";
 import YouTubeEmbed from "@/components/YouTubeEmbed";
-import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { useState } from "react";
 
 const tutorialVideos = [
@@ -141,18 +141,22 @@ export default function SessionPage() {
                 {tutorialVideos.map((blockGroup, idx) => (
                   <div key={idx}>
                     <h4 className="text-base sm:text-lg font-semibold mb-4 text-foreground">{blockGroup.block}</h4>
-                    <div className="flex flex-wrap gap-3">
+                    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
                       {blockGroup.videos.map((video, videoIdx) => (
-                        <Button
+                        <button
                           key={videoIdx}
-                          variant="default"
-                          className="gap-2 min-h-11"
                           onClick={() => setSelectedVideo({ title: video.title, videoId: video.videoId })}
+                          className="group cursor-pointer text-left"
                           data-testid={`button-tutorial-${idx}-${videoIdx}`}
                         >
-                          <Play className="w-4 h-4" />
-                          {video.title} - {video.duration}
-                        </Button>
+                          <div className="aspect-square rounded-lg bg-gradient-to-br from-purple-600 to-indigo-500 flex items-center justify-center mb-3 transition-all duration-300 group-hover:scale-105 shadow-lg group-hover:shadow-xl">
+                            <div className="w-14 h-14 rounded-full bg-black/20 backdrop-blur-sm flex items-center justify-center transition-all duration-300 group-hover:bg-black/30">
+                              <Play className="w-7 h-7 text-white fill-white" />
+                            </div>
+                          </div>
+                          <h5 className="font-semibold text-sm mb-1 text-foreground line-clamp-2">{video.title}</h5>
+                          <p className="text-xs text-muted-foreground">{video.duration}</p>
+                        </button>
                       ))}
                     </div>
                   </div>
@@ -197,6 +201,7 @@ export default function SessionPage() {
         <DialogContent className="max-w-4xl">
           <DialogHeader>
             <DialogTitle>{selectedVideo?.title}</DialogTitle>
+            <DialogDescription>Tutorial en vídeo paso a paso</DialogDescription>
           </DialogHeader>
           {selectedVideo && (
             <div className="mt-4">
