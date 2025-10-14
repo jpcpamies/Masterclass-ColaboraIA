@@ -96,15 +96,13 @@ export default function BlockPage() {
           </nav>
         </div>
 
-        {/* Mobile Sidebar Toggle Button */}
+        {/* Mobile Floating Menu Button */}
         <Button
           onClick={() => setSidebarOpen(true)}
-          className="lg:hidden mb-6 gap-2 min-h-11"
-          variant="outline"
+          className="lg:hidden fixed bottom-6 right-6 z-30 w-14 h-14 rounded-full shadow-lg"
           data-testid="button-toggle-sidebar"
         >
-          <Menu className="w-4 h-4" />
-          Contenido
+          <Menu className="w-6 h-6" />
         </Button>
 
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 lg:gap-8">
