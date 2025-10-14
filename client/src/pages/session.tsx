@@ -8,6 +8,19 @@ import YouTubeEmbed from "@/components/YouTubeEmbed";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { useState } from "react";
 
+const sessionMainVideos: Record<string, Array<{ title: string; duration: string; videoId: string }>> = {
+  "session-1": [
+    { title: "Sesión 1 - Parte 1", duration: "30 min", videoId: "sZvjBFbsQa8" },
+    { title: "Sesión 1 - Parte 2", duration: "30 min", videoId: "xG2WcqM0z04" },
+    { title: "Sesión 1 - Parte 3", duration: "33:30 min", videoId: "xIaRbCWwvaQ" }
+  ],
+  "session-2": [
+    { title: "Sesión 2 - Parte 1", duration: "30 min", videoId: "BxII4eEu2rg" },
+    { title: "Sesión 2 - Parte 2", duration: "30:19 min", videoId: "sTVtSomkY8w" },
+    { title: "Sesión 2 - Parte 3", duration: "30:50 min", videoId: "gp4aE6HQ4J8" }
+  ]
+};
+
 const tutorialVideos = [
   {
     block: "Bloque 1: El Escriba",
@@ -108,88 +121,61 @@ export default function SessionPage() {
             <div className="mb-10 sm:mb-12 lg:mb-16">
               <h3 className="text-xl sm:text-2xl font-semibold mb-6 sm:mb-8">Grabación completa de la sesión</h3>
               <div className="flex flex-wrap gap-4 items-start">
-                <button
-                  onClick={() => setSelectedVideo({ title: "Sesión 1 - Parte 1", videoId: "sZvjBFbsQa8" })}
-                  className="group cursor-pointer text-left w-[calc(50%-0.5rem)] sm:w-[170px]"
-                  data-testid="button-session-part-1"
-                >
-                  <div className="w-full sm:w-[170px] h-[170px] rounded-lg bg-gradient-to-br from-purple-600 to-indigo-500 flex items-center justify-center mb-3 transition-all duration-300 group-hover:scale-105 shadow-lg group-hover:shadow-xl">
-                    <div className="w-14 h-14 rounded-full bg-black/20 backdrop-blur-sm flex items-center justify-center transition-all duration-300 group-hover:bg-black/30">
-                      <Play className="w-7 h-7 text-white fill-white" />
+                {sessionMainVideos[sessionId]?.map((video, idx) => (
+                  <button
+                    key={idx}
+                    onClick={() => setSelectedVideo({ title: video.title, videoId: video.videoId })}
+                    className="group cursor-pointer text-left w-[calc(50%-0.5rem)] sm:w-[170px]"
+                    data-testid={`button-session-part-${idx + 1}`}
+                  >
+                    <div className="w-full sm:w-[170px] h-[170px] rounded-lg bg-gradient-to-br from-purple-600 to-indigo-500 flex items-center justify-center mb-3 transition-all duration-300 group-hover:scale-105 shadow-lg group-hover:shadow-xl">
+                      <div className="w-14 h-14 rounded-full bg-black/20 backdrop-blur-sm flex items-center justify-center transition-all duration-300 group-hover:bg-black/30">
+                        <Play className="w-7 h-7 text-white fill-white" />
+                      </div>
                     </div>
-                  </div>
-                  <h5 className="font-semibold text-sm mb-2 text-foreground max-w-[170px]">Parte 1</h5>
-                  <p className="text-xs text-muted-foreground flex items-center gap-1">
-                    <Clock className="w-3 h-3" />
-                    30 min
-                  </p>
-                </button>
-                <button
-                  onClick={() => setSelectedVideo({ title: "Sesión 1 - Parte 2", videoId: "xG2WcqM0z04" })}
-                  className="group cursor-pointer text-left w-[calc(50%-0.5rem)] sm:w-[170px]"
-                  data-testid="button-session-part-2"
-                >
-                  <div className="w-full sm:w-[170px] h-[170px] rounded-lg bg-gradient-to-br from-purple-600 to-indigo-500 flex items-center justify-center mb-3 transition-all duration-300 group-hover:scale-105 shadow-lg group-hover:shadow-xl">
-                    <div className="w-14 h-14 rounded-full bg-black/20 backdrop-blur-sm flex items-center justify-center transition-all duration-300 group-hover:bg-black/30">
-                      <Play className="w-7 h-7 text-white fill-white" />
-                    </div>
-                  </div>
-                  <h5 className="font-semibold text-sm mb-2 text-foreground max-w-[170px]">Parte 2</h5>
-                  <p className="text-xs text-muted-foreground flex items-center gap-1">
-                    <Clock className="w-3 h-3" />
-                    30 min
-                  </p>
-                </button>
-                <button
-                  onClick={() => setSelectedVideo({ title: "Sesión 1 - Parte 3", videoId: "xIaRbCWwvaQ" })}
-                  className="group cursor-pointer text-left w-[calc(50%-0.5rem)] sm:w-[170px]"
-                  data-testid="button-session-part-3"
-                >
-                  <div className="w-full sm:w-[170px] h-[170px] rounded-lg bg-gradient-to-br from-purple-600 to-indigo-500 flex items-center justify-center mb-3 transition-all duration-300 group-hover:scale-105 shadow-lg group-hover:shadow-xl">
-                    <div className="w-14 h-14 rounded-full bg-black/20 backdrop-blur-sm flex items-center justify-center transition-all duration-300 group-hover:bg-black/30">
-                      <Play className="w-7 h-7 text-white fill-white" />
-                    </div>
-                  </div>
-                  <h5 className="font-semibold text-sm mb-2 text-foreground max-w-[170px]">Parte 3</h5>
-                  <p className="text-xs text-muted-foreground flex items-center gap-1">
-                    <Clock className="w-3 h-3" />
-                    33:30 min
-                  </p>
-                </button>
-              </div>
-            </div>
-
-            <div className="mb-10 sm:mb-12 lg:mb-16">
-              <h3 className="text-xl sm:text-2xl font-semibold mb-6 sm:mb-8">Tutoriales rápidos</h3>
-              <div className="space-y-8">
-                {tutorialVideos.map((blockGroup, idx) => (
-                  <div key={idx}>
-                    <h4 className="text-base sm:text-lg font-semibold mb-4 text-foreground">{blockGroup.block}</h4>
-                    <div className="flex flex-wrap gap-4 items-start">
-                      {blockGroup.videos.map((video, videoIdx) => (
-                        <button
-                          key={videoIdx}
-                          onClick={() => setSelectedVideo({ title: video.title, videoId: video.videoId })}
-                          className="group cursor-pointer text-left w-[calc(50%-0.5rem)] sm:w-[170px]"
-                          data-testid={`button-tutorial-${idx}-${videoIdx}`}
-                        >
-                          <div className="w-full sm:w-[170px] h-[170px] rounded-lg bg-gradient-to-br from-purple-600 to-indigo-500 flex items-center justify-center mb-3 transition-all duration-300 group-hover:scale-105 shadow-lg group-hover:shadow-xl">
-                            <div className="w-14 h-14 rounded-full bg-black/20 backdrop-blur-sm flex items-center justify-center transition-all duration-300 group-hover:bg-black/30">
-                              <Play className="w-7 h-7 text-white fill-white" />
-                            </div>
-                          </div>
-                          <h5 className="font-semibold text-sm mb-2 text-foreground line-clamp-2 max-w-[170px]">{video.title}</h5>
-                          <p className="text-xs text-muted-foreground flex items-center gap-1">
-                            <Clock className="w-3 h-3" />
-                            {video.duration} min
-                          </p>
-                        </button>
-                      ))}
-                    </div>
-                  </div>
+                    <h5 className="font-semibold text-sm mb-2 text-foreground max-w-[170px]">Parte {idx + 1}</h5>
+                    <p className="text-xs text-muted-foreground flex items-center gap-1">
+                      <Clock className="w-3 h-3" />
+                      {video.duration}
+                    </p>
+                  </button>
                 ))}
               </div>
             </div>
+
+            {sessionId === "session-1" && (
+              <div className="mb-10 sm:mb-12 lg:mb-16">
+                <h3 className="text-xl sm:text-2xl font-semibold mb-6 sm:mb-8">Tutoriales rápidos</h3>
+                <div className="space-y-8">
+                  {tutorialVideos.map((blockGroup, idx) => (
+                    <div key={idx}>
+                      <h4 className="text-base sm:text-lg font-semibold mb-4 text-foreground">{blockGroup.block}</h4>
+                      <div className="flex flex-wrap gap-4 items-start">
+                        {blockGroup.videos.map((video, videoIdx) => (
+                          <button
+                            key={videoIdx}
+                            onClick={() => setSelectedVideo({ title: video.title, videoId: video.videoId })}
+                            className="group cursor-pointer text-left w-[calc(50%-0.5rem)] sm:w-[170px]"
+                            data-testid={`button-tutorial-${idx}-${videoIdx}`}
+                          >
+                            <div className="w-full sm:w-[170px] h-[170px] rounded-lg bg-gradient-to-br from-purple-600 to-indigo-500 flex items-center justify-center mb-3 transition-all duration-300 group-hover:scale-105 shadow-lg group-hover:shadow-xl">
+                              <div className="w-14 h-14 rounded-full bg-black/20 backdrop-blur-sm flex items-center justify-center transition-all duration-300 group-hover:bg-black/30">
+                                <Play className="w-7 h-7 text-white fill-white" />
+                              </div>
+                            </div>
+                            <h5 className="font-semibold text-sm mb-2 text-foreground line-clamp-2 max-w-[170px]">{video.title}</h5>
+                            <p className="text-xs text-muted-foreground flex items-center gap-1">
+                              <Clock className="w-3 h-3" />
+                              {video.duration} min
+                            </p>
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
 
             <h3 className="text-xl sm:text-2xl font-semibold mb-4 sm:mb-6">Contenido del Programa</h3>
             <div className="space-y-3 sm:space-y-4">
