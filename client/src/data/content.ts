@@ -1091,22 +1091,109 @@ Ahora que tienes una herramienta capaz de comentar y mejorar tu propio contenido
   }
 ];
 
-// Session 2 - Block 3: El Co-Creador (3 sections - placeholder)
+// Session 2 - Block 3: El Secretario (3 sections)
 const session2Block3Sections: Section[] = [
   {
     id: "problema",
-    title: "EL PROBLEMA",
-    content: `[Contenido del Bloque 3 - El Co-Creador por completar]`
+    title: "EL PROBLEMA: CUANDO LAS REUNIONES NO SE TRADUCEN EN ACCIÓN",
+    content: `¿Te resulta familiar esta situación? Sales de una reunión importante con la cabeza llena de información. Decisiones tomadas, tareas asignadas, fechas acordadas, todo está fresco en tu mente. Piensas que deberías escribir el acta inmediatamente, pero tienes otra reunión en quince minutos, tres emails urgentes esperando respuesta, y ese proyecto que necesita revisión antes de final de día.
+
+El acta queda para más tarde. Más tarde se convierte en mañana, mañana en la semana que viene, y cuando finalmente te sientas a escribirla, los **detalles específicos se han vuelto borrosos**. ¿Quién exactamente se comprometió a revisar ese documento? ¿Era para el viernes o la semana siguiente? ¿Qué fue exactamente lo que se decidió sobre ese punto conflictivo?
+
+Terminas escribiendo un acta genérica que captura las grandes líneas pero pierde los detalles cruciales. O directamente no la escribes, diciéndote que todos los que estaban en la reunión recuerdan lo importante. El problema es que **no todos recuerdan lo mismo**.
+
+### El resultado predecible
+
+Una semana después alguien pregunta quién estaba encargado de esa tarea, y tres personas diferentes tienen tres recuerdos distintos de la conversación. Las decisiones importantes se diluyen, los compromisos específicos se evaporan, los plazos se olvidan. Aparece el clásico **"yo creía que lo hacía otro"**, esa frase que indica que una reunión no cumplió su propósito fundamental de traducir conversación en acción concreta.
+
+Escribir actas manualmente no solo consume tiempo que no tienes, también es sorprendentemente difícil hacerlo bien. Mientras estás participando en una reunión, enfocándote en la conversación y aportando ideas, es casi imposible simultáneamente capturar todos los matices importantes. Terminas **eligiendo entre participar activamente o documentar exhaustivamente**, cuando en realidad necesitas hacer ambas cosas.
+
+Esto no es solo incómodo, es costoso. **Reuniones que no generan actas claras son reuniones que básicamente no ocurrieron** en términos de ejecución posterior. El tiempo de todos los participantes se desperdicia parcialmente si las decisiones y responsabilidades no quedan registradas de forma que todos puedan consultarlas después.
+
+Imagina recuperar ese tiempo y esa claridad. Imagina salir de cada reunión sabiendo que en quince minutos tendrás un documento estructurado con todo lo importante capturado correctamente. Eso es exactamente lo que vas a conseguir con **El Secretario**.`
   },
   {
     id: "solucion",
-    title: "LA SOLUCIÓN",
-    content: `[Contenido del Bloque 3 - El Co-Creador por completar]`
+    title: "LA SOLUCIÓN: EL SECRETARIO",
+    content: `**El Secretario** es tu flujo de trabajo sistemático para transformar conversaciones en documentos estructurados que capturan decisiones, asignan responsabilidades y definen plazos con claridad. No es magia, es un **proceso de cuatro pasos** diseñado específicamente para que funcione en el mundo real, con reuniones presenciales y online, en cualquier idioma o combinación de idiomas.
+
+El cambio fundamental que introduce este workflow es simple pero profundo: **separas completamente el momento de participar en la reunión del momento de documentarla**. Durante la reunión te enfocas en la conversación, en aportar valor, en tomar decisiones. La documentación ocurre después, de forma rápida y estructurada, sin depender de tu memoria ni de tus notas apresuradas.
+
+### Las cuatro fases del proceso
+
+El proceso completo se organiza en **cuatro fases claramente diferenciadas**: grabar, transcribir, generar y revisar. Cada fase resuelve un problema específico del flujo tradicional de crear actas.
+
+**Fase 1: Grabación**
+
+La fase de grabación asegura que captures absolutamente todo lo que se dijo, sin excepciones. No más intentar recordar quién dijo qué, no más notas incompletas. Todo queda registrado con precisión total. Para **reuniones presenciales** puedes usar simplemente la grabadora de voz de tu teléfono, aunque las grabadoras dedicadas ofrecen mejor calidad de audio si quieres invertir en una. 
+
+Para **reuniones online**, plataformas como Zoom, Google Meet o Teams incluyen grabación integrada, aunque no todas las versiones gratuitas tienen esta función. La alternativa universal es **OBS Studio**, software gratuito que graba pantalla y audio de cualquier videollamada independientemente de la plataforma que uses. 
+
+**Un detalle importante que no puedes pasar por alto:** siempre debes pedir consentimiento explícito antes de grabar e informar claramente para qué fines se utilizará la grabación.
+
+**Fase 2: Transcripción**
+
+La fase de transcripción convierte ese audio en texto trabajable. Aquí usas **Gemini 2.5 Pro**, subes el archivo de audio o vídeo directamente en ai.google.dev y le pides que transcriba. El proceso es rápido y produce transcripciones precisas. La ventaja particular de Gemini en esta fase es su capacidad extraordinaria para **manejar reuniones multiidioma**. Si tu reunión mezcla catalán y castellano, o inglés y español, Gemini transcribe todo al idioma principal que tú especifiques. 
+
+Una reunión donde la mitad de la conversación sucede en catalán y la otra mitad en castellano puede transcribirse completamente en castellano, produciendo un documento coherente en un solo idioma sin perder información. Todo el proceso de transcripción está explicado paso a paso en la guía de la Sesión 1, así que puedes consultarla cuando necesites recordar los detalles técnicos.
+
+**Fase 3: Generación del acta**
+
+La fase de generación del acta es donde **Claude Sonnet 4.5** demuestra su valor específico. Claude es particularmente bueno analizando documentos largos y extrayendo lo importante de conversaciones extensas. Tomas la transcripción completa, usas el prompt específico para generar actas que está en la guía del curso, y Claude:
+
+- Identifica las **decisiones clave** entre toda la conversación
+- Extrae los **action items** con responsables específicos asignados
+- Detecta **fechas límite** mencionadas durante la reunión
+- Señala **puntos importantes que quedaron sin resolver** y necesitan retomarse
+
+Convierte páginas y páginas de conversación transcrita en un documento estructurado que captura exactamente lo que importa para la ejecución posterior.
+
+**Fase 4: Revisión**
+
+La fase final de revisión es donde añades el **toque humano imprescindible**. La IA hace el ochenta o noventa por ciento del trabajo pesado, pero necesitas verificar que no falta información importante, corregir errores o malinterpretaciones que puedan haber ocurrido, añadir contexto adicional que la IA no captó desde fuera de la reunión, y borrar información irrelevante que no necesita estar en el acta formal. Esta revisión final es rápida precisamente porque la estructura ya está creada y la mayor parte del contenido ya está capturado correctamente.
+
+### El resultado
+
+El resultado de este workflow completo es **actas que realmente funcionan como herramientas de ejecución**. Documentos que puedes enviar al equipo sabiendo que cada persona verá claramente qué se decidió en la reunión, qué tiene que hacer específicamente cada uno, y para cuándo debe completarse cada tarea. Creas un **histórico consultable** de todas tus reuniones importantes, algo que probablemente no hacías antes porque el esfuerzo manual lo hacía completamente impracticable. Minimizas drásticamente la ambigüedad y el "yo creía que lo hacía otro" porque las responsabilidades quedan asignadas explícitamente en un documento que todos pueden consultar cuando necesiten verificar quién hace qué.`
   },
   {
     id: "implementar",
-    title: "PASO A PASO JUNTOS",
-    content: `[Contenido del Bloque 3 - El Co-Creador por completar]`
+    title: "PASO A PASO JUNTOS: TU PRIMERA ACTA CON IA",
+    content: `Vamos a generar juntos tu primera acta estructurada usando este workflow completo. No vamos a cubrir la grabación ni la transcripción en detalle ahora porque esos procesos ya los conoces de la Sesión 1 del curso. Vamos directamente a la fase que convierte una transcripción en un acta profesional, que es donde ocurre la **transformación verdaderamente valiosa** de conversación en documento estructurado.
+
+### Paso 1: Descarga la transcripción de práctica
+
+Empezamos con el primer paso: descarga la transcripción de práctica que se proporciona en los recursos. Ve al documento de recursos del Bloque 3 y descarga el archivo de texto con la transcripción simulada de una reunión. Este archivo contiene una **conversación real típica**, con sus divagaciones naturales, sus puntos principales mezclados con comentarios secundarios, exactamente como ocurre en reuniones reales del mundo profesional. Es el material perfecto para ver cómo Claude extrae lo verdaderamente importante del ruido conversacional que siempre acompaña a las reuniones.
+
+### Paso 2: Preparar Claude con el prompt específico
+
+El segundo paso es preparar Claude con el prompt específico de generación de actas. Abre **Claude Sonnet 4.5** en un chat completamente nuevo. Ve a la guía del Bloque 3 y copia el **prompt de generación de actas** que aparece allí. Este prompt está diseñado específicamente para extraer decisiones, action items, responsables y plazos de transcripciones de reuniones. 
+
+Pégalo en Claude, luego adjunta el archivo de texto de la transcripción que descargaste. Si prefieres, puedes copiar y pegar directamente el contenido de la transcripción en lugar de adjuntar el archivo como documento separado, ambos métodos funcionan perfectamente y Claude procesará la información igual de bien.
+
+**Un detalle de productividad importante** que te ahorrará mucho tiempo a largo plazo: guarda este prompt en tu gestor de snippets. **Paste** si usas Mac o **Pasteit** si usas Windows. Vas a usar este prompt cada vez que generes actas de tus reuniones, así que tenerlo disponible con un simple atajo de teclado en lugar de tener que buscarlo cada vez te ahorrará tiempo constantemente. Es una de esas pequeñas optimizaciones que se multiplican cuando las usas repetidamente.
+
+Una vez que hayas pegado el prompt y adjuntado la transcripción, presiona Enter y deja que Claude procese toda la información. Claude analizará la conversación completa y generará el acta estructurada en aproximadamente **treinta a sesenta segundos**, dependiendo de la longitud de la transcripción.
+
+### Paso 3: Revisar el documento generado
+
+El tercer paso es revisar cuidadosamente el documento generado para entender qué información ha capturado y cómo la ha estructurado. Examina el acta que Claude ha creado. Fíjate en cómo ha identificado a los **participantes de la reunión** aunque no estuvieran listados explícitamente al inicio de la conversación. Observa cómo ha organizado los temas discutidos en **secciones coherentes y lógicas**, extrayendo las decisiones tomadas de entre toda la conversación y presentándolas de forma clara y accionable. 
+
+Revisa especialmente los **action items**, que son el corazón de cualquier acta efectiva: cada uno debe tener un responsable específico asignado y, cuando se mencionó durante la reunión, una fecha límite clara para su cumplimiento.
+
+Presta atención también a si Claude identificó correctamente los **puntos que quedaron sin resolver** durante la reunión. Estas son cuestiones importantes que se discutieron pero donde no se llegó a una decisión final, y es crítico que queden registradas explícitamente para retomarlas en futuras reuniones en lugar de que se pierdan en el olvido.
+
+Esta revisión no es solo para verificar que Claude hizo bien su trabajo de extracción y estructuración, es también para que veas exactamente qué tipo de formato y estructura produce el sistema. Con el tiempo y la práctica aprenderás a revisar rápidamente estos documentos generados, sabiendo exactamente qué elementos buscar y qué aspectos verificar antes de enviar el acta final al equipo.
+
+### Paso 4: Adaptar y archivar
+
+El cuarto paso final es adaptar y archivar el documento según tus necesidades específicas. Lee el acta completa de principio a fin para verificar que no falta información importante que recuerdes de la reunión. Corrige cualquier error o malinterpretación que pueda haber ocurrido durante el procesamiento automático. Añade contexto adicional que consideres relevante y que la IA no pudo captar porque no estaba explícito en la conversación grabada. Borra información que resulte irrelevante o demasiado detallada para el propósito del acta. Este **toque final humano** es lo que convierte un buen documento automatizado en un acta excelente que realmente sirve como herramienta de trabajo para el equipo.
+
+---
+
+Has desbloqueado algo fundamental para tu productividad profesional: la capacidad de **convertir conversaciones en documentos estructurados que garantizan ejecución efectiva**. Ya no pierdes decisiones importantes en el éter del olvido colectivo, ya no dependes de la memoria imperfecta e inconsistente de los participantes, ya no gastas horas preciosas documentando manualmente cada reunión importante. Tienes un sistema que funciona de forma consistente, que es rápido y eficiente, y que produce actas profesionales cada vez que lo necesitas.
+
+Este workflow de **El Secretario** se integra perfectamente con los otros dos pilares que has aprendido. **El Especialista** te ayuda a crear prompts optimizados para diferentes tipos específicos de reuniones según tu contexto profesional particular, y **El Autodidacta** te permite profundizar en técnicas avanzadas de documentación y análisis cuando necesites capacidades adicionales más allá del flujo básico. Los tres pilares trabajan juntos de forma sinérgica para transformar completamente cómo usas IA en tu trabajo profesional diario, convirtiéndola de una herramienta genérica en un colaborador especializado que conoce tu forma de trabajar.`
   }
 ];
 
@@ -1155,7 +1242,7 @@ export const sessions: Session[] = [
       },
       {
         id: "block-3",
-        title: "El Co-Creador",
+        title: "El Secretario",
         sections: session2Block3Sections
       }
     ]
