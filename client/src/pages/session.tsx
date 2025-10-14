@@ -107,7 +107,11 @@ export default function SessionPage() {
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-2 sm:mb-3 text-foreground" data-testid="text-session-title">{session.title}</h2>
           <p className="text-base sm:text-lg text-muted-foreground">
             {session.status === "active" 
-              ? "Aprende a dominar las herramientas esenciales de IA"
+              ? sessionId === "session-1" 
+                ? "Domina las herramientas esenciales de IA para potenciar tu trabajo diario"
+                : sessionId === "session-2"
+                ? "De herramienta a colega experto: crea colaboradores IA especializados en tu forma de trabajar"
+                : "Aprende a dominar las herramientas esenciales de IA"
               : "Este programa estará disponible próximamente"}
           </p>
         </div>
