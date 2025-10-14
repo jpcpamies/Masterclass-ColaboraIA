@@ -155,7 +155,10 @@ export default function SessionPage() {
                             </div>
                           </div>
                           <h5 className="font-semibold text-sm mb-1 text-foreground line-clamp-2 max-w-[170px]">{video.title}</h5>
-                          <p className="text-xs text-muted-foreground">{video.duration}</p>
+                          <p className="text-xs text-muted-foreground flex items-center gap-1">
+                            <Clock className="w-3 h-3" />
+                            {video.duration} min
+                          </p>
                         </button>
                       ))}
                     </div>
