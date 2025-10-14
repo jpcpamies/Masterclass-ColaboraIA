@@ -5,10 +5,46 @@ import { Button } from "@/components/ui/button";
 import ThemeToggle from "@/components/ThemeToggle";
 import { GraduationCap, ArrowLeft, Play, Clock } from "lucide-react";
 import YouTubeEmbed from "@/components/YouTubeEmbed";
+import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
+import { useState } from "react";
+
+const tutorialVideos = [
+  {
+    block: "Bloque 1: El Escriba",
+    videos: [
+      { title: "Desbloquear el Escriba Windows", duration: "1:15", videoId: "Fmofg-akMYQ" },
+      { title: "Desbloquear el Escriba Mac", duration: "1:09", videoId: "Fmofg-akMYQ" }
+    ]
+  },
+  {
+    block: "Bloque 2: El Observador",
+    videos: [
+      { title: "Desbloquear el Observador Mac", duration: "1:43", videoId: "5We-SuNGhrQ" },
+      { title: "Desbloquear el Observador Windows", duration: "2:04", videoId: "g7-QMcjz8Hw" },
+      { title: "Capturas de página completa Mac", duration: "2:50", videoId: "b2rSBDu3aaI" },
+      { title: "Capturas de página completa Windows", duration: "2:37", videoId: "nS56z0_PpMc" }
+    ]
+  },
+  {
+    block: "Bloque 3: La Memoria Extendida",
+    videos: [
+      { title: "Desbloquear Memoria Extendida Mac", duration: "3:20", videoId: "ajusSknMfbE" },
+      { title: "Desbloquear Memoria Extendida Windows", duration: "3:15", videoId: "7uSQSr5_hpA" }
+    ]
+  },
+  {
+    block: "Bloque 4: El Intérprete",
+    videos: [
+      { title: "Whisper desde la Web", duration: "3:23", videoId: "Oxs_ZX6SRsY" },
+      { title: "Transcripción con Gemini 2.5 Pro", duration: "6:11", videoId: "arx2mJCEiS8" }
+    ]
+  }
+];
 
 export default function SessionPage() {
   const params = useParams();
   const sessionId = params.id;
+  const [selectedVideo, setSelectedVideo] = useState<{ title: string; videoId: string } | null>(null);
   
   const session = sessions.find((s) => s.id === sessionId);
 
@@ -99,6 +135,31 @@ export default function SessionPage() {
               </div>
             </div>
 
+            <div className="mb-10 sm:mb-12 lg:mb-16">
+              <h3 className="text-xl sm:text-2xl font-semibold mb-6 sm:mb-8">Tutoriales rápidos</h3>
+              <div className="space-y-8">
+                {tutorialVideos.map((blockGroup, idx) => (
+                  <div key={idx}>
+                    <h4 className="text-base sm:text-lg font-semibold mb-4 text-foreground">{blockGroup.block}</h4>
+                    <div className="flex flex-wrap gap-3">
+                      {blockGroup.videos.map((video, videoIdx) => (
+                        <Button
+                          key={videoIdx}
+                          variant="default"
+                          className="gap-2 min-h-11"
+                          onClick={() => setSelectedVideo({ title: video.title, videoId: video.videoId })}
+                          data-testid={`button-tutorial-${idx}-${videoIdx}`}
+                        >
+                          <Play className="w-4 h-4" />
+                          {video.title} - {video.duration}
+                        </Button>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
             <h3 className="text-xl sm:text-2xl font-semibold mb-4 sm:mb-6">Contenido del Programa</h3>
             <div className="space-y-3 sm:space-y-4">
               {session.blocks.map((block, index) => (
@@ -131,6 +192,19 @@ export default function SessionPage() {
           </div>
         )}
       </main>
+
+      <Dialog open={!!selectedVideo} onOpenChange={() => setSelectedVideo(null)}>
+        <DialogContent className="max-w-4xl">
+          <DialogHeader>
+            <DialogTitle>{selectedVideo?.title}</DialogTitle>
+          </DialogHeader>
+          {selectedVideo && (
+            <div className="mt-4">
+              <YouTubeEmbed videoId={selectedVideo.videoId} title={selectedVideo.title} />
+            </div>
+          )}
+        </DialogContent>
+      </Dialog>
     </div>
   );
 }
