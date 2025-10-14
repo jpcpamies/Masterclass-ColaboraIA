@@ -4,6 +4,7 @@ import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/ca
 import { Button } from "@/components/ui/button";
 import ThemeToggle from "@/components/ThemeToggle";
 import { GraduationCap, ArrowLeft, Play, Clock } from "lucide-react";
+import YouTubeEmbed from "@/components/YouTubeEmbed";
 
 export default function SessionPage() {
   const params = useParams();
@@ -68,6 +69,36 @@ export default function SessionPage() {
           </div>
         ) : (
           <div>
+            <div className="mb-10 sm:mb-12 lg:mb-16">
+              <h3 className="text-xl sm:text-2xl font-semibold mb-6 sm:mb-8">Grabación completa de la sesión</h3>
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8">
+                <div>
+                  <h4 className="text-base sm:text-lg font-semibold mb-3 text-foreground">Parte 1</h4>
+                  <YouTubeEmbed videoId="sZvjBFbsQa8" title="Grabación completa - Parte 1" />
+                  <p className="text-sm text-muted-foreground mt-2 flex items-center gap-1">
+                    <Clock className="w-4 h-4" />
+                    30 min
+                  </p>
+                </div>
+                <div>
+                  <h4 className="text-base sm:text-lg font-semibold mb-3 text-foreground">Parte 2</h4>
+                  <YouTubeEmbed videoId="xG2WcqM0z04" title="Grabación completa - Parte 2" />
+                  <p className="text-sm text-muted-foreground mt-2 flex items-center gap-1">
+                    <Clock className="w-4 h-4" />
+                    30 min
+                  </p>
+                </div>
+                <div>
+                  <h4 className="text-base sm:text-lg font-semibold mb-3 text-foreground">Parte 3</h4>
+                  <YouTubeEmbed videoId="xIaRbCWwvaQ" title="Grabación completa - Parte 3" />
+                  <p className="text-sm text-muted-foreground mt-2 flex items-center gap-1">
+                    <Clock className="w-4 h-4" />
+                    30 min
+                  </p>
+                </div>
+              </div>
+            </div>
+
             <h3 className="text-xl sm:text-2xl font-semibold mb-4 sm:mb-6">Contenido del Programa</h3>
             <div className="space-y-3 sm:space-y-4">
               {session.blocks.map((block, index) => (
