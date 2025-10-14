@@ -1,0 +1,96 @@
+TASK: Integrate formatted content from PDFs into remaining blocks of Session 1 and all blocks of Session 2
+
+CONTEXT:
+You've successfully integrated Block 1 of Session 1 ("El Escriba Personal") with proper Markdown formatting and visual hierarchy. Now we need to apply the same formatting standards to:
+- Session 1: Blocks 2, 3, and 4 (remaining blocks)
+- Session 2: All 3 blocks (complete session)
+
+CRITICAL DIFFERENCES:
+- Session 1 blocks use 4 sections: EL PROBLEMA, LA SOLUCIÓN, CÓMO IMPLEMENTARLO, AHORA TÚ
+- Session 2 blocks use 3 sections: EL PROBLEMA, LA SOLUCIÓN, PASO A PASO JUNTOS
+
+ATTACHED PDFs:
+I'm providing 7 PDF files total:
+- Session 1: Bloque 2, 3, 4 (3 PDFs)
+- Session 2: Bloque 1, 2, 3 (3 PDFs)
+- Session 2: Additional setup/intro PDF (1 PDF)
+
+YOUR TASK:
+1. Extract content from each PDF following the same formatting standards you used for Session 1 Block 1
+2. Apply proper Markdown formatting:
+   - Use ### for subsection headings
+   - Use **bold** for key concepts and emphasis
+   - Add double line breaks (\n\n) between paragraphs
+   - Structure content with clear visual hierarchy
+3. Handle video markers [VÍDEO: ...] by replacing with the syntax: [VIDEO:youtube_id:Video Title]
+4. IGNORE completely any "Plan B" sections (Session 1 only)
+5. Update client/src/data/content.ts with formatted content for all blocks
+
+SESSION 1 STRUCTURE (4 sections per block):
+Block 2: "El Cazador de Pantallas" (El Observador)
+- EL PROBLEMA
+- LA SOLUCIÓN
+- CÓMO IMPLEMENTARLO
+- AHORA TÚ
+
+Block 3: "La Biblioteca de Comandos" (La Memoria Extendida)
+- EL PROBLEMA
+- LA SOLUCIÓN
+- CÓMO IMPLEMENTARLO
+- AHORA TÚ
+
+Block 4: "El Transcriptor Multicanal" (El Intérprete)
+- EL PROBLEMA
+- LA SOLUCIÓN
+- CÓMO IMPLEMENTARLO
+- AHORA TÚ
+
+SESSION 2 STRUCTURE (3 sections per block):
+Block 1: "El Especialista"
+- EL PROBLEMA
+- LA SOLUCIÓN
+- PASO A PASO JUNTOS
+
+Block 2: "El Autodidacta"
+- EL PROBLEMA
+- LA SOLUCIÓN
+- PASO A PASO JUNTOS
+
+Block 3: "El Secretario"
+- EL PROBLEMA
+- LA SOLUCIÓN
+- PASO A PASO JUNTOS
+
+FORMATTING REQUIREMENTS (same as Block 1):
+✅ Key concepts in **bold**
+✅ Subsections with ### headings
+✅ Double line breaks between paragraphs
+✅ Lists where appropriate
+✅ Proper spacing throughout
+✅ Replace [VÍDEO: ...] markers with [VIDEO:youtube_id:title] syntax
+✅ NO "Plan B" sections in any block
+
+VIDEO PLACEHOLDERS:
+For Session 1 blocks, use placeholder video IDs like "VIDEO_ID_BLOCK2_MAC", "VIDEO_ID_BLOCK2_WIN", etc.
+For Session 2 blocks, use placeholder video IDs like "VIDEO_ID_SESSION2_BLOCK1", etc.
+(Real video IDs will be added later)
+
+QUALITY STANDARDS:
+- Content must be highly readable with clear visual hierarchy
+- Maintain Spanish language throughout
+- Preserve all original meaning and information
+- Apply consistent formatting across all blocks
+- Test that rendered content displays properly with current styling
+
+DATA STRUCTURE:
+Update the sessions array in client/src/data/content.ts:
+- session-1 already has block-1 complete, update blocks 2, 3, 4
+- session-2 needs all blocks (1, 2, 3) populated with formatted content
+
+DELIVERABLES:
+- All 7 blocks populated with properly formatted content
+- Consistent Markdown structure across all blocks
+- Video markers converted to standard syntax
+- Content tested and rendering correctly
+
+Please process all PDFs and update the content.ts file with the formatted content for all remaining blocks.

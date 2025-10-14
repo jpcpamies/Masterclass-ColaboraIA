@@ -211,6 +211,228 @@ Ahora multiplica esto por todas las ocasiones en tu semana laboral donde necesit
   }
 ];
 
+// Block 2 content from PDF
+const block2Sections: Section[] = [
+  {
+    id: "problema",
+    title: "EL PROBLEMA",
+    content: `Déjame preguntarte algo: ¿cuántas veces esta semana has intentado explicarle algo a alguien, ya sea a un colega, a un cliente, o incluso a una herramienta de inteligencia artificial, y te has dado cuenta de que describir con palabras lo que estás viendo en tu pantalla es prácticamente imposible?
+
+Piensa en la última vez que te encontraste con un error técnico en una aplicación. Seguramente viste un mensaje de error, quizás con quince líneas de código, varios números, referencias a archivos, todo mezclado en un formato específico. Ahora imagina que tienes que explicarle ese error a alguien por teléfono o por email. ¿Por dónde empiezas? ¿Describes el color del texto? ¿Intentas copiar línea por línea todo lo que ves? ¿Explicas la estructura visual del mensaje?
+
+Lo mismo pasa cuando estás analizando el diseño de una página web. Ves colores específicos, una disposición de elementos, espacios entre secciones, jerarquías visuales, tipografías. Intentar describir todo eso con palabras es como intentar explicar una sinfonía usando solo gestos. Puedes dar una idea general, pero pierdes completamente los matices, los detalles que realmente importan.
+
+O quizás necesitas analizar una tabla de datos compleja que encontraste en un informe. La tabla tiene columnas, filas, códigos de color, fórmulas, relaciones entre datos. Escribir una descripción textual de esa tabla te llevaría diez minutos y, aun así, quien la lea no va a captar la estructura completa. Vas a perder información crítica en la traducción.
+
+Aquí está el problema real: vivimos en un mundo visual, trabajamos con interfaces visuales, consumimos información visual, pero cuando necesitamos comunicar lo que vemos, especialmente a herramientas de inteligencia artificial, nos vemos obligados a convertir todo en texto. Y en esa conversión, **perdemos contexto, perdemos precisión, perdemos tiempo**.
+
+Esta brecha entre lo visual y lo textual no es solo una incomodidad, es una **barrera real** que te hace menos eficiente. Cada vez que tienes que describir algo que estás viendo, estás añadiendo fricción a tu flujo de trabajo. Estás gastando energía mental en traducir imágenes a palabras, cuando podrías estar usando esa energía en resolver el problema real.
+
+Además, hay algo más frustrante. Cuando finalmente logras describir lo que ves con palabras, la persona o la inteligencia artificial que recibe tu descripción tiene que hacer el proceso inverso: convertir tus palabras en una imagen mental. Y en ese proceso de ida y vuelta, **casi siempre se pierde información crítica**. Lo que tú viste no es exactamente lo que la otra persona imagina.
+
+Entonces, ¿qué pasaría si pudieras simplemente **mostrar lo que ves**? ¿Qué pasaría si pudieras capturar exactamente lo que hay en tu pantalla, con todos los detalles visuales intactos, y compartirlo instantáneamente con quien necesite verlo, incluyendo tu herramienta de inteligencia artificial favorita?
+
+**Esto es exactamente lo que vas a desbloquear ahora: la capacidad de convertir cualquier cosa visual en información que puedes comunicar sin pérdida de contexto.**`
+  },
+  {
+    id: "solucion",
+    title: "LA SOLUCIÓN",
+    content: `**El Observador** es tu capacidad de capturar cualquier cosa que veas en tu pantalla y convertirla en una imagen que puedes compartir, analizar o procesar con inteligencia artificial. No estamos hablando de hacer capturas de pantalla de vez en cuando para guardarlas en una carpeta, estamos hablando de **integrar la captura visual como parte fundamental de tu flujo de trabajo diario**.
+
+La clave aquí no es solo capturar, sino capturar exactamente lo que necesitas, de la forma más eficiente posible, y luego usar esa captura de forma productiva. Déjame mostrarte **tres casos de uso concretos** donde El Observador va a transformar tu forma de trabajar con información visual.
+
+### Caso 1: Capturas selectivas para análisis técnico instantáneo
+
+Imagina que estás trabajando en un proyecto y te encuentras con un mensaje de error en tu código. El error aparece en la consola de desarrollo con múltiples líneas de información: el tipo de error, la línea específica donde ocurrió, el stack trace completo, quizás algunos valores de variables. Todo eso está ahí en tu pantalla, perfectamente estructurado visualmente.
+
+Antes de conocer El Observador, probablemente intentarías copiar el texto del error, pegarlo en ChatGPT o Claude, y esperar que la inteligencia artificial pudiera entenderlo sin ver el contexto visual completo. A veces funciona, pero muchas veces **pierdes información importante**: el color que indica el tipo de error, la jerarquía visual de la información, detalles secundarios que no copiaste porque parecían irrelevantes.
+
+Con El Observador, activas la captura selectiva, seleccionas exactamente la región de la pantalla donde está el error completo, y en **dos segundos** tienes una imagen perfecta. Abres tu herramienta de inteligencia artificial, pegas la imagen, y escribes o dictas: **"¿Qué significa este error y cómo lo soluciono?"**. La IA ve exactamente lo mismo que tú estás viendo, con todos los detalles visuales intactos, y puede darte una respuesta mucho más precisa y útil.
+
+Este mismo proceso funciona para analizar diseños de interfaces, revisar informes con gráficos complejos, examinar configuraciones de software, o cualquier situación donde la información visual sea más rica que su descripción textual. **Eliminas completamente la necesidad de traducir visual a textual** y luego de vuelta a visual. Vas directo al punto.
+
+### Caso 2: Páginas web completas para análisis de estructura y contenido
+
+Ahora imagina que estás investigando cómo estructuran el contenido los líderes de tu sector. Encuentras una landing page brillante, una página de producto excepcionalmente bien diseñada, o un artículo extenso con una jerarquía visual perfecta. Quieres analizar esa página completa: no solo la primera sección visible, sino **todo el contenido desde arriba hasta abajo**, incluyendo cómo fluye la información, cómo se usan los espacios, qué llamadas a la acción aparecen y dónde.
+
+Si intentas hacer capturas normales con el método tradicional, te encontrarás con un problema: solo capturas lo que cabe en tu pantalla visible. Tendrías que hacer cinco, diez, quince capturas individuales mientras haces scroll, luego intentar explicar cómo se relacionan entre sí, o peor aún, intentar describirle a la IA la estructura completa con palabras.
+
+Con El Observador y su capacidad de **captura de páginas completas**, haces un clic, esperas unos segundos mientras la herramienta hace scroll automático capturando todo, y obtienes **una imagen única que contiene la página entera**. Todo el contenido, toda la estructura, todos los detalles visuales, en un solo archivo.
+
+Luego llevas esa captura a tu inteligencia artificial y le preguntas: **"Analiza la estructura de esta página, ¿cómo organiza la información? ¿Qué elementos usa para guiar la atención del usuario?"**. O le pides: **"Compara esta página con nuestra landing actual, ¿qué estamos haciendo diferente?"**. La IA puede ver la página exactamente como la verías tú, solo que con la ventaja de poder procesar toda esa información visual en segundos y darte un análisis estructurado.
+
+Este método es especialmente poderoso cuando estás haciendo **investigación de mercado, análisis competitivo**, o cuando necesitas extraer información de artículos largos que combinan texto con elementos visuales complejos. En lugar de copiar texto, perder el formato, o intentar describir gráficos y esquemas, **capturas todo de una vez** y trabajas con la imagen completa.
+
+### Caso 3: Comunicación visual en equipos y con clientes
+
+Aquí hay un caso que probablemente te suena familiar. Estás en una videollamada con tu equipo o con un cliente, están revisando un documento compartido o una presentación, y alguien hace un comentario sobre un elemento específico de la pantalla. Dices "este botón de aquí", o "esta sección de la propuesta", y la otra persona no está segura de a qué te refieres exactamente.
+
+Lo que haces normalmente es intentar describir con más detalle: "el botón azul de la esquina superior derecha, no ese, el otro, el que dice 'Siguiente'". **Pierdes treinta segundos en esa danza de referencias vagas**. Si la reunión es por email en lugar de videollamada, esa danza se multiplica por diez.
+
+Con El Observador, haces una captura selectiva del elemento exacto al que te refieres, la compartes en el chat de la reunión o la adjuntas al email, y añades tu comentario: **"Este botón debería cambiar de color cuando el usuario pasa el cursor"**. Todo el mundo ve exactamente lo que tú ves, no hay ambigüedad, no hay pérdida de tiempo en aclaraciones. La comunicación se vuelve instantáneamente más precisa y más rápida.
+
+Este mismo principio se aplica cuando estás dando feedback sobre diseños, cuando necesitas reportar bugs a tu equipo técnico, cuando estás documentando procesos, o cuando simplemente necesitas mostrarle algo específico a alguien sin tener que explicarlo con palabras.
+
+### El denominador común
+
+Lo que tienen en común estos tres casos es esto: **eliminas la fricción entre lo que ves y lo que comunicas**. No hay traducción de visual a textual, no hay pérdida de contexto, no hay ambigüedad. Ves, capturas, compartes, resuelves. Es así de directo.`
+  },
+  {
+    id: "implementar",
+    title: "CÓMO IMPLEMENTARLO",
+    content: `Ahora vamos a activar El Observador en tu sistema. Dependiendo de si usas **Mac o Windows**, los métodos nativos son diferentes, pero ambos son igual de potentes una vez que sabes cómo usarlos. Además, vas a aprender a usar una extensión específica para capturar páginas web completas, algo que ningún sistema operativo hace de forma nativa pero que es extraordinariamente útil.
+
+### Capturas selectivas en Mac
+
+Si trabajas con Mac, tienes la suerte de tener un **sistema de capturas de pantalla muy robusto** integrado directamente en el sistema operativo. No necesitas instalar nada adicional, solo necesitas conocer los atajos de teclado correctos y entender qué hace cada uno.
+
+El sistema de Mac te ofrece **tres tipos principales de captura**, cada uno con su atajo específico. Vamos a verlos uno por uno para que entiendas cuándo usar cada método.
+
+**Captura de pantalla completa**: Presiona **Command + Shift + 3**. Esto captura absolutamente todo lo que hay visible en tu pantalla en ese momento. Todas las ventanas, la barra de menú superior, el dock si está visible, todo. Es el método más rápido cuando necesitas documentar el estado completo de tu escritorio.
+
+**Captura de selección libre**: Presiona **Command + Shift + 4**. Tu cursor se convierte en una cruz con coordenadas, y puedes arrastrar para seleccionar exactamente el área rectangular que quieres capturar. Este es el método que vas a usar el **noventa por ciento del tiempo**, porque te da control total sobre qué capturas. Puedes seleccionar un párrafo específico, un cuadro de error, una sección de una tabla, lo que necesites.
+
+**Captura de ventana específica**: Presiona **Command + Shift + 4**, y luego, sin hacer clic, presiona la **barra espaciadora**. Tu cursor cambia de la cruz a un icono de cámara. Ahora, cuando mueves el cursor sobre diferentes ventanas abiertas, esas ventanas se iluminan en azul. Haz clic sobre la ventana que quieres capturar, y Mac captura esa ventana completa con un detalle adicional muy elegante: **añade la sombra característica de las ventanas de Mac** alrededor de la captura. Esto hace que las capturas se vean profesionales y claras, especialmente cuando las compartes en presentaciones o documentación.
+
+Todas estas capturas se guardan automáticamente en tu **escritorio** con un nombre que incluye la fecha y hora exactas. Si prefieres que se guarden en otra ubicación, puedes cambiar esto abriendo la aplicación de Captura de Pantalla (búscala con Spotlight), yendo a las opciones, y seleccionando una carpeta diferente.
+
+Hay un detalle adicional útil en Mac: cuando haces una captura, aparece una **miniatura flotante en la esquina inferior derecha** de tu pantalla durante unos segundos. Si haces clic en esa miniatura inmediatamente, se abre un **editor rápido** donde puedes añadir anotaciones, recortar la imagen, o compartirla directamente sin tener que buscar el archivo en el escritorio. Es un atajo muy conveniente cuando necesitas editar algo rápido antes de compartir.
+
+[VIDEO:PLACEHOLDER_ID:Tutorial de configuración del Observador en Mac]
+
+### Capturas selectivas en Windows
+
+Si trabajas con Windows 11, el sistema operativo ha mejorado mucho en este aspecto en los últimos años. Tienes una herramienta llamada **Recorte** (o Snipping Tool en inglés) que es muy potente y fácil de usar.
+
+Para activar el Recorte, presiona **Windows + Shift + S**. La pantalla se oscurece ligeramente y aparece una pequeña barra de herramientas en la parte superior central. Esta barra te ofrece cuatro tipos de captura:
+
+**Recorte rectangular**: Es el primero de los iconos en la barra. Te permite arrastrar para seleccionar un área rectangular, exactamente como funciona Command + Shift + 4 en Mac. Es el método que usarás más frecuentemente.
+
+**Recorte de forma libre**: El segundo icono. Te permite dibujar una forma irregular con el cursor. Útil cuando necesitas capturar algo que no encaja en un rectángulo perfecto, aunque en la práctica se usa menos.
+
+**Recorte de ventana**: El tercer icono. Similar a la función de Mac con barra espaciadora. Mueves el cursor sobre una ventana abierta, esta se resalta, y haces clic para capturarla completa.
+
+**Recorte de pantalla completa**: El cuarto icono. Captura toda la pantalla visible instantáneamente.
+
+Una vez que haces la captura con cualquiera de estos métodos, la imagen **se copia al portapapeles automáticamente** y también aparece una **notificación en la esquina inferior derecha**. Si haces clic en esa notificación, se abre la aplicación de Recorte con tu captura, donde puedes añadir anotaciones, dibujar, resaltar texto, o guardar la imagen en una ubicación específica.
+
+Si no haces clic en la notificación y simplemente pegas (Ctrl + V) en cualquier aplicación, como un chat, un email, o tu herramienta de IA, la captura se pega directamente. **No necesitas guardarla como archivo** si solo la vas a usar una vez para compartirla.
+
+[VIDEO:PLACEHOLDER_ID:Tutorial de configuración del Observador en Windows]
+
+### Capturar páginas web completas
+
+Ahora viene la parte más potente de El Observador: la capacidad de capturar **páginas web completas**, desde arriba hasta abajo, en una sola imagen. Esto no lo hace ningún sistema operativo de forma nativa, así que necesitamos usar una extensión específica.
+
+La extensión que recomiendo se llama **GoFullPage** y está disponible tanto para **Google Chrome** como para **Microsoft Edge**. Es gratuita, funciona de forma extremadamente confiable, y es muy sencilla de usar.
+
+**Instalación en Chrome**:
+
+Ve a la Chrome Web Store (puedes buscar "Chrome Web Store" en Google o escribir chrome.google.com/webstore en tu navegador). Una vez ahí, busca **"GoFullPage"**. Verás la extensión oficial, que tiene un icono de cámara con una flecha hacia abajo. Haz clic en **"Añadir a Chrome"** y luego confirma haciendo clic en **"Añadir extensión"**.
+
+Aparecerá un icono de la extensión en la barra de herramientas de Chrome, arriba a la derecha, junto a otros iconos de extensiones. Si no lo ves, haz clic en el icono de **puzzle** (Extensiones) y ahí encontrarás GoFullPage. Puedes hacer clic en el icono de chincheta para fijarlo a la barra de herramientas y tenerlo siempre visible.
+
+**Instalación en Edge**:
+
+El proceso es prácticamente idéntico. Ve a la tienda de complementos de Edge (edge.microsoft.com/addons), busca **"GoFullPage"**, y haz clic en **"Obtener"**. La extensión se instalará y aparecerá en la barra de herramientas superior.
+
+**Cómo usarla**:
+
+Una vez instalada, el uso es extremadamente simple. Cuando estés en una página web que quieras capturar completa, haz clic en el **icono de GoFullPage** en la barra de herramientas. La extensión comenzará automáticamente a hacer scroll por toda la página, capturando cada sección. Verás un indicador visual de progreso mientras trabaja.
+
+Cuando termina, se abre automáticamente una nueva pestaña mostrándote la **captura completa** de la página. Desde ahí puedes descargar la imagen en formato PNG o PDF, o puedes copiarla directamente al portapapeles para pegarla donde necesites.
+
+Este proceso normalmente toma entre **cinco y quince segundos** dependiendo de lo larga que sea la página. Es completamente automático, no tienes que hacer nada más que esperar.
+
+**Caso de uso práctico**: Imagina que encuentras un artículo brillante sobre tu sector, o una landing page perfectamente diseñada que quieres analizar. En lugar de hacer diez capturas de pantalla individuales y luego intentar explicarle a la IA cómo se relacionan, haces **un clic**, esperas unos segundos, y tienes la página completa en una imagen. La llevas a ChatGPT, Claude, o tu IA favorita, y le dices: **"Analiza esta página, identifica las mejores prácticas de diseño y redacción que usa"**. La IA ve la página exactamente como tú la ves, completa, y puede darte un análisis mucho más profundo y útil.
+
+[VIDEO:PLACEHOLDER_ID:Tutorial de capturas de página completa en Mac]
+
+[VIDEO:PLACEHOLDER_ID:Tutorial de capturas de página completa en Windows]`
+  },
+  {
+    id: "ahora-tu",
+    title: "AHORA TÚ",
+    content: `La teoría está clara, pero **nada de esto tiene valor real hasta que lo pruebas tú mismo**. Así que vamos a hacer un ejercicio práctico ahora mismo, uno que te va a mostrar inmediatamente el poder de El Observador y te va a dejar ese momento de revelación en el que piensas: **"Ah, ahora entiendo por qué esto cambia todo"**.
+
+### Captura tu primera página completa y analízala
+
+Vamos a hacer algo muy concreto que combina todo lo que acabas de aprender: capturar una página web completa y pedirle a la inteligencia artificial que la analice para extraer insights útiles.
+
+### Paso 1: Encuentra una página para analizar
+
+Ve a Google y busca algo relacionado con tu profesión o sector. Puede ser un término técnico, una tendencia de tu industria, o una pregunta específica que tengas. Por ejemplo, si trabajas en marketing digital, podrías buscar **"mejores prácticas de landing pages 2024"**. Si trabajas en gestión de proyectos, podrías buscar **"metodologías ágiles explicadas"**.
+
+Haz clic en uno de los primeros resultados que parezca un **artículo extenso y bien estructurado**. Queremos algo que tenga múltiples secciones, imágenes, gráficos, listas, subtítulos. Cuanto más compleja sea la página visualmente, mejor para este ejercicio.
+
+### Paso 2: Captura la página completa con GoFullPage
+
+Ahora que estás en esa página, **haz clic en el icono de GoFullPage** en la barra de herramientas de tu navegador. Observa cómo la extensión empieza a hacer scroll automáticamente, capturando cada sección de la página desde arriba hasta abajo.
+
+Espera a que termine. Cuando lo haga, se abrirá una nueva pestaña con la **captura completa** de la página. Vas a ver toda la página, desde el título hasta el footer, en una sola imagen continua. **Descarga esa imagen** haciendo clic en el botón de descarga que aparece en la parte superior de la pestaña.
+
+### Paso 3: Lleva la captura a tu inteligencia artificial
+
+Abre ChatGPT, Claude, Gemini, o tu herramienta de IA favorita. **Sube la imagen** que acabas de descargar. Puedes arrastrarla y soltarla directamente en la ventana de chat, o usar el botón de adjuntar archivo.
+
+Una vez que la imagen esté cargada, escribe o dicta la siguiente instrucción: **"Analiza esta página web. Identifica la estructura de contenido que usa, cómo organiza la información, qué elementos visuales utiliza para guiar la atención del lector, y dame tres recomendaciones sobre cómo podría aplicar estas técnicas en mi propio contenido."**
+
+### Paso 4: Observa el análisis
+
+Envía el mensaje y observa lo que sucede. La inteligencia artificial va a procesar la imagen completa de la página, va a identificar la **jerarquía de encabezados**, el uso de **listas y bullets**, la **disposición de imágenes**, el **formato de texto**, los **llamados a la acción**, todo.
+
+En cuestión de segundos, vas a recibir un **análisis estructurado** que identifica exactamente cómo está construida esa página y por qué funciona. Vas a obtener insights que te habrían tomado veinte minutos identificar manualmente, si es que los hubieras identificado todos.
+
+### Paso 5: Profundiza con una segunda pregunta
+
+Ahora que tienes el análisis básico, prueba a profundizar. Escribe algo como: **"De los tres elementos más efectivos que identificaste, ¿cuál crees que sería más fácil de implementar en un artículo sobre [tu tema específico]? Dame un ejemplo concreto."**
+
+La IA va a tomar el análisis anterior y darte una **recomendación práctica y específica** que puedes aplicar inmediatamente en tu propio trabajo. No es teoría genérica, es una aplicación concreta basada en el análisis visual de una página real.
+
+### Paso 6: Haz una captura selectiva de tu elemento favorito
+
+Ahora vuelve a la página web original que analizaste. Identifica visualmente **el elemento que más te gustó**: puede ser un gráfico, un diseño de encabezado, una lista con iconos, una sección de testimonios, lo que sea.
+
+Usa el método de captura selectiva que aprendiste antes. En Mac, **Command + Shift + 4** y selecciona el área. En Windows, **Windows + Shift + S** y selecciona rectangular.
+
+Captura solo ese elemento específico. Luego pégalo en tu chat con la IA y escribe: **"¿Cómo recrearías este elemento usando HTML y CSS básico? Dame el código."**
+
+En segundos, la IA va a darte el **código exacto** para recrear ese elemento. Si no sabes programar, puedes pedirle que te lo explique de forma visual, o que te diga qué herramienta de diseño podrías usar para hacer algo similar sin código.
+
+### El momento revelador
+
+Detente un momento y reflexiona sobre lo que acabas de hacer en **menos de diez minutos**:
+
+Encontraste contenido relevante de tu sector.
+
+Capturaste una página completa sin esfuerzo.
+
+Obtuviste un **análisis profesional** de su estructura y efectividad.
+
+Recibiste **recomendaciones personalizadas** sobre cómo aplicar esas técnicas.
+
+Identificaste un elemento específico y obtuviste el **código para replicarlo**.
+
+Todo esto sin tener que escribir descripciones largas, sin tener que copiar y pegar texto perdiendo formato, sin tener que hacer diez capturas separadas. **Simplemente mostraste lo que veías**, y la inteligencia artificial hizo el resto.
+
+**Esto no es un ejercicio aislado.** Este mismo proceso lo puedes aplicar para:
+
+Analizar páginas de la competencia y extraer sus mejores prácticas.
+
+Documentar errores técnicos con capturas precisas para tu equipo.
+
+Estudiar diseños de interfaces que admiras.
+
+Crear reportes visuales de investigación de mercado.
+
+Capturar y analizar tablas de datos complejas.
+
+Comunicarte con precisión visual en lugar de descripciones vagas.
+
+La barrera entre lo que ves y lo que comunicas **acaba de desaparecer**. Ahora sabes usar El Observador, y esto va a cambiar la forma en que trabajas con información visual para siempre.`
+  }
+];
+
 export const sessions: Session[] = [
   {
     id: "session-1",
@@ -224,8 +446,8 @@ export const sessions: Session[] = [
       },
       {
         id: "block-2",
-        title: "El Cazador de Pantallas",
-        sections: createSections("El Cazador de Pantallas")
+        title: "El Observador",
+        sections: block2Sections
       },
       {
         id: "block-3",

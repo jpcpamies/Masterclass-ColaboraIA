@@ -1,0 +1,61 @@
+TASK: Integrate formatted content from PDF for Session 1, Block 2
+
+CORRECTION NEEDED:
+The current title for Block 2 is "El Cazador de Pantallas" but it should be "El Observador" as shown in the PDF.
+
+BLOCK TO UPDATE:
+Session 1, Block 2: "El Observador"
+- Current incorrect title: "El Cazador de Pantallas"
+- Correct title: "El Observador"
+- Subtitle from PDF: "Capturar cualquier cosa que veas en tu pantalla para mostrársela después a la IA, sin perder información visual"
+
+ATTACHED PDF:
+I'm providing the complete PDF for "Bloque 2: El Observador"
+
+YOUR TASK:
+1. Update the block title from "El Cazador de Pantallas" to "El Observador" in client/src/data/content.ts
+2. Extract content from the PDF for all 4 sections:
+   - EL PROBLEMA: "Cuando las palabras no alcanzan para describir lo que ves"
+   - LA SOLUCIÓN: "El Observador, tu forma de capturar y compartir información visual"
+   - CÓMO IMPLEMENTARLO: "Configuración paso a paso"
+   - AHORA TÚ: "Captura tu primera página completa y analízala"
+
+3. Apply the SAME formatting standards you used for Block 1:
+   ✅ Use ### for subsection headings
+   ✅ Use **bold** for key concepts and emphasis
+   ✅ Add double line breaks (\n\n) between paragraphs
+   ✅ Create clear visual hierarchy
+   ✅ Use lists where appropriate
+
+4. Handle video markers:
+   Replace [VÍDEO: ...] with [VIDEO:PLACEHOLDER_ID:description]
+   
+   Examples from this PDF:
+   - [VÍDEO: Desbloquear el Observador Mac] → [VIDEO:PLACEHOLDER_ID:Tutorial de configuración del Observador en Mac]
+   - [VÍDEO: Desbloquear el Observador WIN] → [VIDEO:PLACEHOLDER_ID:Tutorial de configuración del Observador en Windows]
+   - [VÍDEO: Desbloquear las capturas de página completa MAC] → [VIDEO:PLACEHOLDER_ID:Tutorial de capturas de página completa en Mac]
+   - [VÍDEO: Desbloquear las capturas de página completa WIN] → [VIDEO:PLACEHOLDER_ID:Tutorial de capturas de página completa en Windows]
+
+5. IGNORE the "Plan B: Solución de problemas comunes" section completely
+
+QUALITY REQUIREMENTS:
+- Match the formatting quality of Block 1 ("El Escriba Personal")
+- Maintain Spanish language throughout
+- Ensure proper paragraph spacing
+- Use bold strategically for emphasis
+- Create scannable, readable content with clear hierarchy
+
+DATA STRUCTURE:
+Update in client/src/data/content.ts:
+- sessions[0].blocks[1] (Session 1, Block 2)
+- Change title to "El Observador"
+- Replace all 4 section contents with formatted content from PDF
+
+TEST:
+After updating, verify that:
+- Block title shows "El Observador" not "El Cazador de Pantallas"
+- Content displays with proper formatting and spacing
+- Video placeholders are in correct syntax
+- Visual hierarchy matches Block 1 standards
+
+Please process the PDF and update Block 2 content in content.ts file.
