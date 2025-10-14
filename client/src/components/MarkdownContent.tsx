@@ -15,7 +15,7 @@ export default function MarkdownContent({ content }: MarkdownContentProps) {
       if (currentParagraph.length > 0) {
         const paragraphText = currentParagraph.join(' ');
         elements.push(
-          <p key={`p-${key++}`} className="text-muted-foreground mb-8 leading-[1.75] text-[1.0625rem]">
+          <p key={`p-${key++}`}>
             {renderInlineMarkdown(paragraphText)}
           </p>
         );
@@ -51,7 +51,7 @@ export default function MarkdownContent({ content }: MarkdownContentProps) {
         flushParagraph();
         const headingText = trimmedLine.substring(4);
         elements.push(
-          <h4 key={`h-${key++}`} className="text-xl font-bold text-foreground mt-12 mb-4 first:mt-0 leading-tight">
+          <h4 key={`h-${key++}`}>
             {headingText}
           </h4>
         );
@@ -80,7 +80,7 @@ export default function MarkdownContent({ content }: MarkdownContentProps) {
         // Bold text
         const boldText = part.slice(2, -2);
         parts.push(
-          <strong key={`b-${key++}`} className="font-bold text-foreground">
+          <strong key={`b-${key++}`}>
             {boldText}
           </strong>
         );
@@ -93,5 +93,9 @@ export default function MarkdownContent({ content }: MarkdownContentProps) {
     return parts;
   };
 
-  return <div className="space-y-0">{renderContent(content)}</div>;
+  return (
+    <div className="prose prose-lg max-w-none prose-headings:text-foreground prose-p:text-muted-foreground prose-strong:text-foreground prose-headings:mt-8 prose-headings:mb-6 prose-p:mb-6 prose-h4:text-xl prose-h4:font-bold first:prose-headings:mt-0">
+      {renderContent(content)}
+    </div>
+  );
 }
