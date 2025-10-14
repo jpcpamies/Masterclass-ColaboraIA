@@ -3,7 +3,7 @@ import { sessions } from "../data/content";
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import ThemeToggle from "@/components/ThemeToggle";
-import { GraduationCap, ArrowLeft, Play, Clock } from "lucide-react";
+import { GraduationCap, ArrowLeft, Play, Clock, ChevronRight } from "lucide-react";
 import YouTubeEmbed from "@/components/YouTubeEmbed";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { useState } from "react";
@@ -194,24 +194,21 @@ export default function SessionPage() {
             <h3 className="text-xl sm:text-2xl font-semibold mb-4 sm:mb-6">Contenido del Programa</h3>
             <div className="space-y-3 sm:space-y-4">
               {session.blocks.map((block, index) => (
-                <Card key={block.id} className="transition-shadow hover:shadow-md w-full" data-testid={`card-block-${block.id}`}>
-                  <CardHeader className="p-4 sm:p-6">
-                    <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-4">
-                      <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
-                        <span className="text-base sm:text-lg font-bold text-primary-foreground">{index + 1}</span>
+                <Link key={block.id} href={`/session/${sessionId}/block/${block.id}`} className="block">
+                  <Card className="transition-all hover:shadow-md hover-elevate active-elevate-2 cursor-pointer w-full" data-testid={`card-block-${block.id}`}>
+                    <CardHeader className="p-4 sm:p-6">
+                      <div className="flex items-center gap-3 sm:gap-4">
+                        <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                          <span className="text-base sm:text-lg font-bold text-primary-foreground">{index + 1}</span>
+                        </div>
+                        <div className="flex-1 min-w-0">
+                          <CardTitle className="text-base sm:text-lg">{block.title}</CardTitle>
+                        </div>
+                        <ChevronRight className="w-6 h-6 text-primary flex-shrink-0" />
                       </div>
-                      <div className="flex-1 min-w-0 w-full sm:w-auto">
-                        <CardTitle className="text-base sm:text-lg">{block.title}</CardTitle>
-                      </div>
-                      <Link href={`/session/${sessionId}/block/${block.id}`} className="w-full sm:w-auto">
-                        <Button className="gap-2 w-full sm:w-auto min-h-11" data-testid={`button-block-${block.id}`}>
-                          <Play className="w-4 h-4" />
-                          Iniciar Módulo
-                        </Button>
-                      </Link>
-                    </div>
-                  </CardHeader>
-                </Card>
+                    </CardHeader>
+                  </Card>
+                </Link>
               ))}
             </div>
           </div>
