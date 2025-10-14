@@ -107,31 +107,55 @@ export default function SessionPage() {
           <div>
             <div className="mb-10 sm:mb-12 lg:mb-16">
               <h3 className="text-xl sm:text-2xl font-semibold mb-6 sm:mb-8">Grabación completa de la sesión</h3>
-              <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8">
-                <div>
-                  <h4 className="text-base sm:text-lg font-semibold mb-3 text-foreground">Parte 1</h4>
-                  <YouTubeEmbed videoId="sZvjBFbsQa8" title="Grabación completa - Parte 1" />
-                  <p className="text-sm text-muted-foreground mt-2 flex items-center gap-1">
-                    <Clock className="w-4 h-4" />
+              <div className="flex flex-wrap gap-4 items-start">
+                <button
+                  onClick={() => setSelectedVideo({ title: "Sesión 1 - Parte 1", videoId: "sZvjBFbsQa8" })}
+                  className="group cursor-pointer text-left w-[calc(50%-0.5rem)] sm:w-[200px]"
+                  data-testid="button-session-part-1"
+                >
+                  <div className="w-full sm:w-[200px] h-[200px] rounded-lg bg-gradient-to-br from-purple-600 to-indigo-500 flex items-center justify-center mb-3 transition-all duration-300 group-hover:scale-105 shadow-lg group-hover:shadow-xl">
+                    <div className="w-16 h-16 rounded-full bg-black/20 backdrop-blur-sm flex items-center justify-center transition-all duration-300 group-hover:bg-black/30">
+                      <Play className="w-8 h-8 text-white fill-white" />
+                    </div>
+                  </div>
+                  <h5 className="font-semibold text-sm mb-2 text-foreground max-w-[200px]">Parte 1</h5>
+                  <p className="text-xs text-muted-foreground flex items-center gap-1">
+                    <Clock className="w-3 h-3" />
                     30 min
                   </p>
-                </div>
-                <div>
-                  <h4 className="text-base sm:text-lg font-semibold mb-3 text-foreground">Parte 2</h4>
-                  <YouTubeEmbed videoId="xG2WcqM0z04" title="Grabación completa - Parte 2" />
-                  <p className="text-sm text-muted-foreground mt-2 flex items-center gap-1">
-                    <Clock className="w-4 h-4" />
+                </button>
+                <button
+                  onClick={() => setSelectedVideo({ title: "Sesión 1 - Parte 2", videoId: "xG2WcqM0z04" })}
+                  className="group cursor-pointer text-left w-[calc(50%-0.5rem)] sm:w-[200px]"
+                  data-testid="button-session-part-2"
+                >
+                  <div className="w-full sm:w-[200px] h-[200px] rounded-lg bg-gradient-to-br from-purple-600 to-indigo-500 flex items-center justify-center mb-3 transition-all duration-300 group-hover:scale-105 shadow-lg group-hover:shadow-xl">
+                    <div className="w-16 h-16 rounded-full bg-black/20 backdrop-blur-sm flex items-center justify-center transition-all duration-300 group-hover:bg-black/30">
+                      <Play className="w-8 h-8 text-white fill-white" />
+                    </div>
+                  </div>
+                  <h5 className="font-semibold text-sm mb-2 text-foreground max-w-[200px]">Parte 2</h5>
+                  <p className="text-xs text-muted-foreground flex items-center gap-1">
+                    <Clock className="w-3 h-3" />
                     30 min
                   </p>
-                </div>
-                <div>
-                  <h4 className="text-base sm:text-lg font-semibold mb-3 text-foreground">Parte 3</h4>
-                  <YouTubeEmbed videoId="xIaRbCWwvaQ" title="Grabación completa - Parte 3" />
-                  <p className="text-sm text-muted-foreground mt-2 flex items-center gap-1">
-                    <Clock className="w-4 h-4" />
+                </button>
+                <button
+                  onClick={() => setSelectedVideo({ title: "Sesión 1 - Parte 3", videoId: "xIaRbCWwvaQ" })}
+                  className="group cursor-pointer text-left w-[calc(50%-0.5rem)] sm:w-[200px]"
+                  data-testid="button-session-part-3"
+                >
+                  <div className="w-full sm:w-[200px] h-[200px] rounded-lg bg-gradient-to-br from-purple-600 to-indigo-500 flex items-center justify-center mb-3 transition-all duration-300 group-hover:scale-105 shadow-lg group-hover:shadow-xl">
+                    <div className="w-16 h-16 rounded-full bg-black/20 backdrop-blur-sm flex items-center justify-center transition-all duration-300 group-hover:bg-black/30">
+                      <Play className="w-8 h-8 text-white fill-white" />
+                    </div>
+                  </div>
+                  <h5 className="font-semibold text-sm mb-2 text-foreground max-w-[200px]">Parte 3</h5>
+                  <p className="text-xs text-muted-foreground flex items-center gap-1">
+                    <Clock className="w-3 h-3" />
                     33:30 min
                   </p>
-                </div>
+                </button>
               </div>
             </div>
 
@@ -154,7 +178,7 @@ export default function SessionPage() {
                               <Play className="w-7 h-7 text-white fill-white" />
                             </div>
                           </div>
-                          <h5 className="font-semibold text-sm mb-1 text-foreground line-clamp-2 max-w-[170px]">{video.title}</h5>
+                          <h5 className="font-semibold text-sm mb-2 text-foreground line-clamp-2 max-w-[170px]">{video.title}</h5>
                           <p className="text-xs text-muted-foreground flex items-center gap-1">
                             <Clock className="w-3 h-3" />
                             {video.duration} min
