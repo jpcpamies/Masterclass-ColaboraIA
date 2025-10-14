@@ -197,10 +197,10 @@ export default function BlockPage() {
                     id={`section-${section.id}`}
                     className="scroll-mt-24"
                   >
-                    <h3 className="text-xl sm:text-2xl font-semibold mb-3 sm:mb-4 text-primary break-words" data-testid={`heading-${section.id}`}>
+                    <h3 className="text-xl sm:text-2xl font-bold mb-6 sm:mb-8 text-primary break-words" data-testid={`heading-${section.id}`}>
                       {section.title}
                     </h3>
-                    <div className="prose prose-slate dark:prose-invert max-w-none text-base leading-relaxed">
+                    <div className="max-w-none">
                       <MarkdownContent content={section.content} />
                     </div>
                   </section>

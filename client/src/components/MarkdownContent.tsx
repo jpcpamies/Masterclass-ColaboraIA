@@ -15,7 +15,7 @@ export default function MarkdownContent({ content }: MarkdownContentProps) {
       if (currentParagraph.length > 0) {
         const paragraphText = currentParagraph.join(' ');
         elements.push(
-          <p key={`p-${key++}`} className="text-muted-foreground mb-4 leading-relaxed">
+          <p key={`p-${key++}`} className="text-muted-foreground mb-6 leading-relaxed text-[1.0625rem]">
             {renderInlineMarkdown(paragraphText)}
           </p>
         );
@@ -51,7 +51,7 @@ export default function MarkdownContent({ content }: MarkdownContentProps) {
         flushParagraph();
         const headingText = trimmedLine.substring(4);
         elements.push(
-          <h4 key={`h-${key++}`} className="text-lg font-semibold text-foreground mt-8 mb-3 first:mt-0">
+          <h4 key={`h-${key++}`} className="text-xl font-bold text-foreground mt-12 mb-4 first:mt-0 leading-tight">
             {headingText}
           </h4>
         );
@@ -80,7 +80,7 @@ export default function MarkdownContent({ content }: MarkdownContentProps) {
         // Bold text
         const boldText = part.slice(2, -2);
         parts.push(
-          <strong key={`b-${key++}`} className="font-semibold text-foreground">
+          <strong key={`b-${key++}`} className="font-bold text-foreground">
             {boldText}
           </strong>
         );
