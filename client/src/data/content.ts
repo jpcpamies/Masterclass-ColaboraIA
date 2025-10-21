@@ -1202,17 +1202,49 @@ const session3Block1Sections: Section[] = [
   {
     id: "problema",
     title: "EL PROBLEMA",
-    content: `[Contenido del problema para El Artista Conceptual - Pendiente de PDF]`
+    content: `Tienes una idea visual perfecta en la cabeza. Sabes exactamente cómo quieres que se vea, qué colores, qué ambiente, qué perspectiva. Pero cuando intentas comunicarla, todo se desmorona. O no sabes dibujar. O no tienes tiempo para aprender software de diseño complejo. O contratar a un ilustrador para cada idea es completamente impracticable.
+
+Entonces recurres a bancos de imágenes de stock. Genéricas. Impersonales. Nunca encajan al cien por cien con lo que visualizaste. Te pasas horas navegando, filtrando, buscando esa imagen que "casi sirve" pero que siempre te deja a media distancia de lo que realmente necesitabas.
+
+O pruebas generar una imagen con IA, le das un prompt básico, y lo que obtienes es lo que la IA interpretó. No lo que tú imaginaste. Vuelves a intentar, reformulas, añades más detalle. A veces funciona. Muchas veces, no.
+
+Lo que realmente necesitas es poder dirigir a tu propio ilustrador personal que trabaja a la velocidad de tu imaginación. Alguien que entienda exactamente lo que visualizas sin que tengas que ser un experto escribiendo prompts. Eso es lo que vas a conseguir.`
   },
   {
     id: "solucion",
     title: "LA SOLUCIÓN",
-    content: `[Contenido de la solución para El Artista Conceptual - Pendiente de PDF]`
+    content: `El cambio fundamental es simple: dejas de ser un buscador de imágenes para convertirte en un **director de arte**. La IA se encarga de la ejecución técnica. El cambio sucede en dos fases claramente diferenciadas.
+
+### Fase 1: El Prompt Guiado por un Experto
+
+El secreto no es saber escribir prompts complejos de memoria. Es usar un sistema que se asegure de que no olvidas ningún detalle clave. Un **Master Prompt generador de imágenes** te entrevista. Te hace preguntas específicas sobre los elementos que importan: ¿Cuál es el sujeto principal? ¿Qué estilo visual? ¿Desde qué ángulo? ¿Qué iluminación? ¿Qué ambiente? El resultado es un prompt ultradetallado, construido por un experto a partir de tus respuestas.
+
+### Fase 2: La Comparativa de Modelos
+
+Una vez tengas ese prompt pulido, lo ejecutas en dos o tres modelos distintos de IA generadora de imágenes. Cada uno tiene su propia "personalidad" creativa. Comparas resultados. Entiendes las fortalezas de cada uno. Con el tiempo desarrollas criterio: para esto usaré tal modelo, para esto otro usaré cual. Construyes tu propio arsenal de herramientas visuales.`
   },
   {
     id: "paso-a-paso",
     title: "PASO A PASO JUNTOS",
-    content: `[Contenido de implementación paso a paso para El Artista Conceptual - Pendiente de PDF]`
+    content: `Vamos a crear juntos tu primera imagen profesional. Abre la **Guía Rápida de la Sesión 3** en una pestaña. Ahí tienes todos los prompts, enlaces a las herramientas y recursos que necesitarás. Mantenla abierta mientras haces los pasos siguientes.
+
+### Paso 1: Genera tu Prompt Detallado
+
+Ve a **Gemini 2.5 Pro** (o ChatGPT si prefieres). En la Guía Rápida encontrarás el **Master Prompt Generador de Imágenes** listo para copiar. Pégalo en un nuevo chat. El sistema te entrevistará con preguntas secuenciales. Responde pensando en tu idea. No es necesario ser preciso en cada respuesta, la IA procesará todo perfectamente. Por ejemplo: "Un café latte en una terraza de Tarragona, mirando el mar y el anfiteatro". Responde cada pregunta natural, como la harías a un colega. Cuando termine, copia el prompt final que genera.
+
+### Paso 2: Ejecuta en Tres Modelos
+
+La Guía Rápida te proporciona tres enlaces directos a las herramientas: **Gemini** (acceso gratuito en Google AI Studio), **ChatGPT** y **Grok 3** (versión gratuita). Abre tres pestañas diferentes. En cada una usa un modelo distinto. En cada una pega exactamente el mismo prompt que generaste. Genera imágenes. Tómate tiempo para ver los resultados. Observa dónde cada modelo sobresale, cómo interpreta el mismo prompt de formas distintas.
+
+**Nota:** Si encuentras límites de créditos, la Guía Rápida incluye alternativas. Google Workspace vale 15€ al mes y te da acceso Pro sin límites. Para configuración técnica, consulta **Sesión 1: El Setup del Explorador Digital**.
+
+### Paso 3: Analiza y Elige
+
+Mira tus tres resultados. ¿Cuál te gusta más? ¿Por qué? No hay respuesta "correcta". Es tu visión como director de arte. Observa cuál capturó mejor los detalles que pediste, cuál tiene mejor composición. Descarga tu favorita.
+
+---
+
+Has completado el primer ciclo: de la idea vaga en tu cabeza a la imagen exacta que visualizaste, lista para usar. Ya no eres un consumidor pasivo de imágenes stock. Eres un **creador que controla completamente el resultado visual**. Ahora que tienes el poder de crear imágenes perfectas, estás listo para el siguiente nivel: editarlas como un profesional sin software complejo. Ahí entra **El Retocador Digital**.`
   }
 ];
 
@@ -1221,17 +1253,57 @@ const session3Block2Sections: Section[] = [
   {
     id: "problema",
     title: "EL PROBLEMA",
-    content: `[Contenido del problema para El Retocador Digital - Pendiente de PDF]`
+    content: `La imagen que generaste es casi perfecta. Pero el fondo distrae. O necesitas adaptarla de cuadrada a panorámica sin perder lo importante. O hay un elemento que sobra, un detalle que no querías. O simplemente la imagen está pixelada y necesita más definición.
+
+Aquí es donde tradicionalmente entrarías en Photoshop. Horas de aprendizaje. Capas, máscaras, filtros. Tutorials de YouTube. Frustración. Y si no sabes diseño, simplemente abandonas la idea. El software es demasiado complejo para un simple retoque.
+
+O pagas a alguien para que lo haga. Esperas días. Describes lo que quieres mal. Te envía algo que no es exactamente lo que visualizaste.
+
+Lo que necesitas es poder hacer ediciones complejas simplemente describiéndolas. Cambiar un color hablando. Expandir un lienzo. Eliminar un objeto sin dejar rastro. Todo sin software especializado, sin aprender interfaces complicadas, sin pagar a un diseñador.
+
+Eso es exactamente lo que vas a conseguir.`
   },
   {
     id: "solucion",
     title: "LA SOLUCIÓN",
-    content: `[Contenido de la solución para El Retocador Digital - Pendiente de PDF]`
+    content: `El cambio fundamental es la **edición generativa**. No borras o cortas. La IA imagina y crea el contenido que falta de manera coherente con el resto de la imagen. Es como tener un retocador profesional que trabaja en segundos.
+
+Dominarás un arsenal completo de **seis superpoderes de edición**. Cada uno resuelve un problema específico:
+
+**Expansión Inteligente (Outpainting):** Amplía el lienzo en cualquier dirección. La IA genera el contenido que falta. De cuadrada a panorámica en segundos.
+
+**Borrador de Objetos (Inpainting):** Selecciona y elimina cualquier elemento no deseado de forma impecable, rellenando el fondo inteligentemente.
+
+**Eliminación de Fondos:** Aísla el sujeto principal con un clic. Perfecto para crear logos o superponer elementos.
+
+**Modificación Selectiva:** Selecciona un área y pide un cambio con texto. "Cambia esta camiseta a azul". La IA lo hace respetando iluminación y sombras.
+
+**Aumento de Definición (Upscaling):** Multiplica la resolución de tus imágenes. Ideal para impresiones o mejorar calidad de generadas.
+
+**Restauración de Imágenes:** Repara fotos antiguas, dañadas o de baja calidad, devolviéndoles claridad original.`
   },
   {
     id: "paso-a-paso",
     title: "PASO A PASO JUNTOS",
-    content: `[Contenido de implementación paso a paso para El Retocador Digital - Pendiente de PDF]`
+    content: `Abre la **Guía Rápida de la Sesión 3** en una pestaña. Tendrás todas las imágenes de práctica, prompts especializados y enlaces a las herramientas.
+
+El flujo es progresivo. Comenzarás con una imagen que te proporcionamos (dos barcos en el mar) e irás aplicando técnicas secuencialmente. Cada paso genera una nueva versión que alimenta el siguiente. Por ejemplo: primero amplías la imagen (técnica 1), luego eliminas elementos de esa versión ampliada (técnica 2), después aumentas su definición (técnica 5). Es un **workflow real de retoque profesional**.
+
+### Las herramientas principales
+
+Las herramientas principales son **gratuitas o freemium**. **Genspark** es tu navaja suiza para expansión, borrador y fondo. **CleanUp.pictures** es una alternativa excelente para borrado de objetos. **Gemini** y **ChatGPT** manejan modificación selectiva con un simple prompt. **Leonardo.ai** te da créditos diarios para upscaling. Todas están vinculadas en la Guía Rápida.
+
+El patrón es siempre el mismo: carga imagen, selecciona técnica, describe qué quieres (si es necesario), aplica cambios, descarga resultado. Sin menús complejos. Sin capas. Sin curva de aprendizaje empinada. Justo lo que necesitas para pasar de consumidor a creador.
+
+### El proceso de trabajo
+
+Cada una de las **seis técnicas** está desarrollada paso a paso en la Guía Rápida con imágenes de referencia, ejemplos de lo que funciona bien y lo que no, y alternativas cuando una herramienta no te da exactamente lo que esperabas.
+
+---
+
+Has pasado de espectador a **retocador digital**. De consumidor de imágenes a alguien que controla completamente el resultado visual. Técnicas que antes requerían horas en software complejo ahora toman minutos.
+
+Pero aún no hemos roto la barrera de lo estático. Ahora que tus imágenes están pulidas y perfectas, es hora de darles vida. De convertirlas en movimiento. De transformar fotogramas en secuencias. Ahí entra el siguiente nivel: **El Director de Secuencias**.`
   }
 ];
 
@@ -1240,17 +1312,61 @@ const session3Block3Sections: Section[] = [
   {
     id: "problema",
     title: "EL PROBLEMA",
-    content: `[Contenido del problema para El Director de Secuencias - Pendiente de PDF]`
+    content: `Generas un vídeo con IA a partir de un texto, pero el resultado es impredecible. No sabes cómo empieza ni cómo acaba. La IA hizo lo que quiso, no lo que imaginaste.
+
+Quieres crear un movimiento de cámara específico. Una rotación. Un zoom. Una transformación concreta. Pero la IA te da opciones automáticas genéricas. Te sientes limitado.
+
+O tienes varias ideas que quieres unir en un solo vídeo coherente. Una toma de barcos desde el frente. Luego desde atrás. Luego un plano aéreo. Pero los programas de edición tradicionales parecen demasiado complejos. Timelines, keyframes, capas. No tienes ganas.
+
+Lo que necesitas es convertirte en el **director total de tus vídeos**. Definir exactamente cómo empieza. Cómo acaba. Qué pasa en el medio. Todo sin software complejo ni experiencia previa. Solo tú dirigiendo la acción.
+
+Eso es lo que vas a conseguir.`
   },
   {
     id: "solucion",
     title: "LA SOLUCIÓN",
-    content: `[Contenido de la solución para El Director de Secuencias - Pendiente de PDF]`
+    content: `El cambio fundamental es **visual**. No solo das instrucciones a la IA. La guías mostrándole exactamente qué quieres. Estableciendo puntos clave de tu animación.
+
+La creación escala en **tres niveles** claramente diferenciados. Cada uno te da más control. Cada uno requiere más precisión de tu parte. Pero cada uno también te da mejores resultados.
+
+### Control Básico: Solo Prompt
+
+Le describes la escena con palabras. "Dos barcos entrando en un puerto". La IA genera el vídeo. Es rápido pero impredecible. La IA puede interpretar tu idea de formas inesperadas.
+
+### Control Intermedio: Imagen + Prompt
+
+Le das una imagen inicial y describes el movimiento. "A partir de esta imagen, la cámara rota lentamente mostrando los barcos desde atrás". La IA usa tu imagen como punto de partida fijo y genera el movimiento alrededor de ella. Mejor, pero aún no es exacto.
+
+### Control Total: Inicio + Fin + Prompt
+
+Le das dos imágenes. Una de cómo empieza. Otra de cómo acaba. Y describes la transición entre ellas. "Comienza aquí [imagen frontal], termina aquí [imagen trasera], con una rotación cinematográfica de cámara en el medio". Esto es **precisión total**. La IA entiende exactamente lo que quieres porque le mostraste el punto A y el punto B.`
   },
   {
     id: "paso-a-paso",
     title: "PASO A PASO JUNTOS",
-    content: `[Contenido de implementación paso a paso para El Director de Secuencias - Pendiente de PDF]`
+    content: `Abre la **Guía Rápida de la Sesión 3** en una pestaña. Tendrás ejemplos de prompts, herramientas enlazadas y material de práctica.
+
+### Paso 1: Genera con un Prompt Directo (Control Básico)
+
+Describe una escena con movimiento de cámara. Ejemplo: "Dos petroleros entrando en un puerto, la cámara rota desde vista frontal a vista trasera". Lleva ese prompt a **Gemini**, pídele que lo enriquezca y traduzca al inglés (las herramientas de vídeo funcionan mejor en inglés). Copia el resultado final. Ve a la herramienta de generación de vídeo (encontrarás el enlace en la Guía), selecciona **"Text to Video"**, pega el prompt y genera. Descarga el resultado. Observa qué hizo bien. Qué no.
+
+### Paso 2: Añade una Imagen Inicial (Control Intermedio)
+
+Toma la imagen panorámica que creaste en el Bloque 2. Es tu punto de partida visual. Sube esa imagen a la herramienta (opción **"Image to Video"**). Escribe un prompt describiendo el movimiento que quieres: "La cámara rota lentamente alrededor de los barcos, mostrándolos desde la proa hasta la popa". Usa Gemini para potenciar y traducir el prompt. Genera. Observa. Ya tiene más control porque la IA respeta tu imagen inicial. Pero probablemente sigue sin hacer exactamente lo que pediste. Es normal. Estás en la zona intermedia de precisión.
+
+### Paso 3: Define Inicio, Fin y Transición (Control Total)
+
+Ahora tomas el control absoluto. Necesitas dos imágenes. Una de los barcos vistos de frente. Otra de los barcos vistos de atrás. Puedes generarlas con las herramientas anteriores o usar las que encontrarás en la Guía. Carga ambas en la herramienta de vídeo. Escribe un prompt describiendo la transición: "Flujo cinematográfico continuo. La cámara rota suavemente alrededor de los barcos, comenzando con la proa en primer plano y terminando con la popa en primer plano". Genera. Este resultado será muchísimo más cercano a lo que visualizaste porque le diste exactamente los dos puntos que debe conectar.
+
+### Bonus: Compón Múltiples Clips
+
+Cuando tengas varios clips generados, puedes unirlos en una secuencia continua usando **CapCut** (enlace en la Guía). Es una herramienta online gratuita de edición. Importa dos clips, colócalos en un timeline, reproduce. Acabas de crear una secuencia de vídeo. De crear una historia visual que antes necesitaba software profesional o un editor especializado.
+
+---
+
+Has transformado tu rol. De consumidor de vídeos a **director**. De observador a **creador de movimiento**. Controlas cada fotograma porque entiendes cómo guiar a la IA visualmente, no solo con palabras. Las secuencias que crees ahora transmiten ideas, emociones, narrativas que antes requerían equipos profesionales o semanas de aprendizaje.
+
+Acabas de completar el **ciclo creativo completo**: de la idea en tu cabeza a la imagen perfecta retocada a la secuencia de vídeo editada, lista para compartir. Eres ahora un **creador audiovisual profesional** con herramientas de IA como tu equipo.`
   }
 ];
 
