@@ -18,6 +18,11 @@ const sessionMainVideos: Record<string, Array<{ title: string; duration: string;
     { title: "Sesión 2 - Parte 1", duration: "30 min", videoId: "BxII4eEu2rg" },
     { title: "Sesión 2 - Parte 2", duration: "30:19 min", videoId: "sTVtSomkY8w" },
     { title: "Sesión 2 - Parte 3", duration: "30:50 min", videoId: "gp4aE6HQ4J8" }
+  ],
+  "session-3": [
+    { title: "Sesión 3 - Parte 1", duration: "30 min", videoId: "BxII4eEu2rg" },
+    { title: "Sesión 3 - Parte 2", duration: "30:19 min", videoId: "sTVtSomkY8w" },
+    { title: "Sesión 3 - Parte 3", duration: "30:50 min", videoId: "gp4aE6HQ4J8" }
   ]
 };
 
@@ -111,6 +116,8 @@ export default function SessionPage() {
                 ? "Domina las herramientas esenciales de IA para potenciar tu trabajo diario"
                 : sessionId === "session-2"
                 ? "De herramienta a colega experto: crea colaboradores IA especializados en tu forma de trabajar"
+                : sessionId === "session-3"
+                ? "De consumidor a creador: genera y edita contenido visual profesional sin software especializado"
                 : "Aprende a dominar las herramientas esenciales de IA"
               : "Este programa estará disponible próximamente"}
           </p>
@@ -152,6 +159,33 @@ export default function SessionPage() {
                 <h3 className="text-xl sm:text-2xl font-semibold mb-6 sm:mb-8">Recursos de la sesión</h3>
                 <a
                   href="https://claude.ai/public/artifacts/e70e6ec2-d80b-4542-894d-1858139ce82f?fullscreen=true"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block w-full sm:w-1/2"
+                  data-testid="link-session-resources"
+                >
+                  <Card className="transition-all hover:shadow-md hover-elevate active-elevate-2 cursor-pointer">
+                    <CardHeader className="p-4 sm:p-6">
+                      <div className="flex items-center gap-3 sm:gap-4">
+                        <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                          <ExternalLink className="w-5 h-5 sm:w-6 sm:h-6 text-primary-foreground" />
+                        </div>
+                        <div className="flex-1 min-w-0">
+                          <CardTitle className="text-base sm:text-lg mb-1">Guía rápida</CardTitle>
+                          <p className="text-xs sm:text-sm text-muted-foreground">Recursos externos</p>
+                        </div>
+                      </div>
+                    </CardHeader>
+                  </Card>
+                </a>
+              </div>
+            )}
+
+            {sessionId === "session-3" && (
+              <div className="mb-10 sm:mb-12 lg:mb-16">
+                <h3 className="text-xl sm:text-2xl font-semibold mb-6 sm:mb-8">Recursos de la sesión</h3>
+                <a
+                  href="https://claude.ai/public/artifacts/51b8e3ff-110b-4754-a14d-636de85cc989?fullscreen=true"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block w-full sm:w-1/2"

@@ -1197,6 +1197,63 @@ Este workflow de **El Secretario** se integra perfectamente con los otros dos pi
   }
 ];
 
+// Session 3 - Block 1: El Artista Conceptual
+const session3Block1Sections: Section[] = [
+  {
+    id: "problema",
+    title: "EL PROBLEMA",
+    content: `[Contenido del problema para El Artista Conceptual - Pendiente de PDF]`
+  },
+  {
+    id: "solucion",
+    title: "LA SOLUCIÓN",
+    content: `[Contenido de la solución para El Artista Conceptual - Pendiente de PDF]`
+  },
+  {
+    id: "paso-a-paso",
+    title: "PASO A PASO JUNTOS",
+    content: `[Contenido de implementación paso a paso para El Artista Conceptual - Pendiente de PDF]`
+  }
+];
+
+// Session 3 - Block 2: El Retocador Digital
+const session3Block2Sections: Section[] = [
+  {
+    id: "problema",
+    title: "EL PROBLEMA",
+    content: `[Contenido del problema para El Retocador Digital - Pendiente de PDF]`
+  },
+  {
+    id: "solucion",
+    title: "LA SOLUCIÓN",
+    content: `[Contenido de la solución para El Retocador Digital - Pendiente de PDF]`
+  },
+  {
+    id: "paso-a-paso",
+    title: "PASO A PASO JUNTOS",
+    content: `[Contenido de implementación paso a paso para El Retocador Digital - Pendiente de PDF]`
+  }
+];
+
+// Session 3 - Block 3: El Director de Secuencias
+const session3Block3Sections: Section[] = [
+  {
+    id: "problema",
+    title: "EL PROBLEMA",
+    content: `[Contenido del problema para El Director de Secuencias - Pendiente de PDF]`
+  },
+  {
+    id: "solucion",
+    title: "LA SOLUCIÓN",
+    content: `[Contenido de la solución para El Director de Secuencias - Pendiente de PDF]`
+  },
+  {
+    id: "paso-a-paso",
+    title: "PASO A PASO JUNTOS",
+    content: `[Contenido de implementación paso a paso para El Director de Secuencias - Pendiente de PDF]`
+  }
+];
+
 export const sessions: Session[] = [
   {
     id: "session-1",
@@ -1250,8 +1307,24 @@ export const sessions: Session[] = [
   {
     id: "session-3",
     title: "El Creador Visual",
-    status: "coming-soon",
-    blocks: []
+    status: "active",
+    blocks: [
+      {
+        id: "block-1",
+        title: "El Artista Conceptual",
+        sections: session3Block1Sections
+      },
+      {
+        id: "block-2",
+        title: "El Retocador Digital",
+        sections: session3Block2Sections
+      },
+      {
+        id: "block-3",
+        title: "El Director de Secuencias",
+        sections: session3Block3Sections
+      }
+    ]
   },
   {
     id: "session-4",
