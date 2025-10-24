@@ -90,11 +90,11 @@ export default function SessionPage() {
           <div className="flex items-center gap-2 sm:gap-3">
             <Link href="/">
               <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-lg overflow-hidden flex items-center justify-center cursor-pointer hover-elevate active-elevate-2">
-                <img src={logoImg} alt="IMPERIO IA" className="w-full h-full object-cover" />
+                <img src={logoImg} alt="Masterclass IA" className="w-full h-full object-cover" />
               </div>
             </Link>
             <div>
-              <h1 className="text-base sm:text-lg font-bold">IMPERIO IA</h1>
+              <h1 className="text-base sm:text-lg font-bold">Masterclass IA</h1>
             </div>
           </div>
           <ThemeToggle />
