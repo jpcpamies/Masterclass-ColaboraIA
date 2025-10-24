@@ -4,8 +4,9 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import ThemeToggle from "@/components/ThemeToggle";
 import MarkdownContent from "@/components/MarkdownContent";
-import { GraduationCap, ArrowLeft, Menu, X } from "lucide-react";
+import { ArrowLeft, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
+import logoImg from "@assets/Logo Masterclasss_1761301274573.png";
 
 export default function BlockPage() {
   const params = useParams();
@@ -65,12 +66,12 @@ export default function BlockPage() {
         <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 py-3 sm:py-4 flex items-center justify-between">
           <div className="flex items-center gap-2 sm:gap-3">
             <Link href="/">
-              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-primary flex items-center justify-center cursor-pointer hover-elevate active-elevate-2">
-                <GraduationCap className="w-5 h-5 sm:w-6 sm:h-6 text-primary-foreground" />
+              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-lg overflow-hidden flex items-center justify-center cursor-pointer hover-elevate active-elevate-2">
+                <img src={logoImg} alt="IMPERIO IA" className="w-full h-full object-cover" />
               </div>
             </Link>
             <div>
-              <h1 className="text-base sm:text-lg font-bold">AI Academia</h1>
+              <h1 className="text-base sm:text-lg font-bold">IMPERIO IA</h1>
             </div>
           </div>
           <ThemeToggle />

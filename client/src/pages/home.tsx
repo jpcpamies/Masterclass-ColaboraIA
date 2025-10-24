@@ -4,7 +4,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import ThemeToggle from "@/components/ThemeToggle";
-import { GraduationCap } from "lucide-react";
+import logoImg from "@assets/Logo Masterclasss_1761301274573.png";
 
 export default function HomePage() {
   return (
@@ -12,11 +12,11 @@ export default function HomePage() {
       <header className="border-b sticky top-0 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/95 z-10">
         <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 py-3 sm:py-4 flex items-center justify-between">
           <div className="flex items-center gap-2 sm:gap-3">
-            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-primary flex items-center justify-center">
-              <GraduationCap className="w-5 h-5 sm:w-6 sm:h-6 text-primary-foreground" />
+            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-lg overflow-hidden flex items-center justify-center">
+              <img src={logoImg} alt="IMPERIO IA" className="w-full h-full object-cover" />
             </div>
             <div>
-              <h1 className="text-base sm:text-lg font-bold" data-testid="text-app-title">AI Academia</h1>
+              <h1 className="text-base sm:text-lg font-bold" data-testid="text-app-title">IMPERIO IA</h1>
             </div>
           </div>
           <div className="flex items-center gap-2 sm:gap-4">
