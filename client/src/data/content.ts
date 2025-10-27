@@ -1370,24 +1370,98 @@ Acabas de completar el **ciclo creativo completo**: de la idea en tu cabeza a la
   }
 ];
 
-// Session 4: El Integrador - Tu Primer Proyecto
+// Session 4: El Creador de Soluciones
 const session4Block1Sections: Section[] = [
   {
     id: "problema",
     title: "EL PROBLEMA",
-    content: `[Content for Block 1: El Mapeador del Territorio will be added here]`
+    content: `Tienes una idea para crear algo con IA. Pero no sabes si es una página simple, una herramienta funcional, o un sistema complejo. Empiezas creyendo que es fácil y a mitad descubres que necesitas bases de datos, login de usuarios, servidores. O al revés, te abrumas pensando en complejidad innecesaria.
+
+El resultado: pierdes tiempo, abandonas la idea, o dedicas recursos a resolver problemas que nunca debiste haber tenido.
+
+Lo que necesitas es simple: **toda página web se construye en solo tres niveles de complejidad**. Entenderlos te ahorra meses de confusión. Con ese mapa, cualquier idea encaja claramente.`
   },
   {
     id: "solucion",
     title: "LA SOLUCIÓN",
-    content: `[Content for Block 1: El Mapeador del Territorio will be added here]`
+    content: `### Nivel 1: Páginas Visuales (Solo Frontend)
+
+**Qué es:** Una página que vive en tu navegador. Muestra información bonita e interactiva, pero no recuerda nada de ti, no procesa cálculos complejos, no guarda datos permanentes.
+
+**Metáfora:** Un póster digital interactivo. Ves información, haces clic, expandes secciones. Pero el póster no te recuerda mañana.
+
+**Para qué:** Mostrar un portfolio, dashboard de resultados, guía interactiva, presentación de un proyecto. **"Solo visualizar información" = Nivel 1.**
+
+**Herramientas:** ChatGPT, Claude, Gemini. Completamente gratuito.
+
+---
+
+### Nivel 2: Aplicaciones Funcionales (Frontend + Lógica)
+
+**Qué es técnicamente:** La aplicación recibe datos de entrada, los procesa usando lógica programada, devuelve un resultado útil. Todo sucede en el navegador. No hay memoria después de cerrar la pestaña.
+
+**Metáfora:** Una navaja suiza digital. Tiene una función específica, la hace muy bien. Le das un archivo, te devuelve algo procesado. Mientras está abierta, funciona.
+
+**Para qué:** Resumir textos automáticamente, analizar videos, convertir formatos, generar contenido especializado, procesar información. **"Recibe input, procesa, devuelve output" = Nivel 2.**
+
+**Herramientas:** Gemini Build. Poco coste, mucha flexibilidad.
+
+---
+
+### Nivel 3: Sistemas Completos (Full Stack + Base de Datos)
+
+**Qué es técnicamente:** Frontend (lo que ves) + Backend (la lógica en un servidor) + Base de Datos (información guardada permanentemente). Múltiples usuarios pueden conectarse, cada uno con su información aislada.
+
+**Metáfora:** El restaurante completo. Frontend = el restaurante que ves. Backend = la cocina. Base de datos = el almacén donde se guarda todo.
+
+**Para qué:** Sistemas con login, donde cada usuario ve solo su información. Clientes suben documentos y tú los revises. E-commerce con carrito. Redes sociales. Plataformas de suscripciones. **"Múltiples usuarios + datos guardados permanentemente" = Nivel 3.**
+
+**Herramientas:** Requiere servidores, infraestructura, desarrolladores expertos. No lo haremos aquí. Pero es importante saber que existe.`
   },
   {
     id: "paso-a-paso",
     title: "PASO A PASO JUNTOS",
-    content: `Abre la **Guía Rápida de la Sesión 4** en una pestaña. Tendrás todos los prompts, enlaces a las herramientas y recursos que necesitarás.
+    content: `Tienes una idea. Hazle estas tres preguntas en orden:
 
-[Detailed steps will be added here]`
+### 1. ¿Solo necesito mostrar información de forma visual?
+
+**Sí → Nivel 1.** Ejemplo: "Una página que muestre mis últimos proyectos con fotos y gráficos".
+
+### 2. ¿Necesito que procese algo y me dé un resultado?
+
+**Sí → Nivel 2.** Ejemplo: "Una herramienta que resuma mis textos largos automáticamente".
+
+### 3. ¿Necesito que diferentes usuarios se registren y guarden datos permanentemente?
+
+**Sí → Nivel 3.** Ejemplo: "Una app donde mis clientes suben documentos y yo los reviso".
+
+---
+
+## La Regla de Oro
+
+Empieza siempre por el **nivel más bajo que resuelva tu problema**. Un Nivel 1 bien hecho es más rápido, más barato (muchas veces gratis), y fácil de escalar después. No construyas un Nivel 3 pensando "por si acaso". Eso es como alquilar un edificio de 20 plantas antes de saber si el negocio funciona.
+
+### Por qué importa
+
+**Cada nivel cuesta diferente.** Nivel 1 es gratis. Nivel 2 es barato. Nivel 3 tiene costes reales de infraestructura.
+
+**Cada nivel toma tiempo diferente.** Nivel 1 en horas. Nivel 2 en días. Nivel 3 en semanas.
+
+**Cada nivel requiere skills diferentes.** Nivel 1 y 2 puedes construirlos hoy con IA. Nivel 3 necesita expertos o inversión significativa. Y no lo necesitas ahora.
+
+---
+
+## Próximo Paso: El Visualizador
+
+Bien. Ya tienes tu mapa. Sabes en qué nivel encaja cada idea. Es hora de construir.
+
+Empezaremos con **Nivel 1**: crear una página visual profesional que muestre información de forma atractiva. Una página que impresione.
+
+¿Por qué aquí? Porque verás resultados bonitos al instante (eso motiva). Y aprenderás cómo pedirle código a la IA de forma que luego el salto a Nivel 2 sea completamente natural.
+
+Es como aprender los acordes básicos de la guitarra antes de la canción completa.
+
+**Nos vemos en: El Visualizador.**`
   }
 ];
 
