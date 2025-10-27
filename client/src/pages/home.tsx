@@ -51,6 +51,8 @@ export default function HomePage() {
                       ? "Crea colaboradores IA especializados en tu forma de trabajar"
                       : session.id === "session-3"
                       ? "Genera y edita contenido visual profesional sin software especializado"
+                      : session.id === "session-4"
+                      ? "Integra todas las herramientas en tu primer proyecto completo de IA"
                       : "Domina las herramientas de IA para potenciar tu trabajo diario"
                     : "Este programa estará disponible próximamente"}
                 </CardDescription>

@@ -1370,6 +1370,67 @@ Acabas de completar el **ciclo creativo completo**: de la idea en tu cabeza a la
   }
 ];
 
+// Session 4: El Integrador - Tu Primer Proyecto
+const session4Block1Sections: Section[] = [
+  {
+    id: "problema",
+    title: "EL PROBLEMA",
+    content: `[Content for Block 1: El Mapeador del Territorio will be added here]`
+  },
+  {
+    id: "solucion",
+    title: "LA SOLUCIÓN",
+    content: `[Content for Block 1: El Mapeador del Territorio will be added here]`
+  },
+  {
+    id: "paso-a-paso",
+    title: "PASO A PASO JUNTOS",
+    content: `Abre la **Guía Rápida de la Sesión 4** en una pestaña. Tendrás todos los prompts, enlaces a las herramientas y recursos que necesitarás.
+
+[Detailed steps will be added here]`
+  }
+];
+
+const session4Block2Sections: Section[] = [
+  {
+    id: "problema",
+    title: "EL PROBLEMA",
+    content: `[Content for Block 2: El Visualizador will be added here]`
+  },
+  {
+    id: "solucion",
+    title: "LA SOLUCIÓN",
+    content: `[Content for Block 2: El Visualizador will be added here]`
+  },
+  {
+    id: "paso-a-paso",
+    title: "PASO A PASO JUNTOS",
+    content: `Abre la **Guía Rápida de la Sesión 4** en una pestaña. Tendrás todos los prompts, enlaces a las herramientas y recursos que necesitarás.
+
+[Detailed steps will be added here]`
+  }
+];
+
+const session4Block3Sections: Section[] = [
+  {
+    id: "problema",
+    title: "EL PROBLEMA",
+    content: `[Content for Block 3: El Conductor Funcional will be added here]`
+  },
+  {
+    id: "solucion",
+    title: "LA SOLUCIÓN",
+    content: `[Content for Block 3: El Conductor Funcional will be added here]`
+  },
+  {
+    id: "paso-a-paso",
+    title: "PASO A PASO JUNTOS",
+    content: `Abre la **Guía Rápida de la Sesión 4** en una pestaña. Tendrás todos los prompts, enlaces a las herramientas y recursos que necesitarás.
+
+[Detailed steps will be added here]`
+  }
+];
+
 export const sessions: Session[] = [
   {
     id: "session-1",
@@ -1445,7 +1506,23 @@ export const sessions: Session[] = [
   {
     id: "session-4",
     title: "El Integrador - Tu Primer Proyecto",
-    status: "coming-soon",
-    blocks: []
+    status: "active",
+    blocks: [
+      {
+        id: "block-1",
+        title: "El Mapeador del Territorio",
+        sections: session4Block1Sections
+      },
+      {
+        id: "block-2",
+        title: "El Visualizador",
+        sections: session4Block2Sections
+      },
+      {
+        id: "block-3",
+        title: "El Conductor Funcional",
+        sections: session4Block3Sections
+      }
+    ]
   }
 ];
