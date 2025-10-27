@@ -125,7 +125,7 @@ export default function SessionPage() {
                 : sessionId === "session-3"
                 ? "De consumidor a creador: genera y edita contenido visual profesional sin software especializado"
                 : sessionId === "session-4"
-                ? "De estudiante a integrador: combina todas las herramientas en un proyecto real de principio a fin"
+                ? "De la idea al producto: construye un flujo completo desde el concepto hasta tener una herramienta funcional lista para usar"
                 : "Aprende a dominar las herramientas esenciales de IA"
               : "Este programa estará disponible próximamente"}
           </p>

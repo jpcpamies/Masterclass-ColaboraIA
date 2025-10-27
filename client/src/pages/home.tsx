@@ -52,7 +52,7 @@ export default function HomePage() {
                       : session.id === "session-3"
                       ? "Genera y edita contenido visual profesional sin software especializado"
                       : session.id === "session-4"
-                      ? "Integra todas las herramientas en tu primer proyecto completo de IA"
+                      ? "Construye aplicaciones web funcionales desde la idea hasta el producto final"
                       : "Domina las herramientas de IA para potenciar tu trabajo diario"
                     : "Este programa estará disponible próximamente"}
                 </CardDescription>

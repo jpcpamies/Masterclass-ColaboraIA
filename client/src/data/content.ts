@@ -1505,7 +1505,7 @@ export const sessions: Session[] = [
   },
   {
     id: "session-4",
-    title: "El Integrador - Tu Primer Proyecto",
+    title: "El Creador de Soluciones",
     status: "active",
     blocks: [
       {
