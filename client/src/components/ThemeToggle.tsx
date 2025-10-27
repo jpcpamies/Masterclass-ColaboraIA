@@ -5,10 +5,19 @@ import { useEffect, useState } from "react";
 export default function ThemeToggle() {
   const [theme, setTheme] = useState<"light" | "dark">("light");
 
+  // Function to determine theme based on time of day
+  const getTimeBasedTheme = (): "light" | "dark" => {
+    const hour = new Date().getHours();
+    // Dark mode from 20:00 (8 PM) to 06:00 (6 AM)
+    return (hour >= 20 || hour < 6) ? "dark" : "light";
+  };
+
   useEffect(() => {
-    const savedTheme = localStorage.getItem("theme") as "light" | "dark" | null;
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    const initialTheme = savedTheme || (prefersDark ? "dark" : "light");
+    // Check if user has manually set a preference
+    const manualTheme = localStorage.getItem("theme-manual") as "light" | "dark" | null;
+    
+    // If manual preference exists, use it; otherwise use time-based theme
+    const initialTheme = manualTheme || getTimeBasedTheme();
     
     setTheme(initialTheme);
     document.documentElement.classList.toggle("dark", initialTheme === "dark");
@@ -17,7 +26,8 @@ export default function ThemeToggle() {
   const toggleTheme = () => {
     const newTheme = theme === "light" ? "dark" : "light";
     setTheme(newTheme);
-    localStorage.setItem("theme", newTheme);
+    // Save as manual preference to override time-based theme
+    localStorage.setItem("theme-manual", newTheme);
     document.documentElement.classList.toggle("dark", newTheme === "dark");
   };
 
