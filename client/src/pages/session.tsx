@@ -26,9 +26,9 @@ const sessionMainVideos: Record<string, Array<{ title: string; duration: string;
     { title: "Sesión 3 - Parte 3", duration: "35:40 min", videoId: "6msneAJAIHc" }
   ],
   "session-4": [
-    { title: "Sesión 4 - Parte 1", duration: "30 min", videoId: "PLACEHOLDER1" },
-    { title: "Sesión 4 - Parte 2", duration: "30 min", videoId: "PLACEHOLDER2" },
-    { title: "Sesión 4 - Parte 3", duration: "30 min", videoId: "PLACEHOLDER3" }
+    { title: "Sesión 4 - Parte 1", duration: "30 min", videoId: "Zr5IGXnYt9E" },
+    { title: "Sesión 4 - Parte 2", duration: "30 min", videoId: "jQYR8rfP-GU" },
+    { title: "Sesión 4 - Parte 3", duration: "28:47 min", videoId: "lK8YIZ2y0yY" }
   ]
 };
 
