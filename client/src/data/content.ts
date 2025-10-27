@@ -1469,19 +1469,118 @@ const session4Block2Sections: Section[] = [
   {
     id: "problema",
     title: "EL PROBLEMA",
-    content: `[Content for Block 2: El Visualizador will be added here]`
+    content: `Tienes información valiosa: resultados de un proyecto, informe de reunión, análisis de datos, propuesta para un cliente. Todo está en un PDF o Word aburrido. Nadie lo lee completo. Se pierde en el email.
+
+Necesitas que esa información destaque, que sea fácil de consultar desde móvil, que se vea profesional y moderno.
+
+Pero no sabes diseño web. No quieres contratar un programador para algo tan simple.
+
+Tu información valiosa está atrapada en formatos estáticos.
+
+**¿Y si pudieras convertir cualquier información en una página web visual, profesional e interactiva en minutos?**
+
+Eso es **El Visualizador**.`
   },
   {
     id: "solucion",
     title: "LA SOLUCIÓN",
-    content: `[Content for Block 2: El Visualizador will be added here]`
+    content: `Crearás páginas web del **Nivel 1** que muestren información de forma visual, interactiva, responsive y profesional. Todo sucede en tres pasos:
+
+1. Describes qué quieres en lenguaje natural
+2. La IA genera el código automáticamente
+3. Ves el resultado en tu navegador, iteras hasta perfeccionar
+
+### Las tres tecnologías que generará la IA
+
+**HTML — La estructura**
+
+Nombre técnico: Define qué elementos hay (títulos, párrafos, imágenes, botones).
+
+Metáfora: Los ladrillos y paredes de una casa. Define habitaciones y qué va en cada sitio.
+
+**CSS — El estilo**
+
+Nombre técnico: Añade diseño visual (colores, fuentes, espaciado, disposición).
+
+Metáfora: La pintura, decoración y muebles. Convierte paredes grises en un hogar acogedor.
+
+**JavaScript — La interactividad**
+
+Nombre técnico: Añade comportamiento (mostrar/ocultar, animaciones, responder a clics).
+
+Metáfora: Las luces que se encienden, puertas automáticas, termostato inteligente. La casa reacciona a tus acciones.
+
+---
+
+### La herramienta: Gemini Build
+
+**Qué es técnicamente:** Constructor visual sin código (no-code) de Google impulsado por IA. Genera HTML, CSS y JavaScript automáticamente desde tus instrucciones.
+
+**Qué puedes crear:** Dashboards, portafolios, formularios, galerías, páginas informativas, calculadoras simples.
+
+**Cómo funciona:** Describes lo que quieres. La IA escribe el código. Tú lo ves inmediatamente en el navegador. Cambias lo que no te gusta. Se actualiza al instante.
+
+**Deploy (publicación):** Al terminar, Gemini Build despliega tu página en Google Cloud Run. Recibes una URL pública que funciona 24/7. Cualquiera puede acceder desde cualquier dispositivo.`
   },
   {
     id: "paso-a-paso",
     title: "PASO A PASO JUNTOS",
-    content: `Abre la **Guía Rápida de la Sesión 4** en una pestaña. Tendrás todos los prompts, enlaces a las herramientas y recursos que necesitarás.
+    content: `### Paso 1: Abrir las herramientas
 
-[Detailed steps will be added here]`
+- Abre la academia en una pestaña
+- Abre **Gemini Build** (ai.google.dev/build) en otra pestaña
+
+### Paso 2: Preparar el prompt inicial
+
+En Gemini Build, escribe:
+
+**"Por favor, crea un dashboard visual con el siguiente contenido:"**
+
+Haz un salto de línea.
+
+### Paso 3: Copiar contenido y generar
+
+- Ve a la academia, copia todo el contenido del Bloque 1
+- Vuelve a Gemini Build, pégalo debajo del prompt
+- Haz clic en **Build**
+- Espera a que se genere el dashboard
+
+### Paso 4: Iterar y mejorar
+
+- Revisa el resultado generado
+- Identifica qué quieres cambiar (título, colores, texto, layout)
+- Escribe en lenguaje natural: "Cambia el título a [nombre correcto]" o "Usa colores más oscuros"
+- Haz clic en **Build** de nuevo
+- La página se actualiza automáticamente
+
+Repite tantas veces como necesites. Cada cambio es instantáneo.
+
+### Paso 5: Desplegar (Deploy)
+
+- Haz clic en el botón **Implementar app** (cohete, arriba a la derecha)
+- Selecciona un proyecto de Google Cloud (o crea uno nuevo)
+- Google despliega automáticamente tu sitio
+- Recibes una URL pública: https://...
+- Haz clic en **Ver app** para verlo en vivo
+- Copia y guarda la URL
+
+**Nota sobre facturación:** Google te pedirá configurar facturación. No cobrarán — tienes nivel gratuito generoso (2 millones de solicitudes/mes gratis). Es solo para verificar tu cuenta.
+
+---
+
+## Próximo Paso: El Constructor Funcional
+
+Acabas de crear tu primera página web visual y la desplegaste en Internet con una URL real que puedes compartir.
+
+Convertiste texto plano y aburrido en una página profesional, responsive y accesible desde cualquier dispositivo.
+
+Pero ahora viene lo realmente potente.
+
+Hasta ahora trabajaste con **Nivel 1**: páginas que muestran información. ¿Y si pudieras crear herramientas que **hacen algo útil**? Herramientas que reciben un archivo, lo procesan y te devuelven un resultado. Herramientas que resuelven problemas reales de tu día a día.
+
+Eso es exactamente lo que haremos ahora: crear una aplicación del **Nivel 2** que resuelve un problema técnico específico.
+
+**Vamos al Bloque 3: El Constructor Funcional.**`
   }
 ];
 
