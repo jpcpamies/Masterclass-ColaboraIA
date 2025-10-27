@@ -1588,19 +1588,84 @@ const session4Block3Sections: Section[] = [
   {
     id: "problema",
     title: "EL PROBLEMA",
-    content: `[Content for Block 3: El Conductor Funcional will be added here]`
+    content: `Necesitas automatizar una tarea repetitiva muy específica, pero las herramientas gratuitas no hacen exactamente lo que necesitas.
+
+Tienes datos o archivos que procesar de una forma concreta, pero las apps de pago son demasiado caras para algo tan simple.
+
+Te gustaría una herramienta personalizada para uso interno que resuelva un problema técnico específico, pero contratar a un programador te parece excesivo.
+
+**¿Y si pudieras crear tu propia herramienta que reciba información, la procese y devuelva un resultado útil, sin escribir una sola línea de código?**
+
+Eso es **El Constructor Funcional**.`
   },
   {
     id: "solucion",
     title: "LA SOLUCIÓN",
-    content: `[Content for Block 3: El Conductor Funcional will be added here]`
+    content: `Crearás una aplicación web del **Nivel 2** que resuelve un problema técnico específico: dividir archivos de texto grandes en fragmentos pequeños (para subir a ChatGPT, NotebookLM, etc.).
+
+Esta herramienta:
+
+- **Funcional:** Recibe un archivo, lo procesa y devuelve un resultado útil
+- **Práctica:** Resuelve una limitación técnica real
+- **Personalizada:** Hecha a medida para tu necesidad
+- **Reutilizable:** La usas cada vez que lo necesites
+
+### Cómo funciona
+
+Describes el problema y la funcionalidad en lenguaje natural. Gemini Build genera una aplicación web completa con HTML, CSS, JavaScript y lógica. Pruebas la herramienta. Iteras pidiendo cambios. Todo automático.
+
+---
+
+### La herramienta: Gemini Build para Nivel 2
+
+**Qué es técnicamente:** Constructor visual de aplicaciones funcionales con IA. Genera frontend con lógica en JavaScript que procesa datos localmente en tu navegador.
+
+**Metáfora:** Es como un obrero que entiende tus instrucciones en español y construye la herramienta tal como la visualizas.
+
+**Qué NO es:** No es un backend con base de datos (eso sería Nivel 3). Todo sucede en el navegador del usuario. Es procesamiento local sin servidores complejos.`
   },
   {
     id: "paso-a-paso",
     title: "PASO A PASO JUNTOS",
-    content: `Abre la **Guía Rápida de la Sesión 4** en una pestaña. Tendrás todos los prompts, enlaces a las herramientas y recursos que necesitarás.
+    content: `### Paso 1: Master Prompt — Primeras 3 preguntas
 
-[Detailed steps will be added here]`
+Abre AI Studio. Copia el Master Prompt de la guía rápida. Pégalo en Gemini 2.5 Pro. Responde las primeras 3 preguntas sobre tu idea (qué problema resuelve, quién la usa, qué necesita hacer).
+
+### Paso 2: Buscar inspiración en Dribbble
+
+Cuando el Master Prompt te pregunte por diseño visual, abre **Dribbble** (dribbble.com). Busca ejemplos de interfaces que te gusten (file upload, dashboard, minimalist). Haz 2-3 capturas. Vuelve al chat y pega las capturas como referencia.
+
+### Paso 3: Completar Master Prompt — Pregunta 5
+
+Responde la última pregunta sobre mensajes y feedback que tu app debe mostrar. El Master Prompt genera un prompt estructurado completo optimizado para Gemini Build. Cópialo todo.
+
+### Paso 4: Crear la aplicación en Gemini Build
+
+Abre Gemini Build. Pega tu prompt estructurado. Haz clic en **Build**. Espera 20-40 segundos. Gemini Build genera una aplicación web completa con interfaz, lógica y funcionalidad automática.
+
+### Paso 5: Probar y ajustar
+
+Prueba tu aplicación con un archivo real. Verifica que funciona correctamente. Piensa en una pequeña mejora. Escribe en el chat de Gemini Build: "Ahora me gustaría que [tu cambio aquí]". La app se actualiza automáticamente.
+
+### Paso 6: Desplegar en Internet
+
+Haz clic en **Implementar app** (cohete, arriba a la derecha). Selecciona tu proyecto de Google Cloud. Haz clic en **Deploy App**. Espera 1-2 minutos. Recibes una URL pública permanente que funciona 24/7.
+
+**Nota:** Google pide configurar facturación. No cobrarán — tienes nivel gratuito generoso (2 millones de solicitudes/mes). Es solo verificación de cuenta.
+
+---
+
+## El Siguiente Nivel
+
+Acabas de crear una **herramienta funcional real** que resuelve un problema técnico específico. No escribiste ni una línea de código, pero construiste software que recibe información, la procesa con lógica y devuelve un resultado útil.
+
+Esto es **desarrollo de software con IA**: de la idea a la herramienta funcional en minutos, describiendo en lenguaje natural.
+
+Y lo más importante: esta habilidad es **escalable**. Puedes aplicarla a decenas de problemas diferentes en tu trabajo.
+
+Ahora dominas **Nivel 1** (mostrar información) y **Nivel 2** (procesar información). Conoces que existe **Nivel 3** (sistemas con múltiples usuarios y bases de datos), pero ese requiere expertos.
+
+**Con esto tienes poder real para construir hoy mismo.**`
   }
 ];
 
